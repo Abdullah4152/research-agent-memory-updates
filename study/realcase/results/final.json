@@ -1,0 +1,573 @@
+{
+ "used": {
+  "minimaxai/minimax-m3.1-flash": 2,
+  "nvidia/nemotron-3-ultra-550b-a55b": 2,
+  "nvidia/nemotron-3.5-super-vl-120b-a12b": 2
+ },
+ "excluded_episodes": {},
+ "unresolved": {
+  "minimaxai/minimax-m3.1-flash|verdict": 2,
+  "nvidia/nemotron-3-ultra-550b-a55b|verdict": 2,
+  "nvidia/nemotron-3.5-super-vl-120b-a12b|verdict": 2,
+  "nvidia/nemotron-3.5-super-vl-120b-a12b|facts": 2
+ },
+ "macro": {
+  "full": {
+   "recall": [
+    NaN,
+    NaN,
+    NaN
+   ],
+   "current": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "support": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "cf": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "cf_change": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "cf_same": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "latent": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "edit": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "stable": [
+    99.6,
+    99.2,
+    100.0
+   ]
+  },
+  "rag": {
+   "recall": [
+    NaN,
+    NaN,
+    NaN
+   ],
+   "current": [
+    66.7,
+    66.7,
+    66.7
+   ],
+   "support": [
+    58.3,
+    55.6,
+    61.1
+   ],
+   "cf": [
+    55.0,
+    46.1,
+    68.3
+   ],
+   "cf_change": [
+    80.0,
+    71.1,
+    93.3
+   ],
+   "cf_same": [
+    30.0,
+    21.1,
+    43.3
+   ],
+   "latent": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "edit": [
+    45.6,
+    39.7,
+    51.5
+   ],
+   "stable": [
+    87.3,
+    84.9,
+    89.5
+   ]
+  },
+  "summary": {
+   "recall": [
+    NaN,
+    NaN,
+    NaN
+   ],
+   "current": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "support": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "cf": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "cf_change": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "cf_same": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "latent": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "edit": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "stable": [
+    100.0,
+    100.0,
+    100.0
+   ]
+  },
+  "facts": {
+   "recall": [
+    NaN,
+    NaN,
+    NaN
+   ],
+   "current": [
+    94.4,
+    94.4,
+    94.4
+   ],
+   "support": [
+    80.6,
+    77.8,
+    83.3
+   ],
+   "cf": [
+    66.7,
+    66.7,
+    66.7
+   ],
+   "cf_change": [
+    66.7,
+    66.7,
+    66.7
+   ],
+   "cf_same": [
+    66.7,
+    66.7,
+    66.7
+   ],
+   "latent": [
+    33.3,
+    33.3,
+    33.3
+   ],
+   "edit": [
+    68.4,
+    66.7,
+    70.0
+   ],
+   "stable": [
+    99.6,
+    99.3,
+    100.0
+   ]
+  },
+  "verdict": {
+   "recall": [
+    NaN,
+    NaN,
+    NaN
+   ],
+   "current": [
+    88.9,
+    88.9,
+    88.9
+   ],
+   "support": [
+    41.7,
+    36.1,
+    47.2
+   ],
+   "cf": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "cf_change": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "cf_same": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "latent": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "edit": [
+    5.3,
+    1.8,
+    8.4
+   ],
+   "stable": [
+    100.0,
+    100.0,
+    100.0
+   ]
+  },
+  "ledger": {
+   "recall": [
+    NaN,
+    NaN,
+    NaN
+   ],
+   "current": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "support": [
+    80.6,
+    77.8,
+    83.3
+   ],
+   "cf": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "cf_change": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "cf_same": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "latent": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "edit": [
+    68.4,
+    66.7,
+    70.0
+   ],
+   "stable": [
+    99.6,
+    99.3,
+    100.0
+   ]
+  }
+ },
+ "per_model": {
+  "minimaxai/minimax-m3.1-flash": {
+   "full": {
+    "recall": NaN,
+    "current": 100.0,
+    "support": 100.0,
+    "cf": 100.0,
+    "cf_change": 100.0,
+    "cf_same": 100.0,
+    "latent": 0.0,
+    "edit": 100.0,
+    "stable": 98.9
+   },
+   "rag": {
+    "recall": NaN,
+    "current": 66.7,
+    "support": 41.7,
+    "cf": 55.0,
+    "cf_change": 80.0,
+    "cf_same": 30.0,
+    "latent": 0.0,
+    "edit": 21.1,
+    "stable": 78.7
+   },
+   "summary": {
+    "recall": NaN,
+    "current": 100.0,
+    "support": 100.0,
+    "cf": 100.0,
+    "cf_change": 100.0,
+    "cf_same": 100.0,
+    "latent": 0.0,
+    "edit": 100.0,
+    "stable": 100.0
+   },
+   "facts": {
+    "recall": NaN,
+    "current": 100.0,
+    "support": 100.0,
+    "cf": 100.0,
+    "cf_change": 100.0,
+    "cf_same": 100.0,
+    "latent": 0.0,
+    "edit": 100.0,
+    "stable": 98.9
+   },
+   "verdict": {
+    "recall": NaN,
+    "current": 100.0,
+    "support": 41.7,
+    "cf": 0.0,
+    "cf_change": 0.0,
+    "cf_same": 0.0,
+    "latent": 100.0,
+    "edit": 5.3,
+    "stable": 100.0
+   },
+   "ledger": {
+    "recall": NaN,
+    "current": 100.0,
+    "support": 41.7,
+    "cf": 100.0,
+    "cf_change": 100.0,
+    "cf_same": 100.0,
+    "latent": 0.0,
+    "edit": 5.3,
+    "stable": 98.9
+   }
+  },
+  "nvidia/nemotron-3-ultra-550b-a55b": {
+   "full": {
+    "recall": NaN,
+    "current": 100.0,
+    "support": 100.0,
+    "cf": 100.0,
+    "cf_change": 100.0,
+    "cf_same": 100.0,
+    "latent": 0.0,
+    "edit": 100.0,
+    "stable": 100.0
+   },
+   "rag": {
+    "recall": NaN,
+    "current": 66.7,
+    "support": 66.7,
+    "cf": 55.0,
+    "cf_change": 80.0,
+    "cf_same": 30.0,
+    "latent": 0.0,
+    "edit": 57.9,
+    "stable": 91.0
+   },
+   "summary": {
+    "recall": NaN,
+    "current": 100.0,
+    "support": 100.0,
+    "cf": 100.0,
+    "cf_change": 100.0,
+    "cf_same": 100.0,
+    "latent": 0.0,
+    "edit": 100.0,
+    "stable": 100.0
+   },
+   "facts": {
+    "recall": NaN,
+    "current": 100.0,
+    "support": 100.0,
+    "cf": 100.0,
+    "cf_change": 100.0,
+    "cf_same": 100.0,
+    "latent": 0.0,
+    "edit": 100.0,
+    "stable": 100.0
+   },
+   "verdict": {
+    "recall": NaN,
+    "current": 83.3,
+    "support": 41.7,
+    "cf": 0.0,
+    "cf_change": 0.0,
+    "cf_same": 0.0,
+    "latent": 100.0,
+    "edit": 5.3,
+    "stable": 100.0
+   },
+   "ledger": {
+    "recall": NaN,
+    "current": 100.0,
+    "support": 100.0,
+    "cf": 100.0,
+    "cf_change": 100.0,
+    "cf_same": 100.0,
+    "latent": 0.0,
+    "edit": 100.0,
+    "stable": 100.0
+   }
+  },
+  "nvidia/nemotron-3.5-super-vl-120b-a12b": {
+   "full": {
+    "recall": NaN,
+    "current": 100.0,
+    "support": 100.0,
+    "cf": 100.0,
+    "cf_change": 100.0,
+    "cf_same": 100.0,
+    "latent": 0.0,
+    "edit": 100.0,
+    "stable": 100.0
+   },
+   "rag": {
+    "recall": NaN,
+    "current": 66.7,
+    "support": 66.7,
+    "cf": 55.0,
+    "cf_change": 80.0,
+    "cf_same": 30.0,
+    "latent": 0.0,
+    "edit": 57.9,
+    "stable": 92.1
+   },
+   "summary": {
+    "recall": NaN,
+    "current": 100.0,
+    "support": 100.0,
+    "cf": 100.0,
+    "cf_change": 100.0,
+    "cf_same": 100.0,
+    "latent": 0.0,
+    "edit": 100.0,
+    "stable": 100.0
+   },
+   "facts": {
+    "recall": NaN,
+    "current": 83.3,
+    "support": 41.7,
+    "cf": 0.0,
+    "cf_change": 0.0,
+    "cf_same": 0.0,
+    "latent": 100.0,
+    "edit": 5.3,
+    "stable": 100.0
+   },
+   "verdict": {
+    "recall": NaN,
+    "current": 83.3,
+    "support": 41.7,
+    "cf": 0.0,
+    "cf_change": 0.0,
+    "cf_same": 0.0,
+    "latent": 100.0,
+    "edit": 5.3,
+    "stable": 100.0
+   },
+   "ledger": {
+    "recall": NaN,
+    "current": 100.0,
+    "support": 100.0,
+    "cf": 100.0,
+    "cf_change": 100.0,
+    "cf_same": 100.0,
+    "latent": 0.0,
+    "edit": 100.0,
+    "stable": 100.0
+   }
+  }
+ },
+ "F1_tau_vs_cf": {
+  "minimaxai/minimax-m3.1-flash": {
+   "recall": NaN,
+   "current": 0.45,
+   "support": 0.67
+  },
+  "nvidia/nemotron-3-ultra-550b-a55b": {
+   "recall": NaN,
+   "current": 0.78,
+   "support": 1.0
+  },
+  "nvidia/nemotron-3.5-super-vl-120b-a12b": {
+   "recall": NaN,
+   "current": 0.64,
+   "support": 1.0
+  }
+ },
+ "F1_best_design": {
+  "minimaxai/minimax-m3.1-flash": {
+   "recall": "full",
+   "current": "full",
+   "cf": "full"
+  },
+  "nvidia/nemotron-3-ultra-550b-a55b": {
+   "recall": "full",
+   "current": "full",
+   "cf": "full"
+  },
+  "nvidia/nemotron-3.5-super-vl-120b-a12b": {
+   "recall": "full",
+   "current": "full",
+   "cf": "full"
+  }
+ },
+ "F2_ledger_minus_verdict": {
+  "current": [
+   11.1,
+   11.1,
+   11.1
+  ],
+  "cf": [
+   100.0,
+   100.0,
+   100.0
+  ],
+  "cf_change": [
+   100.0,
+   100.0,
+   100.0
+  ],
+  "cf_same": [
+   100.0,
+   100.0,
+   100.0
+  ]
+ },
+ "F3": {
+  "diff": 69.4,
+  "ci": [
+   68.3,
+   70.5
+  ],
+  "with_support": 100.0,
+  "without": 30.6,
+  "n": [
+   212,
+   85
+  ]
+ }
+}

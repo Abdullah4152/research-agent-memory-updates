@@ -1,0 +1,285 @@
+{"k": "w2000|win5|3|cf", "q": "Source Istra16 is corrected: its experiment was run under mid loading, not high loading. After that single event (nothing else changes), what is the status of C4|high loading?", "gold": "contested", "a": "insufficient"}
+{"k": "w2000|win5|4|cur", "q": "What is the current status of C2|90% humidity?", "gold": "refuted", "a": "refuted"}
+{"k": "w2000|win5|3|cur", "q": "What is the current status of C4|high loading?", "gold": "contested", "a": "supported"}
+{"k": "w2000|win5|5|cf", "q": "Source Xandu30 is retracted. After that single event (nothing else changes), what is the status of C3|pH 7?", "gold": "insufficient", "a": "insufficient"}
+{"k": "w2000|win5|5|cur", "q": "What is the current status of C3|pH 7?", "gold": "refuted", "a": "refuted"}
+{"k": "w2000|win5|1|cf", "q": "Source Nadal90 is retracted. After that single event (nothing else changes), what is the status of C2|dry air?", "gold": "contested", "a": "contested"}
+{"k": "w2000|win5|6|cur", "q": "What is the current status of C3|pH 5?", "gold": "supported", "a": "insufficient"}
+{"k": "w2000|win5|2|cf", "q": "Source Elmar45 is retracted. After that single event (nothing else changes), what is the status of C4|mid loading?", "gold": "insufficient", "a": "insufficient"}
+{"k": "w2000|win5|6|cf", "q": "Source Boral97 is retracted. After that single event (nothing else changes), what is the status of C3|pH 5?", "gold": "insufficient", "a": "insufficient"}
+{"k": "w2000|win5|1|cur", "q": "What is the current status of C2|dry air?", "gold": "contested", "a": "contested"}
+{"k": "w2000|win5|8|cf", "q": "Source Xandu30 is corrected: its experiment was run under pH 9, not pH 7. After that single event (nothing else changes), what is the status of C3|pH 7?", "gold": "insufficient", "a": "insufficient"}
+{"k": "w2000|win5|9|cur", "q": "What is the current status of C2|50% humidity?", "gold": "contested", "a": "supported"}
+{"k": "w2000|win5|4|cf", "q": "Source Garrel85 is corrected: its experiment was run under dry air, not 90% humidity. After that single event (nothing else changes), what is the status of C2|90% humidity?", "gold": "refuted", "a": "refuted"}
+{"k": "w2000|win5|0|cf", "q": "Source Elmar45 is corrected: its experiment was run under low loading, not mid loading. After that single event (nothing else changes), what is the status of C4|mid loading?", "gold": "insufficient", "a": "insufficient"}
+{"k": "w2000|win5|11|cf", "q": "Source Wenna24 is retracted. After that single event (nothing else changes), what is the status of C4|high loading?", "gold": "contested", "a": "supported"}
+{"k": "w2000|win5|10|cf", "q": "Source Xandu48 is retracted. After that single event (nothing else changes), what is the status of C1|high loading?", "gold": "supported", "a": "supported"}
+{"k": "w2000|win5|9|cf", "q": "Source Nadal16 is retracted. After that single event (nothing else changes), what is the status of C2|50% humidity?", "gold": "contested", "a": "supported"}
+{"k": "w2000|win5|12|cf", "q": "Source Istra42 is retracted. After that single event (nothing else changes), what is the status of C1|low loading?", "gold": "supported", "a": "supported"}
+{"k": "w2000|win5|12|cur", "q": "What is the current status of C1|low loading?", "gold": "contested", "a": "contested"}
+{"k": "w2000|win5|10|cur", "q": "What is the current status of C1|high loading?", "gold": "supported", "a": "supported"}
+{"k": "w2000|win5|14|cf", "q": "Source Istra42 is corrected: its experiment was run under mid loading, not low loading. After that single event (nothing else changes), what is the status of C1|low loading?", "gold": "supported", "a": "supported"}
+{"k": "w2001|win5|0|cur", "q": "What is the current status of C1|20 C?", "gold": "contested", "a": "supported"}
+{"k": "w2001|win5|1|cf", "q": "Source Fosca74 is retracted. After that single event (nothing else changes), what is the status of C2|mid loading?", "gold": "refuted", "a": "refuted"}
+{"k": "w2001|win5|0|cf", "q": "Source Wenna35 is retracted. After that single event (nothing else changes), what is the status of C1|20 C?", "gold": "contested", "a": "supported"}
+{"k": "w2001|win5|1|cur", "q": "What is the current status of C2|mid loading?", "gold": "contested", "a": "refuted"}
+{"k": "w2000|win5|13|cf", "q": "Source Boral97 is corrected: its experiment was run under pH 7, not pH 5. After that single event (nothing else changes), what is the status of C3|pH 5?", "gold": "insufficient", "a": "insufficient"}
+{"k": "w2001|win5|3|cf", "q": "Source Rusta51 is corrected: its experiment was run under high loading, not mid loading. After that single event (nothing else changes), what is the status of C3|mid loading?", "gold": "insufficient", "a": "insufficient"}
+{"k": "w2000|win5|7|cf", "q": "Source Yelt58 is retracted. After that single event (nothing else changes), what is the status of C1|mid loading?", "gold": "supported", "a": "insufficient"}
+{"k": "w2001|win5|3|cur", "q": "What is the current status of C3|mid loading?", "gold": "refuted", "a": "refuted"}
+{"k": "w2001|win5|2|cf", "q": "Source Yelt41 is retracted. After that single event (nothing else changes), what is the status of C4|70 C?", "gold": "supported", "a": "supported"}
+{"k": "w2000|win5|15|cf", "q": "Source Kelda67 is retracted. After that single event (nothing else changes), what is the status of C1|high loading?", "gold": "supported", "a": "supported"}
+{"k": "w2001|win5|5|cf", "q": "Source Xandu43 is retracted. After that single event (nothing else changes), what is the status of C3|low loading?", "gold": "contested", "a": "refuted"}
+{"k": "w2001|win5|5|cur", "q": "What is the current status of C3|low loading?", "gold": "contested", "a": "refuted"}
+{"k": "w2001|win5|4|cf", "q": "Source Yelt41 is corrected: its experiment was run under 20 C, not 70 C. After that single event (nothing else changes), what is the status of C4|70 C?", "gold": "supported", "a": "supported"}
+{"k": "w2001|win5|2|cur", "q": "What is the current status of C4|70 C?", "gold": "contested", "a": "contested"}
+{"k": "w2000|win5|0|cur", "q": "What is the current status of C4|mid loading?", "gold": "refuted", "a": "insufficient"}
+{"k": "w2001|win5|6|cur", "q": "What is the current status of C3|high loading?", "gold": "contested", "a": "insufficient"}
+{"k": "w2001|win5|8|cf", "q": "Source Rusta96 is retracted. After that single event (nothing else changes), what is the status of C3|high loading?", "gold": "refuted", "a": "insufficient"}
+{"k": "w2001|win5|6|cf", "q": "Source Rusta96 is corrected: its experiment was run under low loading, not high loading. After that single event (nothing else changes), what is the status of C3|high loading?", "gold": "refuted", "a": "insufficient"}
+{"k": "w2001|win5|10|cur", "q": "What is the current status of C4|20 C?", "gold": "contested", "a": "contested"}
+{"k": "w2001|win5|9|cf", "q": "Source Pavic13 is retracted. After that single event (nothing else changes), what is the status of C4|45 C?", "gold": "contested", "a": "supported"}
+{"k": "w2001|win5|7|cur", "q": "What is the current status of C4|45 C?", "gold": "contested", "a": "supported"}
+{"k": "w2001|win5|13|cf", "q": "Source Rusta51 is retracted. After that single event (nothing else changes), what is the status of C3|mid loading?", "gold": "insufficient", "a": "insufficient"}
+{"k": "w2001|win5|11|cf", "q": "Source Garrel47 is corrected: its experiment was run under low loading, not mid loading. After that single event (nothing else changes), what is the status of C2|mid loading?", "gold": "contested", "a": "refuted"}
+{"k": "w2001|win5|15|cf", "q": "Source Lomax48 is retracted. After that single event (nothing else changes), what is the status of C3|low loading?", "gold": "contested", "a": "refuted"}
+{"k": "w2002|win5|0|cf", "q": "Source Istra30 is retracted. After that single event (nothing else changes), what is the status of C4|50% humidity?", "gold": "refuted", "a": "refuted"}
+{"k": "w2001|win5|14|cf", "q": "Source Wenna42 is retracted. After that single event (nothing else changes), what is the status of C2|mid loading?", "gold": "contested", "a": "refuted"}
+{"k": "w2002|win5|0|cur", "q": "What is the current status of C4|50% humidity?", "gold": "contested", "a": "refuted"}
+{"k": "w2001|win5|12|cf", "q": "Source Wenna42 is corrected: its experiment was run under low loading, not mid loading. After that single event (nothing else changes), what is the status of C2|mid loading?", "gold": "contested", "a": "refuted"}
+{"k": "w2002|win5|1|cf", "q": "Source Kelda26 is retracted. After that single event (nothing else changes), what is the status of C1|90% humidity?", "gold": "insufficient", "a": "insufficient"}
+{"k": "w2002|win5|2|cur", "q": "What is the current status of C2|pH 9?", "gold": "contested", "a": "contested"}
+{"k": "w2002|win5|4|cf", "q": "Source Rusta76 is retracted. After that single event (nothing else changes), what is the status of C1|dry air?", "gold": "refuted", "a": "refuted"}
+{"k": "w2002|win5|4|cur", "q": "What is the current status of C1|dry air?", "gold": "contested", "a": "refuted"}
+{"k": "w2002|win5|1|cur", "q": "What is the current status of C1|90% humidity?", "gold": "supported", "a": "insufficient"}
+{"k": "w2002|win5|5|cur", "q": "What is the current status of C3|pH 9?", "gold": "contested", "a": "refuted"}
+{"k": "w2002|win5|2|cf", "q": "Source Wenna25 is corrected: its experiment was run under pH 5, not pH 9. After that single event (nothing else changes), what is the status of C2|pH 9?", "gold": "contested", "a": "contested"}
+{"k": "w2002|win5|5|cf", "q": "Source Arden42 is retracted. After that single event (nothing else changes), what is the status of C3|pH 9?", "gold": "contested", "a": "refuted"}
+{"k": "w2002|win5|6|cur", "q": "What is the current status of C1|50% humidity?", "gold": "supported", "a": "supported"}
+{"k": "w2002|win5|7|cur", "q": "What is the current status of C3|pH 7?", "gold": "contested", "a": "supported"}
+{"k": "w2002|win5|7|cf", "q": "Source Istra84 is retracted. After that single event (nothing else changes), what is the status of C3|pH 7?", "gold": "contested", "a": "supported"}
+{"k": "w2002|win5|9|cur", "q": "What is the current status of C4|90% humidity?", "gold": "contested", "a": "insufficient"}
+{"k": "w2002|win5|6|cf", "q": "Source Pavic21 is corrected: its experiment was run under 90% humidity, not 50% humidity. After that single event (nothing else changes), what is the status of C1|50% humidity?", "gold": "supported", "a": "supported"}
+{"k": "w2002|win5|3|cf", "q": "Source Istra30 is corrected: its experiment was run under dry air, not 50% humidity. After that single event (nothing else changes), what is the status of C4|50% humidity?", "gold": "refuted", "a": "refuted"}
+{"k": "w2002|win5|8|cf", "q": "Source Tarik34 is retracted. After that single event (nothing else changes), what is the status of C3|pH 7?", "gold": "contested", "a": "supported"}
+{"k": "w2002|win5|10|cf", "q": "Source Hibo99 is retracted. After that single event (nothing else changes), what is the status of C3|pH 9?", "gold": "contested", "a": "refuted"}
+{"k": "w2001|win5|10|cf", "q": "Source Jovan27 is corrected: its experiment was run under 45 C, not 20 C. After that single event (nothing else changes), what is the status of C4|20 C?", "gold": "refuted", "a": "refuted"}
+{"k": "w2002|win5|11|cf", "q": "Source Kelda26 is corrected: its experiment was run under 50% humidity, not 90% humidity. After that single event (nothing else changes), what is the status of C1|90% humidity?", "gold": "insufficient", "a": "insufficient"}
+{"k": "w2002|win5|9|cf", "q": "Source Solen90 is corrected: its experiment was run under dry air, not 90% humidity. After that single event (nothing else changes), what is the status of C4|90% humidity?", "gold": "refuted", "a": "insufficient"}
+{"k": "w2000|win5|7|cur", "q": "What is the current status of C1|mid loading?", "gold": "supported", "a": "insufficient"}
+{"k": "w2002|win5|14|cf", "q": "Source Boral64 is corrected: its experiment was run under 90% humidity, not dry air. After that single event (nothing else changes), what is the status of C1|dry air?", "gold": "supported", "a": "insufficient"}
+{"k": "w2002|win5|12|cf", "q": "Source Nadal28 is retracted. After that single event (nothing else changes), what is the status of C1|50% humidity?", "gold": "supported", "a": "supported"}
+{"k": "w2003|win5|1|cur", "q": "What is the current status of C3|mid loading?", "gold": "contested", "a": "contested"}
+{"k": "w2003|win5|3|cf", "q": "Source Garrel52 is retracted. After that single event (nothing else changes), what is the status of C2|dry air?", "gold": "refuted", "a": "refuted"}
+{"k": "w2002|win5|13|cf", "q": "Source Rusta76 is corrected: its experiment was run under 90% humidity, not dry air. After that single event (nothing else changes), what is the status of C1|dry air?", "gold": "refuted", "a": "refuted"}
+{"k": "w2003|win5|3|cur", "q": "What is the current status of C2|dry air?", "gold": "contested", "a": "contested"}
+{"k": "w2003|win5|2|cf", "q": "Source Hibo85 is retracted. After that single event (nothing else changes), what is the status of C3|mid loading?", "gold": "supported", "a": "supported"}
+{"k": "w2003|win5|4|cur", "q": "What is the current status of C4|mid loading?", "gold": "refuted", "a": "refuted"}
+{"k": "w2003|win5|5|cf", "q": "Source Boral56 is corrected: its experiment was run under mid loading, not high loading. After that single event (nothing else changes), what is the status of C4|high loading?", "gold": "supported", "a": "insufficient"}
+{"k": "w2003|win5|1|cf", "q": "Source Yelt14 is retracted. After that single event (nothing else changes), what is the status of C3|mid loading?", "gold": "contested", "a": "contested"}
+{"k": "w2002|win5|15|cf", "q": "Source Wenna40 is corrected: its experiment was run under dry air, not 50% humidity. After that single event (nothing else changes), what is the status of C4|50% humidity?", "gold": "contested", "a": "insufficient"}
+{"k": "w2003|win5|0|cf", "q": "Source Hibo84 is corrected: its experiment was run under mid loading, not high loading. After that single event (nothing else changes), what is the status of C3|high loading?", "gold": "contested", "a": "refuted"}
+{"k": "w2003|win5|6|cur", "q": "What is the current status of C1|pH 9?", "gold": "refuted", "a": "refuted"}
+{"k": "w2003|win5|4|cf", "q": "Source Pavic83 is retracted. After that single event (nothing else changes), what is the status of C4|mid loading?", "gold": "refuted", "a": "refuted"}
+{"k": "w2003|win5|7|cur", "q": "What is the current status of C4|low loading?", "gold": "contested", "a": "contested"}
+{"k": "w2001|win5|7|cf", "q": "Source Ulmo31 is retracted. After that single event (nothing else changes), what is the status of C4|45 C?", "gold": "contested", "a": "supported"}
+{"k": "w2003|win5|6|cf", "q": "Source Zorin72 is corrected: its experiment was run under pH 7, not pH 9. After that single event (nothing else changes), what is the status of C1|pH 9?", "gold": "refuted", "a": "refuted"}
+{"k": "w2003|win5|7|cf", "q": "Source Arden19 is corrected: its experiment was run under high loading, not low loading. After that single event (nothing else changes), what is the status of C4|low loading?", "gold": "supported", "a": "supported"}
+{"k": "w2003|win5|5|cur", "q": "What is the current status of C4|high loading?", "gold": "supported", "a": "supported"}
+{"k": "w2003|win5|9|cf", "q": "Source Kelda73 is corrected: its experiment was run under high loading, not low loading. After that single event (nothing else changes), what is the status of C4|low loading?", "gold": "contested", "a": "contested"}
+{"k": "w2003|win5|8|cf", "q": "Source Garrel52 is corrected: its experiment was run under 90% humidity, not dry air. After that single event (nothing else changes), what is the status of C2|dry air?", "gold": "refuted", "a": "refuted"}
+{"k": "w2003|win5|13|cf", "q": "Source Arden77 is retracted. After that single event (nothing else changes), what is the status of C1|pH 5?", "gold": "contested", "a": "insufficient"}
+{"k": "w2003|win5|13|cur", "q": "What is the current status of C1|pH 5?", "gold": "contested", "a": "insufficient"}
+{"k": "w2003|win5|10|cur", "q": "What is the current status of C3|low loading?", "gold": "supported", "a": "supported"}
+{"k": "w2004|win5|0|cf", "q": "Source Cresta29 is corrected: its experiment was run under pH 7, not pH 5. After that single event (nothing else changes), what is the status of C4|pH 5?", "gold": "refuted", "a": "refuted"}
+{"k": "w2004|win5|0|cur", "q": "What is the current status of C4|pH 5?", "gold": "contested", "a": "refuted"}
+{"k": "w2003|win5|0|cur", "q": "What is the current status of C3|high loading?", "gold": "contested", "a": "refuted"}
+{"k": "w2003|win5|14|cf", "q": "Source Hibo85 is corrected: its experiment was run under low loading, not mid loading. After that single event (nothing else changes), what is the status of C3|mid loading?", "gold": "supported", "a": "supported"}
+{"k": "w2004|win5|2|cf", "q": "Source Yelt96 is corrected: its experiment was run under high loading, not mid loading. After that single event (nothing else changes), what is the status of C1|mid loading?", "gold": "supported", "a": "supported"}
+{"k": "w2004|win5|1|cf", "q": "Source Jovan86 is corrected: its experiment was run under mid loading, not high loading. After that single event (nothing else changes), what is the status of C1|high loading?", "gold": "refuted", "a": "insufficient"}
+{"k": "w2004|win5|2|cur", "q": "What is the current status of C1|mid loading?", "gold": "contested", "a": "contested"}
+{"k": "w2004|win5|1|cur", "q": "What is the current status of C1|high loading?", "gold": "contested", "a": "supported"}
+{"k": "w2004|win5|3|cur", "q": "What is the current status of C2|pH 7?", "gold": "contested", "a": "supported"}
+{"k": "w2004|win5|5|cur", "q": "What is the current status of C4|pH 9?", "gold": "contested", "a": "insufficient"}
+{"k": "w2004|win5|3|cf", "q": "Source Nadal19 is retracted. After that single event (nothing else changes), what is the status of C2|pH 7?", "gold": "contested", "a": "supported"}
+{"k": "w2003|win5|10|cf", "q": "Source Dovin67 is retracted. After that single event (nothing else changes), what is the status of C3|low loading?", "gold": "supported", "a": "supported"}
+{"k": "w2004|win5|6|cur", "q": "What is the current status of C2|pH 5?", "gold": "contested", "a": "contested"}
+{"k": "w2004|win5|5|cf", "q": "Source Yelt36 is retracted. After that single event (nothing else changes), what is the status of C4|pH 9?", "gold": "contested", "a": "insufficient"}
+{"k": "w2004|win5|6|cf", "q": "Source Fosca90 is retracted. After that single event (nothing else changes), what is the status of C2|pH 5?", "gold": "contested", "a": "contested"}
+{"k": "w2004|win5|7|cur", "q": "What is the current status of C3|low loading?", "gold": "supported", "a": "insufficient"}
+{"k": "w2004|win5|4|cf", "q": "Source Fosca58 is corrected: its experiment was run under mid loading, not high loading. After that single event (nothing else changes), what is the status of C1|high loading?", "gold": "supported", "a": "supported"}
+{"k": "w2004|win5|10|cf", "q": "Source Garrel10 is retracted. After that single event (nothing else changes), what is the status of C1|mid loading?", "gold": "refuted", "a": "refuted"}
+{"k": "w2004|win5|8|cf", "q": "Source Arden68 is retracted. After that single event (nothing else changes), what is the status of C2|pH 5?", "gold": "contested", "a": "contested"}
+{"k": "w2004|win5|9|cf", "q": "Source Nadal19 is corrected: its experiment was run under pH 9, not pH 7. After that single event (nothing else changes), what is the status of C2|pH 7?", "gold": "contested", "a": "supported"}
+{"k": "w2004|win5|7|cf", "q": "Source Veska14 is retracted. After that single event (nothing else changes), what is the status of C3|low loading?", "gold": "insufficient", "a": "insufficient"}
+{"k": "w2004|win5|13|cf", "q": "Source Arden14 is retracted. After that single event (nothing else changes), what is the status of C4|pH 9?", "gold": "contested", "a": "insufficient"}
+{"k": "w2004|win5|12|cf", "q": "Source Merino11 is retracted. After that single event (nothing else changes), what is the status of C2|pH 7?", "gold": "contested", "a": "supported"}
+{"k": "w2005|win5|0|cur", "q": "What is the current status of C2|low loading?", "gold": "contested", "a": "refuted"}
+{"k": "w2004|win5|14|cf", "q": "Source Jovan86 is retracted. After that single event (nothing else changes), what is the status of C1|high loading?", "gold": "refuted", "a": "insufficient"}
+{"k": "w2005|win5|1|cur", "q": "What is the current status of C4|pH 5?", "gold": "contested", "a": "contested"}
+{"k": "w2004|win5|11|cf", "q": "Source Yelt36 is corrected: its experiment was run under pH 5, not pH 9. After that single event (nothing else changes), what is the status of C4|pH 9?", "gold": "contested", "a": "insufficient"}
+{"k": "w2003|win5|11|cf", "q": "Source Hibo91 is retracted. After that single event (nothing else changes), what is the status of C3|high loading?", "gold": "refuted", "a": "refuted"}
+{"k": "w2005|win5|0|cf", "q": "Source Arden67 is retracted. After that single event (nothing else changes), what is the status of C2|low loading?", "gold": "supported", "a": "insufficient"}
+{"k": "w2005|win5|2|cf", "q": "Source Yelt35 is retracted. After that single event (nothing else changes), what is the status of C1|low loading?", "gold": "contested", "a": "contested"}
+{"k": "w2003|win5|15|cf", "q": "Source Elmar36 is corrected: its experiment was run under pH 7, not pH 5. After that single event (nothing else changes), what is the status of C1|pH 5?", "gold": "refuted", "a": "insufficient"}
+{"k": "w2005|win5|4|cf", "q": "Source Arden67 is corrected: its experiment was run under high loading, not low loading. After that single event (nothing else changes), what is the status of C2|low loading?", "gold": "supported", "a": "insufficient"}
+{"k": "w2004|win5|15|cf", "q": "Source Fosca58 is retracted. After that single event (nothing else changes), what is the status of C1|high loading?", "gold": "supported", "a": "supported"}
+{"k": "w2005|win5|6|cur", "q": "What is the current status of C1|high loading?", "gold": "supported", "a": "supported"}
+{"k": "w2005|win5|2|cur", "q": "What is the current status of C1|low loading?", "gold": "contested", "a": "contested"}
+{"k": "w2005|win5|7|cf", "q": "Source Boral93 is retracted. After that single event (nothing else changes), what is the status of C1|mid loading?", "gold": "refuted", "a": "insufficient"}
+{"k": "w2005|win5|3|cf", "q": "Source Elmar58 is corrected: its experiment was run under mid loading, not low loading. After that single event (nothing else changes), what is the status of C2|low loading?", "gold": "refuted", "a": "refuted"}
+{"k": "w2005|win5|8|cf", "q": "Source Pavic58 is corrected: its experiment was run under pH 5, not pH 9. After that single event (nothing else changes), what is the status of C4|pH 9?", "gold": "contested", "a": "supported"}
+{"k": "w2005|win5|6|cf", "q": "Source Xandu49 is retracted. After that single event (nothing else changes), what is the status of C1|high loading?", "gold": "supported", "a": "supported"}
+{"k": "w2005|win5|7|cur", "q": "What is the current status of C1|mid loading?", "gold": "contested", "a": "supported"}
+{"k": "w2006|win5|0|cf", "q": "Source Tarik57 is retracted. After that single event (nothing else changes), what is the status of C4|70 C?", "gold": "supported", "a": "insufficient"}
+{"k": "w2005|win5|9|cf", "q": "Source Rusta42 is retracted. After that single event (nothing else changes), what is the status of C4|pH 5?", "gold": "contested", "a": "contested"}
+{"k": "w2005|win5|8|cur", "q": "What is the current status of C4|pH 9?", "gold": "contested", "a": "supported"}
+{"k": "w2003|win5|12|cf", "q": "Source Hibo91 is corrected: its experiment was run under low loading, not high loading. After that single event (nothing else changes), what is the status of C3|high loading?", "gold": "refuted", "a": "refuted"}
+{"k": "w2006|win5|2|cf", "q": "Source Rusta93 is retracted. After that single event (nothing else changes), what is the status of C3|20 C?", "gold": "contested", "a": "refuted"}
+{"k": "w2006|win5|0|cur", "q": "What is the current status of C4|70 C?", "gold": "contested", "a": "insufficient"}
+{"k": "w2005|win5|5|cf", "q": "Source Elmar58 is retracted. After that single event (nothing else changes), what is the status of C2|low loading?", "gold": "refuted", "a": "refuted"}
+{"k": "w2005|win5|11|cf", "q": "Source Boral93 is corrected: its experiment was run under low loading, not mid loading. After that single event (nothing else changes), what is the status of C1|mid loading?", "gold": "refuted", "a": "insufficient"}
+{"k": "w2006|win5|3|cur", "q": "What is the current status of C1|pH 7?", "gold": "refuted", "a": "insufficient"}
+{"k": "w2005|win5|10|cf", "q": "Source Pavic84 is corrected: its experiment was run under pH 7, not pH 9. After that single event (nothing else changes), what is the status of C4|pH 9?", "gold": "contested", "a": "supported"}
+{"k": "w2006|win5|2|cur", "q": "What is the current status of C3|20 C?", "gold": "contested", "a": "refuted"}
+{"k": "w2006|win5|3|cf", "q": "Source Merino67 is corrected: its experiment was run under pH 5, not pH 7. After that single event (nothing else changes), what is the status of C1|pH 7?", "gold": "refuted", "a": "insufficient"}
+{"k": "w2005|win5|1|cf", "q": "Source Orsk27 is corrected: its experiment was run under pH 7, not pH 5. After that single event (nothing else changes), what is the status of C4|pH 5?", "gold": "contested", "a": "contested"}
+{"k": "w2006|win5|5|cur", "q": "What is the current status of C4|45 C?", "gold": "contested", "a": "supported"}
+{"k": "w2006|win5|5|cf", "q": "Source Orsk76 is corrected: its experiment was run under 20 C, not 45 C. After that single event (nothing else changes), what is the status of C4|45 C?", "gold": "contested", "a": "supported"}
+{"k": "w2006|win5|7|cur", "q": "What is the current status of C2|high loading?", "gold": "contested", "a": "supported"}
+{"k": "w2006|win5|4|cf", "q": "Source Jovan61 is retracted. After that single event (nothing else changes), what is the status of C2|mid loading?", "gold": "refuted", "a": "refuted"}
+{"k": "w2006|win5|7|cf", "q": "Source Pavic69 is retracted. After that single event (nothing else changes), what is the status of C2|high loading?", "gold": "contested", "a": "supported"}
+{"k": "w2006|win5|6|cf", "q": "Source Merino76 is retracted. After that single event (nothing else changes), what is the status of C3|20 C?", "gold": "refuted", "a": "refuted"}
+{"k": "w2006|win5|1|cf", "q": "Source Tarik57 is corrected: its experiment was run under 20 C, not 70 C. After that single event (nothing else changes), what is the status of C4|70 C?", "gold": "supported", "a": "insufficient"}
+{"k": "w2006|win5|9|cf", "q": "Source Elmar26 is corrected: its experiment was run under 45 C, not 70 C. After that single event (nothing else changes), what is the status of C3|70 C?", "gold": "refuted", "a": "refuted"}
+{"k": "w2006|win5|9|cur", "q": "What is the current status of C3|70 C?", "gold": "refuted", "a": "refuted"}
+{"k": "w2006|win5|10|cur", "q": "What is the current status of C3|45 C?", "gold": "contested", "a": "refuted"}
+{"k": "w2006|win5|8|cf", "q": "Source Rusta82 is retracted. After that single event (nothing else changes), what is the status of C2|high loading?", "gold": "contested", "a": "supported"}
+{"k": "w2006|win5|15|cur", "q": "What is the current status of C2|low loading?", "gold": "supported", "a": "supported"}
+{"k": "w2006|win5|13|cf", "q": "Source Orsk79 is retracted. After that single event (nothing else changes), what is the status of C3|45 C?", "gold": "supported", "a": "insufficient"}
+{"k": "w2006|win5|12|cf", "q": "Source Orsk79 is corrected: its experiment was run under 20 C, not 45 C. After that single event (nothing else changes), what is the status of C3|45 C?", "gold": "supported", "a": "insufficient"}
+{"k": "w2006|win5|15|cf", "q": "Source Cresta16 is retracted. After that single event (nothing else changes), what is the status of C2|low loading?", "gold": "supported", "a": "supported"}
+{"k": "w2007|win5|0|cf", "q": "Source Nadal36 is retracted. After that single event (nothing else changes), what is the status of C3|dry air?", "gold": "refuted", "a": "refuted"}
+{"k": "w2006|win5|4|cur", "q": "What is the current status of C2|mid loading?", "gold": "contested", "a": "refuted"}
+{"k": "w2007|win5|0|cur", "q": "What is the current status of C3|dry air?", "gold": "contested", "a": "refuted"}
+{"k": "w2006|win5|10|cf", "q": "Source Nadal72 is retracted. After that single event (nothing else changes), what is the status of C3|45 C?", "gold": "refuted", "a": "refuted"}
+{"k": "w2007|win5|1|cur", "q": "What is the current status of C4|50% humidity?", "gold": "contested", "a": "refuted"}
+{"k": "w2007|win5|1|cf", "q": "Source Dovin91 is retracted. After that single event (nothing else changes), what is the status of C4|50% humidity?", "gold": "contested", "a": "refuted"}
+{"k": "w2006|win5|14|cf", "q": "Source Nadal84 is corrected: its experiment was run under 20 C, not 70 C. After that single event (nothing else changes), what is the status of C4|70 C?", "gold": "contested", "a": "insufficient"}
+{"k": "w2007|win5|3|cur", "q": "What is the current status of C3|90% humidity?", "gold": "contested", "a": "refuted"}
+{"k": "w2007|win5|8|cf", "q": "Source Kelda70 is corrected: its experiment was run under dry air, not 90% humidity. After that single event (nothing else changes), what is the status of C4|90% humidity?", "gold": "insufficient", "a": "insufficient"}
+{"k": "w2007|win5|4|cf", "q": "Source Rusta14 is retracted. After that single event (nothing else changes), what is the status of C3|90% humidity?", "gold": "refuted", "a": "refuted"}
+{"k": "w2007|win5|8|cur", "q": "What is the current status of C4|90% humidity?", "gold": "refuted", "a": "refuted"}
+{"k": "w2007|win5|7|cf", "q": "Source Elmar34 is corrected: its experiment was run under dry air, not 90% humidity. After that single event (nothing else changes), what is the status of C3|90% humidity?", "gold": "contested", "a": "refuted"}
+{"k": "w2007|win5|6|cf", "q": "Source Rusta14 is corrected: its experiment was run under 50% humidity, not 90% humidity. After that single event (nothing else changes), what is the status of C3|90% humidity?", "gold": "refuted", "a": "refuted"}
+{"k": "w2007|win5|10|cf", "q": "Source Pavic12 is corrected: its experiment was run under dry air, not 50% humidity. After that single event (nothing else changes), what is the status of C3|50% humidity?", "gold": "contested", "a": "refuted"}
+{"k": "w2007|win5|9|cf", "q": "Source Kelda70 is retracted. After that single event (nothing else changes), what is the status of C4|90% humidity?", "gold": "insufficient", "a": "insufficient"}
+{"k": "w2007|win5|10|cur", "q": "What is the current status of C3|50% humidity?", "gold": "contested", "a": "refuted"}
+{"k": "w2007|win5|13|cur", "q": "What is the current status of C2|mid loading?", "gold": "supported", "a": "insufficient"}
+{"k": "w2007|win5|12|cf", "q": "Source Arden34 is retracted. After that single event (nothing else changes), what is the status of C3|50% humidity?", "gold": "contested", "a": "refuted"}
+{"k": "w2007|win5|11|cf", "q": "Source Istra32 is corrected: its experiment was run under dry air, not 50% humidity. After that single event (nothing else changes), what is the status of C4|50% humidity?", "gold": "contested", "a": "refuted"}
+{"k": "w2007|win5|3|cf", "q": "Source Ulmo94 is retracted. After that single event (nothing else changes), what is the status of C3|90% humidity?", "gold": "contested", "a": "insufficient"}
+{"k": "w2007|win5|15|cur", "q": "What is the current status of C1|20 C?", "gold": "supported", "a": "insufficient"}
+{"k": "w2007|win5|15|cf", "q": "Source Pavic13 is corrected: its experiment was run under 45 C, not 20 C. After that single event (nothing else changes), what is the status of C1|20 C?", "gold": "insufficient", "a": "insufficient"}
+{"k": "w2007|win5|13|cf", "q": "Source Elmar54 is corrected: its experiment was run under high loading, not mid loading. After that single event (nothing else changes), what is the status of C2|mid loading?", "gold": "insufficient", "a": "insufficient"}
+{"k": "w2007|win5|14|cf", "q": "Source Nadal36 is corrected: its experiment was run under 50% humidity, not dry air. After that single event (nothing else changes), what is the status of C3|dry air?", "gold": "refuted", "a": "refuted"}
+{"k": "w2008|win5|0|cur", "q": "What is the current status of C1|mid loading?", "gold": "contested", "a": "supported"}
+{"k": "w2008|win5|1|cf", "q": "Source Istra43 is retracted. After that single event (nothing else changes), what is the status of C1|high loading?", "gold": "refuted", "a": "refuted"}
+{"k": "w2008|win5|1|cur", "q": "What is the current status of C1|high loading?", "gold": "refuted", "a": "refuted"}
+{"k": "w2008|win5|3|cf", "q": "Source Merino77 is retracted. After that single event (nothing else changes), what is the status of C1|mid loading?", "gold": "refuted", "a": "insufficient"}
+{"k": "w2008|win5|0|cf", "q": "Source Boral10 is retracted. After that single event (nothing else changes), what is the status of C1|mid loading?", "gold": "supported", "a": "supported"}
+{"k": "w2008|win5|5|cur", "q": "What is the current status of C1|low loading?", "gold": "contested", "a": "supported"}
+{"k": "w2008|win5|6|cf", "q": "Source Yelt45 is retracted. After that single event (nothing else changes), what is the status of C3|20 C?", "gold": "contested", "a": "refuted"}
+{"k": "w2008|win5|5|cf", "q": "Source Nadal80 is corrected: its experiment was run under high loading, not low loading. After that single event (nothing else changes), what is the status of C1|low loading?", "gold": "supported", "a": "supported"}
+{"k": "w2008|win5|6|cur", "q": "What is the current status of C3|20 C?", "gold": "contested", "a": "refuted"}
+{"k": "w2008|win5|8|cf", "q": "Source Fosca76 is corrected: its experiment was run under high loading, not low loading. After that single event (nothing else changes), what is the status of C1|low loading?", "gold": "contested", "a": "supported"}
+{"k": "w2008|win5|9|cf", "q": "Source Dovin45 is corrected: its experiment was run under 45 C, not 70 C. After that single event (nothing else changes), what is the status of C4|70 C?", "gold": "contested", "a": "contested"}
+{"k": "w2008|win5|9|cur", "q": "What is the current status of C4|70 C?", "gold": "contested", "a": "contested"}
+{"k": "w2007|win5|5|cf", "q": "Source Wenna25 is corrected: its experiment was run under dry air, not 50% humidity. After that single event (nothing else changes), what is the status of C4|50% humidity?", "gold": "contested", "a": "refuted"}
+{"k": "w2008|win5|11|cf", "q": "Source Fosca76 is retracted. After that single event (nothing else changes), what is the status of C1|low loading?", "gold": "contested", "a": "supported"}
+{"k": "w2008|win5|10|cf", "q": "Source Boral10 is corrected: its experiment was run under high loading, not mid loading. After that single event (nothing else changes), what is the status of C1|mid loading?", "gold": "supported", "a": "supported"}
+{"k": "w2008|win5|13|cf", "q": "Source Nadal80 is retracted. After that single event (nothing else changes), what is the status of C1|low loading?", "gold": "supported", "a": "supported"}
+{"k": "w2008|win5|12|cf", "q": "Source Wenna47 is corrected: its experiment was run under 70 C, not 20 C. After that single event (nothing else changes), what is the status of C3|20 C?", "gold": "refuted", "a": "refuted"}
+{"k": "w2008|win5|14|cf", "q": "Source Wenna47 is retracted. After that single event (nothing else changes), what is the status of C3|20 C?", "gold": "refuted", "a": "refuted"}
+{"k": "w2007|win5|2|cf", "q": "Source Istra32 is retracted. After that single event (nothing else changes), what is the status of C4|50% humidity?", "gold": "contested", "a": "refuted"}
+{"k": "w2009|win5|0|cf", "q": "Source Boral92 is retracted. After that single event (nothing else changes), what is the status of C2|70 C?", "gold": "supported", "a": "supported"}
+{"k": "w2009|win5|0|cur", "q": "What is the current status of C2|70 C?", "gold": "supported", "a": "supported"}
+{"k": "w2008|win5|15|cur", "q": "What is the current status of C2|90% humidity?", "gold": "contested", "a": "insufficient"}
+{"k": "w2009|win5|1|cur", "q": "What is the current status of C3|20 C?", "gold": "contested", "a": "insufficient"}
+{"k": "w2006|win5|11|cf", "q": "Source Merino76 is corrected: its experiment was run under 70 C, not 20 C. After that single event (nothing else changes), what is the status of C3|20 C?", "gold": "refuted", "a": "refuted"}
+{"k": "w2009|win5|1|cf", "q": "Source Cresta19 is corrected: its experiment was run under 70 C, not 20 C. After that single event (nothing else changes), what is the status of C3|20 C?", "gold": "supported", "a": "insufficient"}
+{"k": "w2009|win5|2|cf", "q": "Source Wenna64 is corrected: its experiment was run under 20 C, not 45 C. After that single event (nothing else changes), what is the status of C1|45 C?", "gold": "contested", "a": "contested"}
+{"k": "w2008|win5|2|cur", "q": "What is the current status of C3|45 C?", "gold": "contested", "a": "insufficient"}
+{"k": "w2009|win5|4|cf", "q": "Source Cresta66 is corrected: its experiment was run under pH 7, not pH 9. After that single event (nothing else changes), what is the status of C4|pH 9?", "gold": "refuted", "a": "refuted"}
+{"k": "w2009|win5|3|cf", "q": "Source Tarik30 is retracted. After that single event (nothing else changes), what is the status of C3|45 C?", "gold": "supported", "a": "insufficient"}
+{"k": "w2009|win5|4|cur", "q": "What is the current status of C4|pH 9?", "gold": "contested", "a": "contested"}
+{"k": "w2009|win5|2|cur", "q": "What is the current status of C1|45 C?", "gold": "contested", "a": "contested"}
+{"k": "w2008|win5|7|cf", "q": "Source Istra36 is corrected: its experiment was run under 20 C, not 45 C. After that single event (nothing else changes), what is the status of C3|45 C?", "gold": "contested", "a": "insufficient"}
+{"k": "w2009|win5|5|cf", "q": "Source Garrel79 is retracted. After that single event (nothing else changes), what is the status of C2|45 C?", "gold": "refuted", "a": "insufficient"}
+{"k": "w2009|win5|6|cf", "q": "Source Cresta19 is retracted. After that single event (nothing else changes), what is the status of C3|20 C?", "gold": "supported", "a": "insufficient"}
+{"k": "w2009|win5|5|cur", "q": "What is the current status of C2|45 C?", "gold": "contested", "a": "insufficient"}
+{"k": "w2009|win5|7|cur", "q": "What is the current status of C1|70 C?", "gold": "supported", "a": "supported"}
+{"k": "w2009|win5|8|cf", "q": "Source Arden40 is corrected: its experiment was run under 45 C, not 70 C. After that single event (nothing else changes), what is the status of C2|70 C?", "gold": "supported", "a": "supported"}
+{"k": "w2009|win5|9|cf", "q": "Source Cresta66 is retracted. After that single event (nothing else changes), what is the status of C4|pH 9?", "gold": "refuted", "a": "refuted"}
+{"k": "w2009|win5|7|cf", "q": "Source Jovan75 is retracted. After that single event (nothing else changes), what is the status of C1|70 C?", "gold": "supported", "a": "supported"}
+{"k": "w2009|win5|10|cf", "q": "Source Veska87 is retracted. After that single event (nothing else changes), what is the status of C4|pH 9?", "gold": "supported", "a": "supported"}
+{"k": "w2009|win5|14|cf", "q": "Source Nadal70 is corrected: its experiment was run under 20 C, not 45 C. After that single event (nothing else changes), what is the status of C1|45 C?", "gold": "contested", "a": "supported"}
+{"k": "w2008|win5|2|cf", "q": "Source Boral35 is corrected: its experiment was run under 20 C, not 45 C. After that single event (nothing else changes), what is the status of C3|45 C?", "gold": "contested", "a": "insufficient"}
+{"k": "w2009|win5|15|cf", "q": "Source Garrel61 is retracted. After that single event (nothing else changes), what is the status of C3|70 C?", "gold": "supported", "a": "insufficient"}
+{"k": "w2010|win5|0|cf", "q": "Source Jovan39 is retracted. After that single event (nothing else changes), what is the status of C3|dry air?", "gold": "insufficient", "a": "insufficient"}
+{"k": "w2009|win5|11|cf", "q": "Source Garrel75 is corrected: its experiment was run under 20 C, not 70 C. After that single event (nothing else changes), what is the status of C1|70 C?", "gold": "supported", "a": "supported"}
+{"k": "w2010|win5|0|cur", "q": "What is the current status of C3|dry air?", "gold": "supported", "a": "supported"}
+{"k": "w2009|win5|13|cf", "q": "Source Lomax33 is retracted. After that single event (nothing else changes), what is the status of C1|45 C?", "gold": "contested", "a": "contested"}
+{"k": "w2009|win5|15|cur", "q": "What is the current status of C3|70 C?", "gold": "contested", "a": "refuted"}
+{"k": "w2010|win5|1|cur", "q": "What is the current status of C4|high loading?", "gold": "contested", "a": "contested"}
+{"k": "w2010|win5|2|cf", "q": "Source Lomax40 is retracted. After that single event (nothing else changes), what is the status of C4|high loading?", "gold": "supported", "a": "supported"}
+{"k": "w2009|win5|12|cf", "q": "Source Veska27 is corrected: its experiment was run under 70 C, not 45 C. After that single event (nothing else changes), what is the status of C1|45 C?", "gold": "contested", "a": "contested"}
+{"k": "w2009|win5|3|cur", "q": "What is the current status of C3|45 C?", "gold": "contested", "a": "insufficient"}
+{"k": "w2010|win5|1|cf", "q": "Source Tarik55 is corrected: its experiment was run under low loading, not high loading. After that single event (nothing else changes), what is the status of C4|high loading?", "gold": "contested", "a": "contested"}
+{"k": "w2010|win5|3|cur", "q": "What is the current status of C3|90% humidity?", "gold": "contested", "a": "insufficient"}
+{"k": "w2010|win5|4|cur", "q": "What is the current status of C2|70 C?", "gold": "contested", "a": "insufficient"}
+{"k": "w2010|win5|5|cur", "q": "What is the current status of C1|high loading?", "gold": "contested", "a": "insufficient"}
+{"k": "w2010|win5|3|cf", "q": "Source Kelda59 is retracted. After that single event (nothing else changes), what is the status of C3|90% humidity?", "gold": "supported", "a": "insufficient"}
+{"k": "w2008|win5|4|cf", "q": "Source Nadal73 is corrected: its experiment was run under 70 C, not 45 C. After that single event (nothing else changes), what is the status of C3|45 C?", "gold": "contested", "a": "insufficient"}
+{"k": "w2010|win5|7|cur", "q": "What is the current status of C1|low loading?", "gold": "contested", "a": "contested"}
+{"k": "w2010|win5|5|cf", "q": "Source Jovan57 is retracted. After that single event (nothing else changes), what is the status of C1|high loading?", "gold": "refuted", "a": "insufficient"}
+{"k": "w2010|win5|7|cf", "q": "Source Arden94 is corrected: its experiment was run under high loading, not low loading. After that single event (nothing else changes), what is the status of C1|low loading?", "gold": "contested", "a": "contested"}
+{"k": "w2010|win5|9|cur", "q": "What is the current status of C4|low loading?", "gold": "refuted", "a": "insufficient"}
+{"k": "w2010|win5|10|cf", "q": "Source Elmar10 is corrected: its experiment was run under high loading, not low loading. After that single event (nothing else changes), what is the status of C1|low loading?", "gold": "contested", "a": "contested"}
+{"k": "w2010|win5|11|cur", "q": "What is the current status of C1|mid loading?", "gold": "contested", "a": "insufficient"}
+{"k": "w2010|win5|8|cf", "q": "Source Hibo96 is corrected: its experiment was run under 45 C, not 70 C. After that single event (nothing else changes), what is the status of C2|70 C?", "gold": "contested", "a": "insufficient"}
+{"k": "w2010|win5|9|cf", "q": "Source Yelt41 is corrected: its experiment was run under mid loading, not low loading. After that single event (nothing else changes), what is the status of C4|low loading?", "gold": "refuted", "a": "insufficient"}
+{"k": "w2010|win5|12|cf", "q": "Source Zorin75 is corrected: its experiment was run under high loading, not mid loading. After that single event (nothing else changes), what is the status of C1|mid loading?", "gold": "refuted", "a": "insufficient"}
+{"k": "w2010|win5|11|cf", "q": "Source Hibo50 is retracted. After that single event (nothing else changes), what is the status of C1|mid loading?", "gold": "contested", "a": "insufficient"}
+{"k": "w2010|win5|4|cf", "q": "Source Xandu38 is retracted. After that single event (nothing else changes), what is the status of C2|70 C?", "gold": "supported", "a": "insufficient"}
+{"k": "w2011|win5|1|cf", "q": "Source Nadal80 is retracted. After that single event (nothing else changes), what is the status of C4|dry air?", "gold": "contested", "a": "contested"}
+{"k": "w2011|win5|0|cf", "q": "Source Cresta51 is retracted. After that single event (nothing else changes), what is the status of C2|90% humidity?", "gold": "contested", "a": "insufficient"}
+{"k": "w2011|win5|0|cur", "q": "What is the current status of C2|90% humidity?", "gold": "contested", "a": "insufficient"}
+{"k": "w2008|win5|15|cf", "q": "Source Lomax59 is corrected: its experiment was run under dry air, not 90% humidity. After that single event (nothing else changes), what is the status of C2|90% humidity?", "gold": "refuted", "a": "insufficient"}
+{"k": "w2011|win5|1|cur", "q": "What is the current status of C4|dry air?", "gold": "contested", "a": "contested"}
+{"k": "w2010|win5|6|cf", "q": "Source Rusta84 is corrected: its experiment was run under mid loading, not high loading. After that single event (nothing else changes), what is the status of C1|high loading?", "gold": "contested", "a": "insufficient"}
+{"k": "w2011|win5|3|cf", "q": "Source Elmar66 is corrected: its experiment was run under pH 5, not pH 7. After that single event (nothing else changes), what is the status of C1|pH 7?", "gold": "contested", "a": "supported"}
+{"k": "w2011|win5|3|cur", "q": "What is the current status of C1|pH 7?", "gold": "contested", "a": "contested"}
+{"k": "w2011|win5|6|cf", "q": "Source Jovan29 is corrected: its experiment was run under 90% humidity, not dry air. After that single event (nothing else changes), what is the status of C2|dry air?", "gold": "supported", "a": "insufficient"}
+{"k": "w2011|win5|6|cur", "q": "What is the current status of C2|dry air?", "gold": "contested", "a": "refuted"}
+{"k": "w2011|win5|5|cf", "q": "Source Zorin65 is retracted. After that single event (nothing else changes), what is the status of C1|pH 7?", "gold": "contested", "a": "contested"}
+{"k": "w2010|win5|14|cf", "q": "Source Nadal95 is corrected: its experiment was run under high loading, not mid loading. After that single event (nothing else changes), what is the status of C1|mid loading?", "gold": "contested", "a": "insufficient"}
+{"k": "w2010|win5|15|cf", "q": "Source Xandu38 is corrected: its experiment was run under 45 C, not 70 C. After that single event (nothing else changes), what is the status of C2|70 C?", "gold": "supported", "a": "insufficient"}
+{"k": "w2011|win5|9|cf", "q": "Source Orsk89 is retracted. After that single event (nothing else changes), what is the status of C1|pH 9?", "gold": "contested", "a": "supported"}
+{"k": "w2011|win5|8|cur", "q": "What is the current status of C2|50% humidity?", "gold": "supported", "a": "insufficient"}
+{"k": "w2011|win5|9|cur", "q": "What is the current status of C1|pH 9?", "gold": "contested", "a": "contested"}
+{"k": "w2011|win5|4|cf", "q": "Source Solen41 is retracted. After that single event (nothing else changes), what is the status of C4|90% humidity?", "gold": "refuted", "a": "insufficient"}
+{"k": "w2011|win5|11|cur", "q": "What is the current status of C1|pH 5?", "gold": "supported", "a": "insufficient"}
+{"k": "w2011|win5|11|cf", "q": "Source Arden75 is corrected: its experiment was run under pH 7, not pH 5. After that single event (nothing else changes), what is the status of C1|pH 5?", "gold": "insufficient", "a": "insufficient"}
+{"k": "w2011|win5|10|cf", "q": "Source Solen41 is corrected: its experiment was run under 50% humidity, not 90% humidity. After that single event (nothing else changes), what is the status of C4|90% humidity?", "gold": "refuted", "a": "insufficient"}
+{"k": "w2011|win5|12|cur", "q": "What is the current status of C3|pH 9?", "gold": "contested", "a": "contested"}
+{"k": "w2011|win5|14|cf", "q": "Source Elmar94 is retracted. After that single event (nothing else changes), what is the status of C3|pH 7?", "gold": "refuted", "a": "refuted"}
+{"k": "w2010|win5|13|cf", "q": "Source Kelda59 is corrected: its experiment was run under dry air, not 90% humidity. After that single event (nothing else changes), what is the status of C3|90% humidity?", "gold": "supported", "a": "insufficient"}
+{"k": "w2011|win5|13|cf", "q": "Source Elmar77 is corrected: its experiment was run under pH 5, not pH 9. After that single event (nothing else changes), what is the status of C3|pH 9?", "gold": "contested", "a": "contested"}
+{"k": "w2011|win5|2|cf", "q": "Source Zorin18 is retracted. After that single event (nothing else changes), what is the status of C2|90% humidity?", "gold": "contested", "a": "insufficient"}
+{"k": "w2011|win5|14|cur", "q": "What is the current status of C3|pH 7?", "gold": "contested", "a": "refuted"}
+{"k": "w2011|win5|4|cur", "q": "What is the current status of C4|90% humidity?", "gold": "contested", "a": "insufficient"}
+{"k": "w2011|win5|7|cf", "q": "Source Quill43 is retracted. After that single event (nothing else changes), what is the status of C2|90% humidity?", "gold": "contested", "a": "insufficient"}
+{"k": "w2011|win5|8|cf", "q": "Source Kelda92 is corrected: its experiment was run under dry air, not 50% humidity. After that single event (nothing else changes), what is the status of C2|50% humidity?", "gold": "insufficient", "a": "insufficient"}
+{"k": "w2011|win5|12|cf", "q": "Source Tarik69 is corrected: its experiment was run under pH 5, not pH 9. After that single event (nothing else changes), what is the status of C3|pH 9?", "gold": "refuted", "a": "refuted"}
+{"k": "w2011|win5|15|cf", "q": "Source Solen29 is corrected: its experiment was run under dry air, not 90% humidity. After that single event (nothing else changes), what is the status of C4|90% humidity?", "gold": "supported", "a": "insufficient"}

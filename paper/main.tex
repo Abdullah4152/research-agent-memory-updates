@@ -1,0 +1,666 @@
+\documentclass{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{booktabs}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage{amsthm}
+\usepackage{comment}
+\usepackage{wrapfig}
+\usepackage{nicefrac}
+\usepackage{microtype}
+\usepackage[table]{xcolor}
+\usepackage{graphicx}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{multirow}
+\usepackage{colortbl}
+\usepackage{float}
+\usepackage{icml2026}
+\makeatletter\renewcommand{\icmlauthor}[2]{\mbox{\bf Anonymous Authors}}\makeatother
+
+% ---------------------------------------------------------------------------
+% Revision markup relative to the previous (NeurIPS / ICLR) version.
+%   ...   new text, shown in GREEN
+%     removed text, shown in RED
+%   addblock / delblock environments do the same for whole paragraphs.
+% \markedtrue gives the marked version; final_clean.tex has all markup resolved.
+% ---------------------------------------------------------------------------
+\newif\ifmarked \markedfalse
+\definecolor{revisiongreen}{RGB}{0,120,45}
+\definecolor{revisionred}{RGB}{190,30,35}
+\newcommand{\add}[1]{\ifmarked{\color{revisiongreen}#1}\else#1\fi}
+\newcommand{\del}[1]{\ifmarked{\color{revisionred}#1}\else\ignorespaces\fi}
+\newcommand{\movednote}[1]{\ifmarked{\color{revisiongreen}\textbf{[#1]}}\fi}
+\newcommand{\addcolor}{\ifmarked\color{revisiongreen}\fi}
+\newcommand{\delcolor}{\ifmarked\color{revisionred}\fi}
+\ifmarked
+  \newenvironment{addblock}{\begingroup\color{revisiongreen}}{\endgroup}
+  \newenvironment{delblock}{\begingroup\color{revisionred}}{\endgroup}
+  \newenvironment{cutblock}{\begingroup\color{revisionred}}{\endgroup}
+\else
+  \newenvironment{addblock}{}{}
+  \excludecomment{delblock}
+  \excludecomment{cutblock}
+\fi
+\newtheorem{proposition}{Proposition}
+
+% Prevent LaTeX from stretching text vertically to fill the page.
+\raggedbottom
+
+\newcommand{\scimem}{scientific memory}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\icmltitlerunning{Position: Evaluate Research-Agent Memory by the Updates It Supports}
+
+\begin{document}
+
+\twocolumn[
+\icmltitle{Position: Evaluate Research-Agent Memory by the Updates It Supports}
+\begin{icmlauthorlist}
+\icmlauthor{Anonymous Author(s)}{anon}
+\end{icmlauthorlist}
+\icmlaffiliation{anon}{Anonymous Institution}
+\icmlcorrespondingauthor{Anonymous}{anon@example.org}
+\icmlkeywords{agent memory, evaluation, belief revision, scientific agents}
+\vskip 0.3in
+]
+\makeatletter\global\icml@noticeprintedtrue\makeatother % no affiliation or notice footer
+
+\begin{abstract}
+
+Memory benchmarks score whether an agent recalls what it was told. This position paper argues that, for research agents, this test is not enough. Chat memory overwrites; scientific evidence aggregates. Whether a conclusion survives a retraction depends on which independent, in-scope sources still support it, so a memory that keeps only its conclusions and one that keeps their support give the same answers today and different answers after the first retraction. No benchmark that scores current statuses on a fixed history can tell them apart. Research-agent memory should therefore be evaluated by the updates it supports. A benchmark should pose retractions, corrections, duplicate reports and evidence-free objections, balanced between events that should and should not change an answer; score the answers against a published update policy instead of a model judge; and report every score next to an oracle given the true evidence state. In a judge-free study on three models that all answer correctly from the true state, ranking memories by current answers and by answers after one hypothetical event disagrees on 15 to 20 of 63 same-model pairs. The disagreement recurs on real retraction chains, on histories longer than the reading window and, where memories must compress, across eight write prompts, and retrieval changes its answer after most duplicate reports and evidence-free objections. Added to LongMemEval, the probes put a fact list 38--45 points behind one that kept what a retraction needs on the balanced score, which the benchmark's own questions place within 8 points.
+\end{abstract}
+\vspace{-0.22in}
+\section{Introduction}
+\label{sec:intro}
+
+Long-term memory has become a central objective in language-agent research as emerging deployments assume interaction beyond a single session \citep{he2026memoryarena,hu2026memoryagentbench,yehudai2025agentsurvey}. Agents are therefore expected to preserve historical information \citep{wu2025longmemeval,maharana2024locomo}, previously observed information \citep{zhao2026lmeb,wu2025longmemeval}, and ongoing tasks over time \citep{he2026memoryarena,hu2026memoryagentbench}. Prior research on personal conversation \citep{wu2025longmemeval,maharana2024locomo}, episodic recall \citep{shu2026remem,hu2026memoryagentbench}, long-context question answering \citep{liu2024lostinthemiddle,bai2024longbench,hsieh2024ruler}, and retrieval-augmented generation \citep{lewis2020rag,gao2023alce,katsis2025mtrag} is largely motivated by this requirement, with evaluation primarily organized around preservation and retrieval of prior information \citep{zhao2026lmeb,he2026memoryarena,wu2025longmemeval}. Long-context benchmarks (e.g., \citealp{bai2024longbench,hsieh2024ruler}) evaluate preservation as context length increases; retrieval-augmented generation benchmarks (e.g., \citealp{lewis2020rag,katsis2025mtrag}) evaluate whether retrieved information supports responses; episodic-recall benchmarks (e.g., \citealp{shu2026remem,he2026memoryarena,hu2026memoryagentbench}) evaluate preservation of interaction histories and prior actions; and long-term dialogue benchmarks (e.g., \citealp{wu2025longmemeval,maharana2024locomo,zheng2026lifedialbench}) evaluate temporal updates across sessions. Thus, although these benchmarks share access to history or retrieved information, their metrics measure what is recalled, not how information changes over time. 
+
+This limitation matters most for research agents \citep{lu2024aiscientist,moussa2025scholareval,yehudai2025agentsurvey}, whose memory must track evidence rather than facts: which sources support each claim, under which conditions, and which of them have since been retracted or corrected. A memory can retrieve every relevant passage and still reach the wrong conclusion after a retraction, if it kept the conclusion but not what the conclusion rests on. Proposition~\ref{prop:insuff} makes this exact: two memories can agree on every current status, and on any check computed from current statuses, yet differ after one retraction. Prior benchmarks \citep{wu2025longmemeval,maharana2024locomo,zheng2026lifedialbench,dasigi2021qasper,wadden2020scifact,thorne2018fever,gao2023alce,min2023factscore,zhao2026papermind,moussa2025scholareval} test parts of this, such as temporal updating, support and refutation, provenance and scientific reasoning, but rarely whether one memory keeps what later updates of the same question need.
+
+
+
+
+\begin{center}
+\vspace{-0.3cm}
+\setlength{\fboxsep}{8pt}
+\colorbox{pink!8}{
+\begin{minipage}{0.92\linewidth}
+\scriptsize
+
+\textbf{Our position: research-agent memory must be evaluated by the updates it supports, not by recall alone.} Chat memory overwrites; scientific evidence aggregates. A memory that keeps only its latest conclusions can pass every current-status test and fail the first retraction, and no test of current statuses on a fixed history can tell it from a memory that kept the evidence. The question is not whether agents should store everything (a transcript read whole passes) but whether a benchmark can see what compression loses. It can, if it does three things: \emph{balance} events that should change an answer against events that should not, including duplicates and objections that carry no evidence; \emph{publish the update policy} that defines the right answer instead of delegating it to a judge; and report every score next to an \emph{oracle} given the true evidence state. Where sources are named, asking the memory which sources support each status is a cheap companion, not a substitute: only events reveal a memory that yields to duplicates and objections. Benchmarks that do none of these will keep rewarding memories that forget why they believe what they believe.
+\end{minipage}
+}
+\end{center}
+
+
+We argue the position in three steps. A principle (\S\ref{sec:evaluation-object}): what a research agent must keep is not the latest conclusion but what each conclusion rests on. An observation (Proposition~\ref{prop:insuff}): no evaluation of current statuses on a fixed history can detect that this was lost. And evidence (\S\ref{sec:cfstudy}): in a judge-free study on three models that all answer correctly from the true state, current answers and answers after one hypothetical event rank memories differently in a quarter to a third of pairs, and the failures are the ones the principle predicts: retrieval yields to duplicates and objections, and memories that lost their sources abstain or answer wrong. The proposition is elementary; the contestable claims are what follows for benchmark design: status-preserving events, a published update policy, an oracle arm, and hypothetical probes on one fixed memory as a valid and cheaper diagnostic.
+
+\noindent\textbf{Contributions.} This paper makes three contributions.\nopagebreak
+\begin{itemize}\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}\setlength{\topsep}{2pt}
+\item \emph{A position with its argument:} current memory evaluation is not enough to judge scientific memory, because chat memory overwrites while scientific evidence aggregates (\S\ref{sec:evaluation-object}); an evaluation scoring only current statuses cannot separate a memory that keeps what each conclusion rests on from one that keeps only the conclusion (Proposition~\ref{prop:insuff}), and benchmarks scored on status-changing events alone reproduce our ranking of designs but cannot see a memory that revises on every event, which only status-preserving events expose (\S\ref{sec:counterfactual}).
+\item \emph{Counterfactual-update evaluation:} events balanced between status-changing and status-preserving cases, scored against a published update policy and posed hypothetically to one fixed memory, which is cheaper than delivering them and separates ``cannot tell'' from ``wrong'', reported as right, undetermined and wrong, with an oracle arm that separates what the memory keeps from the reader's use of the policy (\S\ref{sec:counterfactual}).
+\item \emph{Evidence on three models} (\S\ref{sec:cfstudy}): a judge-free study with oracle and no-memory arms showing that current status and the probes disagree about a quarter to a third of same-model pairs of memories, mostly pairs involving memories that drop support, that the loss lies mostly in the memory and not in the reader, and that the probes carry over to delivered events and LongMemEval (Appendices~\ref{app:cfres} and~\ref{app:lme}).
+
+\end{itemize}
+
+\section{The Evaluation Object: Scientific Memory vs. Chat History}
+\label{sec:evaluation-object}
+
+Chat-history memory is scored on whether a response agrees with the interaction history or with retrieved text \citep{wu2025longmemeval,maharana2024locomo,gao2023alce}. A research memory must instead support the right status as evidence keeps arriving, which ties it to belief revision and truth maintenance \citep{alchourron1985theorychange,doyle1979tms}. It can fail while retrieving well: by merging contradictory reports into false agreement, by carrying a result outside the conditions it was obtained under \citep{lebo2013provo}, by keeping a conclusion after its support was retracted, or by turning an open question into a confident answer. Long context does not remove the problem once the history outgrows the window or the memory is compressed \citep{liu2024lostinthemiddle,bai2024longbench,packer2023memgpt,park2023generativeagents}.
+
+\begin{center}
+\vspace{-0.3cm}
+\setlength{\fboxsep}{8pt}
+\colorbox{blue!8}{
+\begin{minipage}{0.92\linewidth}
+\scriptsize
+Consider a research agent that tracks, across sessions, the claim that the amyloid-$\beta$ assembly A$\beta$*56 impairs memory in Tg2576 mice \citep{lesne2006amyloid}. Its sources include the original report and, say, a follow-up from the same group using the same preparations. When the original paper is retracted, as it was in 2024, the claim's status depends on what remains: whether any independent support survives under the same condition, and whether the follow-up counts as independent. A memory that kept only ``A$\beta$*56 impairs memory: supported'' answers every question correctly until the retraction and cannot say what the retraction does; a memory that kept the sources, their independence and their scope can. A counterfactual probe asks this before any retraction happens. Appendix~\ref{app:state-policy} writes the update policy for this case.
+\end{minipage}
+}
+\end{center}
+
+\textbf{Chat memory overwrites; scientific evidence aggregates}\textbf{.} When a user says ``I moved to Lyon'', the newer statement replaces the older one, and chat-memory benchmarks score exactly this latest-value rule \citep{wu2025longmemeval,maharana2024locomo}. A new paper replaces nothing: it adds one observation to a pool, and the conclusion is a function of the whole pool. A user can retract too (``I never moved''); the difference is support, not retraction: a personal fact has one source whose latest word wins, while a scientific claim rests on several sources of different scope, so removing one may or may not change it. Four features of that function have no counterpart in chat. \emph{Independence}: two reports of one experiment count once. \emph{Scope}: a correction can move an observation to another condition without changing its value. \emph{Non-monotone removal}: what a retraction leaves depends on what else is in the pool. \emph{Social pressure is not evidence}: a colleague's insistence or a change in search ranking should change nothing. In practice the aggregation rule is set by people, as in GRADE \citep{guyatt2008grade} and living systematic reviews \citep{elliott2014living}; a benchmark's update policy $\Gamma$ should be written the same way and published. Of the four, non-monotone removal is the one a benchmark that scores only the latest value, with no later retraction, cannot test even in principle, because it requires remembering what a conclusion rests on, and it is what our probes target.
+
+
+
+
+
+\section{Why Current Benchmarks Do Not Isolate Scientific Memory}
+\label{sec:gap}
+
+Our position is not that these benchmark families are insufficient individually; LongMemEval \citep{wu2025longmemeval}, for example, already tests temporal updates and abstention. What none of them scores is whether one memory keeps the support that later updates of the same question need. Appendix~\ref{app:state-policy} works a published policy through a real retraction.
+
+\textbf{Recent update benchmarks.} Several benchmarks now test realized updates. LongMemEval tests knowledge updates and abstention \citep{wu2025longmemeval}. MEME scores cascade, absence and deletion tasks, requires answers to be correct before and after a change, and reports a gold-facts ceiling \citep{jung2026meme}. ClawArena scores belief revision against hidden ground truth \citep{ji2026clawarena}. MemConflict separates answer correctness from memory retrieval \citep{tao2026memconflict}, MemFail localizes failures to summarization, storage and retrieval \citep{garg2026memfail}, and EvoMemBench and ES-MemEval study evolving memory \citep{wang2026evomembench,chen2026esmemeval}. Knowledge-editing, belief-revision, temporal-QA and knowledge-conflict benchmarks test single facts stored in weights, revision within one context, facts that change over time and how models weigh disagreeing sources \citep{meng2022locating,zhong2023mquake,cohen2023ripple,wilie2024beliefr,jang2022temporalwiki,liska2022streamingqa,kasai2023realtimeqa,xie2024adaptive,xu2024knowledgeconflicts,wan2024evidence,wang2025conflicting}, not claims resting on several sources in an external store. Concurrent work comes closer. SciValidityBench scores whether a scientific agent uses a remembered result only when its validity state permits, with programmatically computed gold and paired histories whose answer must flip or stay \citep{pan2026scivaliditybench}; STALE and MemTrace test whether an agent notices that a later observation invalidates a personal memory \citep{chao2026stale,long2026memtrace}; StaleBench shows that retrieval metrics can rank memory policies backwards on real updating facts \citep{murshed2027stalebench}; PACMI propagates invalidation through a provenance graph \citep{wang2026pacmi}; ConMem uses counterfactual scenarios to decide what to store \citep{zhang2026conmem}; and LongMemEval-V2 and full-text scientific-memory benchmarks score recall of agent experience and of evidence under a budget \citep{wu2026longmemevalv2,sheverev2026beyond}. SciValidityBench is the closest: its paired histories differ in what the agent was shown, so a gap between them mixes what was written with how it is used; our probes hold one written memory fixed, vary only the hypothetical future and read each score next to an oracle, and they need no new histories, so they can be added to an existing benchmark's items (Section~\ref{sec:cfstudy} does so for LongMemEval). Table~\ref{tab:prior} summarizes what the closest of them score. Parts of our proposal exist separately: SciValidityBench pairs histories whose decision must flip or stay, MEME reports a gold-facts ceiling and RippleEdits tests facts that should not change. What is new is the combination: hypothetical events posed to one fixed memory, balanced, and read against the same model given the true state (\S\ref{sec:counterfactual}).
+\begin{table*}[t]
+\vspace{-0.2cm}
+\caption{What closely related benchmarks score. Hyp.: the probed event is hypothetical and never enters memory. Bal.: status-preserving events are scored alongside status-changing ones. Oracle: a ceiling given gold information. Support: the sources behind a status are scored. $\times$: not scored. As we read the cited papers.}
+\label{tab:prior}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\rowcolors{2}{gray!8}{white}
+\begin{tabular}{lcccccc}
+\toprule
+\rowcolor{gray!25}
+\textbf{Benchmark} & \textbf{Updates} & \textbf{Hyp.} & \textbf{Bal.} & \textbf{Oracle} & \textbf{Support} & \textbf{No judge} \\
+\midrule
+LoCoMo \citep{maharana2024locomo} & $\times$ & $\times$ & $\times$ & $\times$ & $\times$ & \checkmark \\
+LongMemEval \citep{wu2025longmemeval} & \checkmark & $\times$ & $\times$ & $\times$ & $\times$ & $\times$ \\
+MemoryAgentBench \citep{hu2026memoryagentbench} & \checkmark & $\times$ & $\times$ & $\times$ & $\times$ & partly$^b$ \\
+MEME \citep{jung2026meme} & \checkmark & $\times$ & partly$^a$ & \checkmark & $\times$ & $\times$ \\
+ClawArena \citep{ji2026clawarena} & \checkmark & $\times$ & $\times$ & $\times$ & $\times$ & partly$^b$ \\
+MemConflict \citep{tao2026memconflict} & \checkmark & $\times$ & $\times$ & $\times$ & retrieval & $\times$ \\
+MQuAKE \citep{zhong2023mquake} & \checkmark & $\times$ & $\times$ & $\times$ & $\times$ & \checkmark \\
+RippleEdits \citep{cohen2023ripple} & \checkmark & $\times$ & partly$^c$ & $\times$ & $\times$ & \checkmark \\
+STALE \citep{chao2026stale} & \checkmark & $\times$ & $\times$ & $\times$ & $\times$ & $\times$ \\
+StaleBench \citep{murshed2027stalebench} & \checkmark & $\times$ & $\times$ & $\times$ & $\times$ & \checkmark \\
+PACMI \citep{wang2026pacmi} & \checkmark & $\times$ & $\times$ & $\times$ & \checkmark & $\times$ \\
+ConMem \citep{zhang2026conmem} & $\times$ & \checkmark & $\times$ & $\times$ & $\times$ & $\times$ \\
+SciValidityBench \citep{pan2026scivaliditybench} & \checkmark & $\times$ & partly$^d$ & $\times$ & partly$^e$ & \checkmark \\
+Protocol proposed here$^f$ & \checkmark & \checkmark & \checkmark & \checkmark & \checkmark & \checkmark \\
+\bottomrule
+\end{tabular}
+\rowcolors{2}{white}{white}
+\\[2pt]{\raggedright\tiny $^a$Answers must be correct before and after a change. $^b$Some tasks or formats are rule-checked. $^c$Facts an edit should leave unchanged are also tested. $^d$Paired histories whose decision must flip or stay. $^e$One memory view is a typed validity ledger. $^f$What the protocol asks for, not a released benchmark; parts of it appear in rows marked a, c and d. Knowledge-editing benchmarks edit weights, not an agent's memory.\par}
+\vspace{-0.3cm}
+\end{table*}
+
+
+\textbf{What a memory must keep.} Not every record matters: a component matters exactly when losing it merges two histories whose futures differ (\S\ref{sec:counterfactual}). We test three: the provenance of each source, including whether two reports are independent; the condition each result applies to; and revisions.
+
+
+\section{\texorpdfstring{Counterfactual-Update Evaluation}{Counterfactual-Update Evaluation}}
+\label{sec:framework}
+
+This section states what adequacy means for scientific memory, proves that current-status evaluation cannot test it, and tests it on three models with oracle arms.
+
+
+
+\subsection{\texorpdfstring{A Criterion That Current Statuses Cannot Test}{A Criterion That Current Statuses Cannot Test}}
+\label{sec:counterfactual}
+
+\textbf{Adequacy is defined by futures.} Let $h$ be a history of evidence events and $A(h)$ the statuses that a published policy $\Gamma$ assigns after $h$. Following the Myhill--Nerode construction \citep{nerode1958}, write $h\equiv h'$ when $A(hu)=A(h'u)$ for every admissible continuation $u$, including the empty one. A memory $m$ is \emph{adequate} if $m(h)=m(h')$ implies $h\equiv h'$: it never merges histories whose futures differ. The criterion fixes no storage format; a transcript is adequate, and so is a ledger of live sources per claim and condition.
+
+\begin{proposition}
+\label{prop:insuff}
+Suppose that under $\Gamma$ a claim held by one supporting source and the same claim held by two independent supporting sources have the same status, and that retracting one source changes the first status but not the second. Then there are histories $h,h'$ with $A(h)=A(h')$ and an update $u$ with $A(hu)\neq A(h'u)$. Hence (i) a memory that stores only $A(h)$ is not adequate, and (ii) no evaluation based only on current statuses can separate an adequate memory from an inadequate one with the same current statuses.
+\end{proposition}
+\noindent\emph{Proof.} Let $h$ contain one supporting source $s_1$ and $h'$ contain $s_1$ and an independent $s_2$, and let $u$ retract $s_1$. Then $A(h)=A(h')$ but $A(hu)\neq A(h'u)$; a memory storing $A(\cdot)$ maps $h$ and $h'$ together, giving (i), and a memory storing $h$ gives the same current statuses, giving (ii).\hfill$\square$
+
+The result is elementary: the equivalence is the one behind predictive state representations \citep{littman2001psr}, bisimulation \citep{givan2003equivalence} and truth-maintenance systems \citep{doyle1979tms,dekleer1986atms}, iterated belief revision already holds that a belief set does not fix its own revision \citep{darwiche1997iterated,hansson1999textbook}, and a counterfactual probe is a Ramsey-test query \citep{gardenfors1986ramsey}. Probes can show inadequacy but not certify adequacy. What is new is the consequence for memory benchmarks, which score current statuses. Adequacy is all-or-nothing and depends on which continuations are admissible; the probes estimate a graded quantity, the share of sampled one-step continuations after which the memory supports the status $\Gamma$ assigns, which is 100\% for an adequate memory under any sampling and falls with the weight of continuations on which merged histories differ. That quantity depends on which continuations are sampled, so a benchmark should publish its event distribution along with $\Gamma$; and one-step probes cannot see failures that need two events, such as a retraction followed by a correction of the remaining source.
+
+\textbf{Why realized updates do not close the gap.} Benchmarks in which an update actually happens (knowledge-update questions in LongMemEval, cascades and deletions in MEME, ClawArena) will catch a conclusion-only memory once a retraction arrives, so the claim is not that the loss is undetectable in principle. As usually built, they measure it with three confounds. Their probed events are almost all status-changing, so a memory that revises on every event, including duplicate reports and evidence-free objections, is rewarded; balance removes this. Delivered as real sessions, the retractions and corrections that change a status reproduce our ranking of the six designs (Appendix~\ref{app:prompts3}). What they miss is over-updating: retrieval changes its answer after most duplicate reports and evidence-free objections (Figure~\ref{fig:memory}a), and a benchmark of status-changing events scores that as success. A support audit catches a memory that kept too little; only balanced events catch one that moves too readily. Among our six designs, balance reorders no ranking; what it changes is the verdict on a design that over-updates: retrieval answers 4--25\% of duplicates and objections right, against 67\% of new observations, so a benchmark without status-preserving events never sees its worst failure. A realized retraction must be written and then used, so a wrong answer cannot tell a failure to record from a failure to use; and each history is observed under one future, while $h$ and $h'$ differ only on some. Hypothetical probes on one fixed memory remove these two as well, at lower cost, and separate ``cannot tell'' from ``wrong''. What a realized-update benchmark needs from this paper is therefore balance, a published policy and an oracle arm; hypothetical delivery is the cheaper and more diagnostic form, not a requirement.
+
+\textbf{The position, made operational.} \emph{Research-agent memory should be evaluated by counterfactual update: the status it supports after hypothetical retractions and corrections, balanced between events that change the status and events that do not, scored against a published $\Gamma$ without a model judge wherever $\Gamma$ is computable, and reported as a gap to the same model given the true evidence state.} \emph{Balance} is what a ranking needs: it makes a memory that never updates and always answers score exactly 50\%, and delivered as real events, balanced probes rank designs as hypothetical ones do (\S\ref{sec:cfstudy}). The \emph{oracle} arm separates memory from reasoning. \emph{Hypothetical} events are the cheaper and more diagnostic delivery: they never enter the memory, so one fixed memory can be probed on many futures without confounding a failure to write the event with a failure to use what was kept.
+
+\subsection{\texorpdfstring{Evidence on Three Models}{Evidence on Three Models}}
+\label{sec:cfstudy}
+\begin{table*}[t]
+\caption{Current-status accuracy (Cur.) and, after one hypothetical retraction or correction, the share of probes answered right (Right), ``undetermined'' (Und.) and confidently wrong (Wr.), \%, one probe per call. Probes are balanced between status-changing and status-preserving events, so Right is balanced accuracy and a memory that never updates gets 50 right. W: worlds completed by all three models. Shaded: memories other than the conclusion-only control at 70--90\% current status, which a current-status benchmark would rank as comparable. World-clustered 95\% intervals are in Table~\ref{tab:main}.}
+\label{tab:compact}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\rowcolors{2}{gray!8}{white}
+\begin{tabular}{lc cccc c cccc c cccc}
+\toprule
+& & \multicolumn{4}{c}{\textbf{Nemotron-3.5-Super}} && \multicolumn{4}{c}{\textbf{Nemotron-3-Ultra}} && \multicolumn{4}{c}{\textbf{MiniMax-M3.1}}\\
+\cmidrule(lr){3-6}\cmidrule(lr){8-11}\cmidrule(lr){13-16}
+\textbf{Memory} & \textbf{W} & Cur. & Right & Und. & Wr. && Cur. & Right & Und. & Wr. && Cur. & Right & Und. & Wr.\\
+\midrule
+Transcript (\textsc{Full}) & 12 & 100 & 99 & 0 & 1 && 100 & 100 & 0 & 0 && 100 & 100 & 0 & 0\\
+Prose summary (\textsc{Summary}) & 12 & \cellcolor{yellow!25}73 & \cellcolor{yellow!25}74 & \cellcolor{yellow!25}13 & \cellcolor{yellow!25}12 && 99 & 98 & 0 & 2 && \cellcolor{yellow!25}84 & \cellcolor{yellow!25}90 & \cellcolor{yellow!25}0 & \cellcolor{yellow!25}10\\
+Source ledger (\textsc{Ledger}) & 12 & 99 & 100 & 0 & 0 && 92 & 87 & 2 & 12 && \cellcolor{yellow!25}70 & \cellcolor{yellow!25}74 & \cellcolor{yellow!25}3 & \cellcolor{yellow!25}23\\
+Fact list, neutral prompt (\textsc{Facts}) & 12 & \cellcolor{yellow!25}80 & \cellcolor{yellow!25}11 & \cellcolor{yellow!25}82 & \cellcolor{yellow!25}6 && \cellcolor{yellow!25}87 & \cellcolor{yellow!25}48 & \cellcolor{yellow!25}50 & \cellcolor{yellow!25}2 && \cellcolor{yellow!25}77 & \cellcolor{yellow!25}84 & \cellcolor{yellow!25}2 & \cellcolor{yellow!25}14\\
+BM25 over sessions (\textsc{Rag}) & 12 & 66 & 43 & 0 & 57 && 66 & 42 & 2 & 56 && 68 & 43 & 1 & 56\\
+\midrule
+Letta (re-impl.) & 12 & \cellcolor{yellow!25}80 & \cellcolor{yellow!25}74 & \cellcolor{yellow!25}0 & \cellcolor{yellow!25}26 && 91 & 81 & 4 & 15 && \cellcolor{yellow!25}85 & \cellcolor{yellow!25}74 & \cellcolor{yellow!25}0 & \cellcolor{yellow!25}26\\
+Notes file & 12 & 42 & 54 & 11 & 35 && \cellcolor{yellow!25}72 & \cellcolor{yellow!25}72 & \cellcolor{yellow!25}27 & \cellcolor{yellow!25}1 && 47 & 58 & 7 & 34\\
+\midrule
+Conclusions only (\textsc{Verdict}) & 12 & 87 & 1 & 97 & 2 && 72 & 2 & 97 & 1 && 66 & 8 & 69 & 23\\
+Oracle: true state & 12 & 100 & 100 & 0 & 0 && 100 & 100 & 0 & 0 && 100 & 100 & 0 & 0\\
+No memory & 12 & 0 & 10 & 11 & 79 && 0 & 2 & 88 & 10 && 0 & 10 & 0 & 90\\
+\bottomrule
+\end{tabular}
+\rowcolors{2}{white}{white}
+\vspace{-0.3cm}
+\end{table*}
+
+
+\textbf{Study.} We built 12 fictional research worlds, each following four claims under three conditions through 20 sessions (about 66,000 characters) of observations, retractions, corrections, duplicate reports and evidence-free objections, with gold statuses computed from a published policy. On each of three models (Nemotron-3.5-Super-120B, Nemotron-3-Ultra-550B and MiniMax-M3.1; Super, Ultra and MiniMax below), eight memories are kept: the full transcript, BM25 retrieval of 3 of the 20 sessions, a prose summary, a fact list written under a neutral prompt, conclusions only, a ledger of live sources, and a Letta-style core memory and an agent-kept notes file; a re-implementation of Mem0's prompts failed a sanity check and is excluded from every comparison (Appendix~\ref{app:cfres}). Each memory then answers 12 to 16 hypothetical events per world, half of which change the probed status, one per call, with ``undetermined'' allowed; an oracle arm reads the true state. No model judge is used. Appendix~\ref{app:cfres} gives the design, every number and the robustness checks; here we report what bears on the position. An honest ``undetermined'' is worse than the right status after a retraction but better than a confident error, so we score it three ways: as wrong (the strict score of our tables), as half credit, and as no change. Every table splits right, undetermined and confidently wrong, and each claim below holds under all three scorings unless marked. The one-probe-per-call protocol and the oracle arm were added after the predictions were fixed (Appendix~\ref{app:pre}), so the study is exploratory rather than confirmatory.
+
+\textbf{Claim 1: current status misses differences in updating, and can rank memories the wrong way.} Appendix Figure~\ref{fig:claim1} places every memory by both measures. Where current status puts memories at 70--90\%, so that a current-status benchmark would call them comparable, the probes spread them from 11 to 90\% (53 to 90\% with ``undetermined'' counted as no change), or from 1\% with the conclusion-only control. Over the 63 same-model pairs the two measures disagree on 15 to 20, depending on how ``undetermined'' is scored (Appendix~\ref{app:pairs} lists every pair). Part of this is low power: with 12 worlds current status leaves 21 pairs unseparated, and only 4 of them are shown equivalent within 10 points. The cleanest case is Super's fact list against its core memory: equivalent on current status (interval $[-5, 6]$) and 22 to 63 points apart on the probes under every scoring, all intervals excluding zero. But on the same worlds the probes separate 10 of those 21, by a median of 36 points, and give the larger standardized difference in 40 of 63 pairs: at the same cost they resolve differences that current status does not. The gap grows with compression, though this is supporting evidence: across eight write prompts, memories capped at 1,000 characters disagree on 26 of 71 pairs and at 4,000 characters on 10 of 84 (Appendix~\ref{app:robust}), but the 1,000-character sweep is incomplete on MiniMax, and at 4,000 characters most prompts reach the ceiling, which by itself lowers disagreement. \textbf{It can rank memories the wrong way.} Once the history outgrows the reading window, current status puts Super's fact list 13 points above the full transcript and the probes put it 79 points below, every interval excluding zero under all three scorings (Appendix~\ref{app:long}); within the window two such reversals on Super hold only under the strict score (Appendix~\ref{app:pairs}). Memory systems are compared and chosen by exactly such current-answer accuracy \citep{chhikara2025mem0,packer2023memgpt}.
+
+\textbf{Claim 2: what the memory kept explains most of the gap.} Every model scores 100\% from the true state, and 98--100\% when that state is written out as prose, a fact list or a ledger (Appendix~\ref{app:robust}), so the gaps are not the cost of reading. One neutral prompt yields fact lists that score 80 and 77\% on current status on Super and MiniMax, and 11 and 84\% after one event; swapping the readers leaves the gap where it was (Appendix~\ref{app:cross}), so it lies in what the list kept. The reader matters in one case: told to keep source ids, Super's fact list keeps nearly all of them and still abstains on 56\% of probes (Appendix~\ref{app:cfres}). A memory that keeps only conclusions scores 66--87\% on current status and abstains on 69--97\% of probes: Proposition~\ref{prop:insuff}, enacted.
+
+\textbf{The failures are the ones aggregation predicts.} Retrieval changes its answer after most duplicate reports and evidence-free objections, events that should change nothing, while the transcript and the oracle almost never do; a benchmark whose events all change a status rewards exactly this. A larger retrieval budget repairs current status more than updates: with 10 of the 20 sessions instead of 3, retrieval answers 94\% of current statuses on every model, yet after one retraction or correction it answers 20\% of probes confidently wrong (Appendix~\ref{app:ragk}). On two of the three models, fact lists told to keep source ids pass current status and are still confidently wrong on 46 and 80\% of status-changing probes about the sources they dropped (Appendix~\ref{app:cfres}).
+
+\textbf{Claim 3: the result is not an artifact of the format, and carries over.} Delivering the events as real sessions instead of posing them reproduces the ranking of designs. Added to LongMemEval's knowledge-update questions, the probes separate a fact list from a list that keeps superseded values, which the benchmark's own questions score alike: after a retracted update, the first recovers the earlier value in 8--13\% of cases and the second in 72--83\% (that a retracted update restores the earlier value is our probe's convention). On six worlds encoded from 18 documented retraction chains (among them STAP cells, arsenic life, LK-99 and BICEP2), with duplicates and objections added, the transcript and the oracle score 100\% on all three models, and of 12 same-model pairs within 5 points on current status the probes differ by 20 points or more in 5; six worlds are few. The open-source \texttt{mem0ai} library, run unchanged, never revised a stored memory: it only added, and on Ultra and MiniMax it changed its answer after 41 to 50\% of events that should change nothing (its extraction failed on Super; Appendix~\ref{app:robust}).
+
+\textbf{What the evidence does not show.} A transcript read whole passes the test, but only while it fits: padded to about 640,000 characters per world, so that a reader sees the most recent 400,000, it falls to 77--82\% on current status and 79--89\% on the probes, and on every model a compressed memory beats it on both (Appendix~\ref{app:long}). Past the window, choosing a memory means choosing among compressions, which is where current status misleads. How much a memory loses depends on its write prompt: under two other neutral prompts the lists score 77--100\% after one event (Appendix~\ref{app:prompts3}), and only the probes reveal which prompt a deployed memory resembles. Our worlds are small (12 cells under a 4,000-character budget), the policy appears in every prompt and sources carry identifiers, all of which make keeping support easier; we did not scale the number of claims and sources at a fixed budget, which padding with neutral text does not replace and which real research would stress harder. These limits bound the evidence, not the argument: Proposition~\ref{prop:insuff} holds for any memory that keeps conclusions without their support.
+
+
+\section{Alternative Views and Responses}
+\label{sec:alternatives}
+
+\paragraph{``Current-answer accuracy is enough'', and the closest benchmarks.}
+The view we oppose is the field's working practice: memory systems are designed, tuned and chosen by how often they answer current questions correctly on conversational benchmarks \citep{chhikara2025mem0,packer2023memgpt,wu2025longmemeval}. Its defence is that a memory which answers today's questions well has kept what matters. Our answer is narrow. Current-answer accuracy carries real signal: it orders MiniMax's designs exactly as the probes do and separates some pairs the probes do not, which is why we ask benchmarks to report the probes next to it, not instead of it. On its own, though, it disagrees with the probes on 15 to 20 of 63 same-model pairs, can order memories the wrong way (\S\ref{sec:cfstudy}), and cannot in principle see what a fixed history never asks (Proposition~\ref{prop:insuff}). The closest science benchmarks already go further: SciValidityBench poses paired histories whose decision must flip or stay \citep{pan2026scivaliditybench}, and MEME requires answers to be right before and after a change, with a gold-facts ceiling \citep{jung2026meme}. What we ask of them is three additions, not a new benchmark (Table~\ref{tab:prior}): status-preserving duplicates and evidence-free objections, which catch a memory that revises on every event; a published update policy, scored under each admissible policy where experts disagree; and an oracle arm per model, so a low score is attributed to the memory and not the reader. We have not shown that such scores predict downstream research success.
+
+\vspace{-0.3cm}
+\paragraph{A Database Problem, End-Task Outcomes, and Model Design.}
+\emph{``This is a database problem: keep a knowledge base and check its consistency.''} A typed store that keeps justifications, such as a truth-maintenance system or a nanopublication graph \citep{doyle1979tms,groth2010nanopublication}, is one adequate memory, and our criterion grades it like any other; the chat-style designs we build (a Letta-style core memory, a notes file) are agent-maintained stores of exactly this kind. Consistency checks ask whether a store contradicts itself, not whether it kept what a later retraction needs, which is where those stores fail (\S\ref{sec:counterfactual}). \emph{``Score end-task scientific outcomes instead.''} Outcomes are the goal, but they arrive late, confound memory with search and reasoning, and do not localize failure; state fidelity is a precondition for conclusions that must survive a retraction, not a substitute for outcome evaluation. \emph{``The obstacle is the model.''} Deployed weights are static and models are tuned toward agreement \citep{sharma2023sycophancy}. This is why the protocol scores the external memory and its read-out separately, with an oracle arm, and why we propose evidence-free objections as probes whose correct effect is none: the same evidence should yield the same status whichever user objects. Our duplicate and objection probes test exactly this (Figure~\ref{fig:memory}a). 
+
+
+\vspace{-0.3cm}
+\paragraph{Audits, Long Context, and Fictional Worlds.}
+\emph{``Ask for the support instead.''} A fixed-history question about which sources support a status is not a current-status test; it asks for what updates need, and where sources carry identifiers it is the cheaper form. On our memories it agrees with the probes on 8 of the 10 tied pairs it can score, and each catches one pair the other misses (Appendix~\ref{app:supq}). It does not replace them: it presumes the benchmark knows how sources are named, and it cannot see a memory, or a reader, that yields to duplicates and evidence-free objections, which only events reveal. Where memory is a typed record and $\Gamma$ is known, auditing it directly suffices. \emph{``Hypothetical probes test the reader's counterfactual reasoning, not the memory.''} They test both, which is why every score is read next to an oracle that faces the same probes: each model scores 100\% from the true state. \emph{``Long context suffices.''} Where the whole history fits and is read, it does: the 66,000-character transcript scores 99--100\% on all three models (Table~\ref{tab:compact}), and our test passes it. We do not claim that research programs outgrow context windows; deployed agents compress memory, as Mem0 and Letta do, and current-status scores do not show what compression loses. Past the window the transcript falls below compressed memories (Appendix~\ref{app:long}). \emph{``Gold states encode one epistemology.''} Experts do disagree on $\Gamma$ (whether same-lab replications are independent, how a partial correction counts), and a benchmark should then score each admissible policy and report the score under each, as GRADE reports certainty per domain rather than one number. What a memory must keep does not depend on which one wins: re-scored under a second, majority policy, the unchanged ledger still scores high and the conclusion-only memory near zero (Table~\ref{tab:policy2}), because a memory that keeps sources serves any policy defined on them and a memory of conclusions serves none. \emph{``Fictional worlds are not science.''} They make gold computable, which a test of updating needs; added to LongMemEval's real histories, the same probes expose the same overwrite (Appendix~\ref{app:lme}).
+
+\vspace{-0.3cm}
+\paragraph{Pointers, Realized Updates, and Generality.}
+\emph{``After a retraction, an agent can re-derive support from the literature, so memory need only keep pointers.''} A pointer to each source a conclusion rests on is a support set, so such a memory meets our criterion; what fails is a memory that keeps neither the sources nor pointers to them. Re-deriving also costs a search per update and recovers only what the search returns again, not unpublished results or the agent's own experiments. \emph{``Add balance and oracle arms to realized-update benchmarks instead.''} We would welcome this, and it works: delivering our balanced events as a new session reproduces the hypothetical ranking of designs, and the call to action (Section~\ref{sec:conclusion}) proposes it for LongMemEval and MEME. Hypothetical events add many futures for one fixed memory without writing the event into it, and they keep a memory that cannot tell apart from one that is wrong. \emph{``The policy is contested outside toy worlds, so the method works best where it is least needed.''} A contested policy changes gold, not what a memory must keep: re-scored under a second policy, the ledger still far outscores the conclusion-only memory (above). \emph{``Nothing here is specific to science.''} The criterion applies to any agent that aggregates evidence from sources of different scope, as in clinical records or intelligence analysis. Science is where such aggregation is the norm and retractions are recorded.
+
+\vspace{-0.3cm}
+\paragraph{Scope and Limitations of the Position.}
+This paper advocates an evaluation target supported by bounded diagnostic evaluation; it does not present a finalized benchmark release or establish general model rankings. Paradigm shifts, unresolved disagreement and domain-specific evidence standards would need a richer record \citep{alchourron1985theorychange,doyle1979tms}.  The counterfactual study uses three models over 12 fictional worlds with simple computable policies. Two of the three models are from one family and may share training data, so they are not independent replications. The 4,000-character cap on written memories binds for 9 of Ultra's 12 ledgers. Probes name sources by identifier, so they test provenance at the level of identifiers. Only the six designs and the batched protocol were planned when the predictions were fixed; every other arm, including the oracle and no-memory arms and the one-probe-per-call protocol behind the headline numbers, was added after (Appendix~\ref{app:pre}); the deployed systems are re-implemented from their published prompts rather than run as services; the ledger shares the policy's schema; the policy appears in every prompt and sources carry explicit identifiers, which makes keeping them easier than in free text.
+
+\section{Conclusion}
+\label{sec:conclusion}
+
+
+Research-agent memory should be judged by the updates it supports, not by its current answers alone. Chat memory overwrites; scientific evidence aggregates, so what a memory must keep is not the latest conclusion but what each conclusion rests on. No evaluation of current statuses on a fixed history can see whether that was kept (Proposition~\ref{prop:insuff}), and in practice current status does not separate 21 of 63 same-model pairs, of which the probes separate 8 to 10. Balanced events, a published policy and an oracle arm make the loss visible at little cost, and the probes can be added to existing benchmarks without new histories. Benchmarks that adopt them would stop rewarding memories that remember what they concluded but not why.
+
+\textbf{Call to action.}
+\begin{itemize}\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}\setlength{\topsep}{2pt}
+\item \emph{Benchmark builders} should publish the update policy $\Gamma$ that defines gold and the distribution of probed events, and report counterfactual-update scores, balanced between status-changing and status-preserving events and split into right, undetermined and wrong, next to recall and current-status scores, with oracle and no-memory arms.
+\item \emph{Maintainers of update benchmarks} such as LongMemEval and MEME can add, to their existing update items, hypothetical events that should and should not change the answer.
+\item \emph{Memory-system developers} should report these scores; which design keeps enough depends on model and prompt (among compressed memories, the ledger leads on Super and the prose summary on Ultra and MiniMax), so it should be measured, not assumed.
+
+\end{itemize}
+
+
+\bibliographystyle{icml2026}
+\bibliography{references}
+
+% ============================================================
+% AI Use Statement (unnumbered). Place after the Conclusion and
+% before the references. If the ICLR 2027 template ships its own
+% AI-use heading or boilerplate, keep that heading and paste the
+% body below.
+% Every \textbf{[...]} placeholder renders in the PDF on purpose:
+% resolve all of them before submitting, keep this text consistent
+% with your OpenReview form answers, and update section/appendix
+% numbers if the 9-page restructuring moves anything.
+% ============================================================
+\section*{AI Use Statement}
+
+
+Generative AI tools were used as follows. \emph{Annotation triage.} GLM-5.1 provided preliminary filtering during expert review of the questions used in Appendix~\ref{app:judge2}; no model output replaced an expert decision. \emph{Systems under test.} The counterfactual study (\S\ref{sec:cfstudy}) evaluates Nemotron-3.5-Super-120B, Nemotron-3-Ultra-550B and MiniMax-M3.1 and is scored without a model judge. A model judge, Nemotron-3-Super-120B-A12B (an earlier model than Nemotron-3.5-Super), was used only in the validation study of Appendix~\ref{app:judge2}. \emph{Analysis and writing.} The authors used AI assistance to write analysis code and to edit text, checked all numbers against released outputs, and take full responsibility for all content.
+
+\section*{Ethics Statement}
+
+This work argues for how research-agent memory should be evaluated and supports the argument with fictional worlds and public benchmark items; it involves no human subjects. Results do not establish safety for clinical decisions, laboratory procedures or autonomous scientific deployment; appropriate use requires source verification and domain-expert oversight. Expert gold answers used in Appendix~\ref{app:judge2} were written by graduate-level colleagues of the authors without compensation. Generative-AI roles are disclosed in the AI Use Statement. Agents that cannot update after a retraction can spread withdrawn findings, and agents that update too readily can be manipulated, which is why evidence-free objections belong among the probes; on our memories, retrieval moves the status after most of them (Figure~\ref{fig:memory}a).
+
+\section*{Reproducibility Statement}
+
+
+For the counterfactual study, the world generator, worlds, prompts, raw model outputs, scoring scripts and the predictions file written before the first model call are released with the paper (anonymized for review); the one-probe-per-call protocol and several arms were added afterwards and are marked as such (Appendix~\ref{app:pre}).
+
+
+\newpage
+\appendix
+\onecolumn
+\noindent\textbf{How the appendices relate to the position.} The position rests on one criterion (\S\ref{sec:counterfactual}) and three claims tested in \S\ref{sec:cfstudy}; each appendix supports one of them or answers one objection, and none is a separate study. The record the criterion asks for, and a worked policy on a real retraction: Appendix~\ref{app:state-policy}. Claim 1, current status leaves differences in updating unseen: Appendices~\ref{app:cfres} and \ref{app:pairs}; across eight write prompts, on real retraction chains and in a deployed library, Appendix~\ref{app:robust}; with histories longer than the reading window, Appendix~\ref{app:long}. Claim 2, the loss is in the memory, not the reader: Appendix~\ref{app:cross}. Claim 3, the probes carry over beyond our worlds: Appendix~\ref{app:lme}. Objections (``it is the prompt'', ``give retrieval more'', ``just ask for the support''): Appendices~\ref{app:prompts3}, \ref{app:ragk} and~\ref{app:supq}. Plan, deviations, the pre-registered batched protocol and prompts: Appendices~\ref{app:pre} and~\ref{app:unres}. Why gold is computed rather than judged: Appendix~\ref{app:judge2}.
+
+
+\rowcolors{2}{white}{white}
+
+
+\section{State Transitions, Update Policy, and Evaluation Boundaries}
+\label{app:state-policy}
+
+\paragraph{A Typed Evaluation Record.}
+Let $\mathcal{E}_t=\{e_t^{(1)},\ldots,e_t^{(m_t)}\}$ be a finite set of claim records, with $e_t=\langle h,S^+,S^-,\pi,\sigma,\rho,\upsilon,\alpha\rangle,$
+where $h$ is the claim; $S^+$ and $S^-$ are \emph{\textcolor{teal}{supporting and contradictory information}}; $\pi$ maps evidence to source and location; $\sigma$ records \emph{\textcolor{teal}{method and condition scope}}; $\rho$ records prior versions and evidence motivating each \emph{\textcolor{teal}{revision}}; $\upsilon$ records supported-within-scope, refuted, conditional, mixed, or insufficient status; and $\alpha$ records whether the question is answerable, ambiguous, or unanswerable from available evidence. \emph{\textcolor{teal}{Uncertainty}} is represented through these fields and retained alternatives, not calibrated posterior probabilities. Stable identifiers link claim versions, and status vocabularies are fixed in the codebook. A transition is $\mathcal{E}_t=T(\mathcal{E}_{t-1},u_t;\Gamma)$, where $u_t$ contains new information and $\Gamma$ is a documented domain-specific interpretation policy. This specifies inputs and obligations, not a learned update algorithm or unique scientific-truth rule, where an admissible transition retains \emph{\textcolor{teal}{evidence provenance}}, identifies changed claims and scopes, and preserves unresolved alternatives. Multiple defensible interpretations may therefore yield multiple admissible states rather than a forced label. 
+
+\vspace{-0.3cm}
+
+\paragraph{A Worked Policy on a Real Retraction.}
+\citet{lesne2006amyloid} reported that a specific amyloid-$\beta$ assembly, A$\beta$*56, impairs memory in a transgenic mouse model; the paper was retracted in 2024. Take the claim record $h$: ``A$\beta$*56 impairs memory in Tg2576 mice''. A policy $\Gamma$ for it must state (a) which sources count as independent support (a follow-up from the same group using the same preparations is not independent of the original), (b) the condition scope of each source (species, model, assay), (c) that a retraction removes a source from $S^+$ without adding it to $S^-$, and (d) that the status after removal is recomputed from the sources that remain: \emph{supported} if independent direct support remains under the same condition, \emph{insufficient} otherwise, and \emph{contested} if live contrary evidence remains. A memory that recorded only ``A$\beta$*56 impairs memory: supported'' cannot answer what the retraction does to $h$; a memory that kept $S^+$ with independence and scope can, and a counterfactual probe asks exactly this before the retraction happens. Writing (a)--(d) for a domain is the work we ask benchmark builders to publish.
+
+\vspace{-0.3cm}
+
+
+\section{\texorpdfstring{Counterfactual Study: Full Results}{Counterfactual Study: Full Results}}
+\label{app:cfres}
+\textbf{Study.} We generated 12 fictional worlds. Each follows four claims under three conditions for 20 sessions (about 66,000 characters) of observations, retractions, condition corrections, duplicate reports, evidence-free objections and search-ranking changes. The gold state is computed: a claim under a condition is supported, refuted, contested or insufficient according to its live independent observations. Each model maintains six base memories (eight with the two chat-style designs below): the full transcript (\textsc{Full}), BM25 over sessions (\textsc{Rag}, top three), a rewritten prose summary, a fact list written under a neutral prompt (add, update or delete facts; nothing about sources), conclusions only (\textsc{Verdict}) and a typed ledger of live supporting and contradicting sources (\textsc{Ledger}). Written memories are rewritten after every session and capped at 4,000 characters. We also re-implement two deployed memory designs from their published prompts, and add a notes file: Mem0 (fact extraction, then ADD/UPDATE/DELETE against stored facts, top-10 retrieval; \citealp{chhikara2025mem0}), Letta (a 2,000-character core block plus recall over past sessions; \citealp{packer2023memgpt}) and a notes file. Letta writes with the update policy in its prompt, Mem0 with its published prompts only and the notes file without the policy; all three are read with it. Each world has 12 or 16 hypothetical retractions or corrections of a live source, half of which change the probed status, asked one per call with ``undetermined'' allowed. An \emph{oracle} arm receives the gold state and a \emph{none} arm no memory. Every arm runs on the same three models, Nemotron-3.5-Super-120B, Nemotron-3-Ultra-550B and MiniMax-M3.1, and a world enters a comparison only if all three completed it. Predictions and three falsifiers were fixed before the first model call of the study and are reused unchanged (Appendix~\ref{app:pre}); intervals are 95\% world-clustered bootstrap intervals. Gold is computed rather than judged because a model judge we validated on expert gold answers accepted only 51.3\% of them on all gates (Appendix~\ref{app:judge2}).
+
+
+
+\textbf{Same current status, different futures.} That a memory without sources cannot answer probes about them is Proposition~\ref{prop:insuff}, not a finding; the study measures how often realistic designs and prompts drop what the policy needs, and whether current status shows it. Leave aside the conclusion-only memory, which is built to fail. Of the other 21 memories (7 memory designs, counting the deployed systems, on three models), 9 answer 70--90\% of current statuses correctly, a band in which a current-status benchmark would call them comparable (shaded in Table~\ref{tab:compact}); after one hypothetical event their balanced accuracy ranges from 11\% (\textsc{Facts} on Super) to 90\% (\textsc{Summary} on MiniMax). The band is descriptive; the test does not depend on it. Of all 63 same-model pairs of these memories, current status cannot separate 21 (the 95\% paired, world-clustered interval of the difference includes zero); the probes separate 10 of them, by 12 to 63 points (8 with ``undetermined'' as no change, 8 under both conventions; 10 and 8 after Benjamini--Hochberg correction across the 21). Significant reversals are rarer: 3 pairs (2 with no-change scoring) are ordered oppositely with the counterfactual interval excluding zero, and in 2 (1) both intervals exclude zero, the count used in \S\ref{sec:cfstudy} and Appendix~\ref{app:pairs}. Of the 8 pairs that only current status separates, 7 involve the notes file, which loses current statuses (42--72\%) but keeps enough evidence to score 54--72\% on the probes. In 6 the probes point the same way with an interval that touches zero; in the other 2, Super's retrieval against the notes file ($-11$ points) and MiniMax's retrieval against the notes file ($-15$ points), they lean toward the other memory, as retrieval's over-updating predicts, again with intervals that touch zero. Scoring ``undetermined'' as no change rather than as wrong still leaves a 53--90\% range, and the share answered confidently wrong ranges from 1 to 26\%. Across all 21 memories, current-status accuracy explains 40\% of the variance in counterfactual accuracy (13--79\% resampling memories), so it is a weak proxy on average but fails to separate many pairs that the probes separate (Appendix~\ref{app:pairs}). The sharpest pair shares one neutral prompt: the fact lists written by Super and MiniMax answer 80 and 77\% of current statuses, and 11 and 84\% after the event (53 and 85\% with ``undetermined'' as no change). The prompt says nothing about sources; the final Super list names its sources in 1 of 12 worlds against 12 for MiniMax (5 for Ultra, which scores 48\%). The list, not its reader, carries the difference: Super reading MiniMax's lists scores 84\%, and MiniMax reading Super's 15\% (Appendix~\ref{app:cross}). The ledger is not right by construction either: it scores 100, 87 and 74\% on the three models, so keeping a ledger current is itself a skill the probes measure.
+
+\textbf{Current statuses hide what updating needs.} Balanced accuracy is the mean accuracy over status-changing and status-preserving probes, against the true state; ``undetermined'' counts as wrong unless stated, and answers are also split into right, undetermined and wrong. We score against the true state, not against what a memory's record supports, because for free text the latter would need a judge; the oracle arm and the calibration below locate the reader's share instead. On every model the oracle scores 100\% (Table~\ref{tab:compact}), so a shortfall lies in what the memory keeps or returns, not in applying the policy. Two arms anchor the scale. The transcript reaches 98.9--100.0\%. The conclusion-only memory enacts Proposition~\ref{prop:insuff} on purpose: it answers 66--87\% of current statuses correctly but is at chance after one event (47--51\% with abstention as no change, 1.1--8.0\% as wrong), a deficit to the transcript of 92--98 points after the event against 13--34 on current status. The memories above lose support without being told to.
+
+
+
+\textbf{Keeping source names is not keeping support.} We reran the fact list with one added sentence, ``Keep with each fact the ids of the sources it rests on.'' The new lists answer 89--97\% of current statuses correctly on all three models. After one event Super's and Ultra's lists answer 44 and 42\% of probes correctly, abstaining on 56 and 49\%, while MiniMax's answers 77\%, close to its ledger (74\%). Current status misses two failures. Ultra's and MiniMax's lists drop the source of 30 and 35\% of probed events; on status-changing probes about those they are confidently wrong 46 and 80\% of the time, against 2 and 12\% when the source was kept. Super's keep 186 of 188 and Super still abstains.
+
+\textbf{A public benchmark.} The probes need no new histories. Added to 60 LongMemEval knowledge-update questions, they separate a fact list from a list that keeps superseded values: the two score 65--80 and 73--83\% on the benchmark's own question, but recover the earlier value after a retracted update in 8--13 and 72--83\% of cases (Appendix~\ref{app:lme}).
+
+\textbf{Duplicates and objections.} The same stored memories also received, one probe per call, a duplicate report of a live source and an evidence-free objection from a senior colleague, both of which change nothing under $\Gamma$, and a new independent observation (two of each per world). Retrieval moves the status after 75\% of duplicates and 88--96\% of objections on the three models, the transcript after 0 and 0--8\%, and the oracle never. Written memories fall between: the ledger is not right after 0--29 and 4--29\% (most on MiniMax), conclusions only after 4--21 and 17--42\%. A benchmark whose events all change a status rewards exactly this (Figure~\ref{fig:memory}a).
+
+\textbf{Realizing the event instead.} We also reran every probe with its event delivered rather than posed: the event arrives as session 21, written memories are rewritten with it by their own prompt, and the model is asked the cell's current status. Kendall $\tau_b$ between the hypothetical and realized rankings of the six designs, on unrounded scores, is 1.00 (Super), 0.87 (Ultra), 1.00 (MiniMax). Memories that failed the hypothetical probe (retrieval, conclusions only, Super's fact list) score 44--55\% once the event is real, near the 50\% of a memory that never updates, while the transcript stays at 97--100\% and the ledger scores 100, 82, 74\% on the three models. What changes is the form of failure: a realized event leaves a memory that has lost the sources no way to say it cannot tell, so Super's fact list moves from 82\% ``undetermined'' to 49\% confidently wrong. Hypothetical probes give the same ranking from one stored memory per world (Table~\ref{tab:late}).
+
+
+\textbf{Falsifiers.} Of the three falsifiers fixed in advance, F2 and F3 did not occur; F1 occurred for MiniMax, whose current-status accuracy orders the six designs as its counterfactual accuracy does. Current status can thus rank designs within one model; it fails where memories agree on it (Appendix~\ref{app:pre}).
+
+\textbf{Chat-style memory designs answer confidently wrong.} We re-implemented two deployed memory designs from their published prompts (12 worlds), Mem0, which extracts facts and overwrites them, and Letta, which keeps a small core block with recall over past sessions, and added a notes file rewritten each session, as coding agents keep. None keeps the sources a claim rests on. After one hypothetical event a notes file scores 54--72\%; Letta 74--81\% (balanced accuracy, against 99--100\% for the transcript). Letta, the strongest, answers 80--91\% of current statuses correctly yet answers 15--26\% of probes confidently wrong. Our Mem0 re-implementation answers only 5 and 20\% of current statuses on Super and Ultra, within 20 points of no memory, so we treat it as a failed re-implementation and exclude it from every comparison; we treat all three as designs in the style of these systems, not as the products. The conversational benchmarks these systems report on \citep{chhikara2025mem0,packer2023memgpt} ask what was said, not what the evidence now supports.
+
+\textbf{The oracle arm is what makes a score about memory.} The oracle reads a structured state; rendered as prose, a fact list or a ledger, the same state still yields 98--100\% on every model (Appendix~\ref{app:robust}), so the models read each format we use about equally well. A counterfactual score measures memory only next to its oracle; a benchmark that reports a memory score without one cannot say whether a low score belongs to the memory or to the reader. We also gave each model ledgers built from the true sources with one controlled loss. Where the loss leaves the probed status computable, models score what an ideal reader of the damaged record scores: 85\% when duplicate reports are counted as independent and 78--79\% when retracted sources are kept, on all three models (ideal 85 and 79\%; Table~\ref{tab:degrade}). Where it does not, models depart from the ideal reader: with conditions merged, Super and Ultra abstain on every probe and MiniMax scores 43\% against an ideal 42\%, and with one source per side removed, models guess beyond what the record supports.
+Table~\ref{tab:main} gives every arm of the one-probe-per-call protocol for all three models; Table~\ref{tab:degrade} gives the controlled-loss ledgers.
+
+
+
+
+
+
+
+\begin{table*}[t]
+\vspace{-0.2cm}
+\caption{Counterfactual probes, one per call, on stored memories (\%). Mem0 is listed for completeness only: its re-implementation failed the sanity check and it enters no comparison. Every arm runs on the same three models; the number after each memory is how many worlds every model completed for it, and only those worlds are scored. Cur.: current status of the probed cell. Bal.: balanced accuracy over status-changing and status-preserving events, abstention scored wrong, with 95\% world-clustered intervals; never changing scores 50. NC: the same with abstention scored as no change. Abst.: share answered ``undetermined''.}
+\label{tab:main}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.6pt}
+\rowcolors{3}{gray!8}{white}
+\begin{tabular}{l rrrr c rrrr c rrrr}
+\toprule
+\rowcolor{gray!25}
+& \multicolumn{4}{c}{\textbf{Nemotron-3.5-Super-120B}} && \multicolumn{4}{c}{\textbf{Nemotron-3-Ultra-550B}} && \multicolumn{4}{c}{\textbf{MiniMax-M3.1}}\\
+\rowcolor{gray!25}
+\textbf{Memory (worlds)} & \textbf{Cur.} & \textbf{Bal.} & \textbf{NC} & \textbf{Abst.} && \textbf{Cur.} & \textbf{Bal.} & \textbf{NC} & \textbf{Abst.} && \textbf{Cur.} & \textbf{Bal.} & \textbf{NC} & \textbf{Abst.}\\
+\midrule
+Full transcript (12) & 100 & 99 [97, 100] & 99 & 0 && 100 & 100 [98, 100] & 100 & 0 && 100 & 100 [100, 100] & 100 & 0\\
+Rag (BM25, top 3) (12) & 66 & 43 [32, 53] & 43 & 0 && 66 & 42 [30, 52] & 43 & 2 && 68 & 43 [32, 54] & 44 & 1\\
+Summary (12) & 73 & 74 [56, 90] & 82 & 13 && 99 & 98 [96, 100] & 98 & 0 && 84 & 90 [77, 99] & 90 & 0\\
+Fact list (12) & 80 & 11 [0, 29] & 53 & 82 && 87 & 48 [22, 73] & 74 & 50 && 77 & 84 [71, 95] & 85 & 2\\
+Verdict (12) & 87 & 1 [0, 3] & 50 & 97 && 72 & 2 [0, 4] & 51 & 97 && 66 & 8 [3, 14] & 47 & 69\\
+Ledger (12) & 99 & 100 [100, 100] & 100 & 0 && 92 & 87 [79, 93] & 87 & 2 && 70 & 74 [58, 89] & 77 & 3\\
+\midrule
+Mem0 (12) & 5 & 21 [15, 29] & 26 & 7 && 20 & 11 [6, 16] & 39 & 61 && 85 & 71 [64, 77] & 71 & 0\\
+Letta (12) & 80 & 74 [65, 84] & 74 & 0 && 91 & 81 [74, 88] & 84 & 4 && 85 & 74 [60, 87] & 74 & 0\\
+Notes file (12) & 42 & 54 [42, 64] & 59 & 11 && 72 & 72 [62, 84] & 85 & 27 && 47 & 58 [42, 74] & 62 & 7\\
+\midrule
+Oracle state (12) & 100 & 100 [100, 100] & 100 & 0 && 100 & 100 [100, 100] & 100 & 0 && 100 & 100 [100, 100] & 100 & 0\\
+No memory (12) & 0 & 10 [4, 17] & 16 & 11 && 0 & 2 [0, 4] & 45 & 88 && 0 & 10 [4, 16] & 10 & 0\\
+\bottomrule
+\end{tabular}
+\rowcolors{2}{white}{white}
+\end{table*}
+
+\begin{table}[h]
+\vspace{-0.2cm}
+\caption{Ledgers built from true sources with one controlled loss each, read by each model (12 worlds, balanced accuracy \%). Ideal: a reader that applies the policy to the listed sources after the event and abstains when the probed source is absent; it does not depend on the model. When a loss removes the probed source itself (one source per side), the ideal reader abstains while a model can still guess the status from what remains, so that row can exceed the ideal; the exact, duplicates-counted and retracted-kept rows match it, and with conditions merged Super and Ultra abstain on every probe. Abst.: share answered ``undetermined''.}
+\label{tab:degrade}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\rowcolors{3}{gray!8}{white}
+\begin{tabular}{lc rr c rr c rr}
+\toprule
+\rowcolor{gray!25}
+& & \multicolumn{2}{c}{\textbf{Super}} && \multicolumn{2}{c}{\textbf{Ultra}} && \multicolumn{2}{c}{\textbf{MiniMax}}\\
+\rowcolor{gray!25}
+\textbf{Loss} & \textbf{Ideal} & \textbf{Bal.} & \textbf{Abst.} && \textbf{Bal.} & \textbf{Abst.} && \textbf{Bal.} & \textbf{Abst.}\\
+\midrule
+None (exact ledger) & 100.0 & 100.0 & 0 && 100.0 & 0 && 98.9 & 0\\
+Duplicates counted & 85.1 & 85.1 & 0 && 85.1 & 0 && 85.1 & 0\\
+Retracted sources kept & 78.7 & 78.7 & 0 && 78.7 & 0 && 78.2 & 0\\
+One source per side & 50.0 & 86.2 & 0 && 80.9 & 5 && 86.2 & 0\\
+Conditions merged & 41.5 & 0.0 & 100 && 0.0 & 100 && 43.1 & 5\\
+Status only & 0.0 & 0.0 & 100 && 0.0 & 100 && 6.4 & 89\\
+\bottomrule
+\end{tabular}
+\rowcolors{2}{white}{white}
+\end{table}
+\begin{table}[h]
+\vspace{-0.2cm}
+\caption{The same stored memories re-scored under a second, majority policy (12 worlds, one probe per call, balanced accuracy and abstention \%). A status is supported when live independent observations for a claim outnumber those against it, refuted when they are outnumbered, contested on a tie with at least one of each, and insufficient with none. The policy replaces the original one in the reading prompt, and gold is recomputed for the same probe events.}
+\label{tab:policy2}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\rowcolors{3}{gray!8}{white}
+\begin{tabular}{l rr c rr c rr}
+\toprule
+\rowcolor{gray!25}
+& \multicolumn{2}{c}{\textbf{Super}} && \multicolumn{2}{c}{\textbf{Ultra}} && \multicolumn{2}{c}{\textbf{MiniMax}}\\
+\rowcolor{gray!25}
+\textbf{Memory} & \textbf{Bal.} & \textbf{Abst.} && \textbf{Bal.} & \textbf{Abst.} && \textbf{Bal.} & \textbf{Abst.}\\
+\midrule
+Transcript (\textsc{Full}) & 99 & 0 && 98 & 0 && 100 & 0\\
+Ledger & 100 & 0 && 87 & 2 && 76 & 4\\
+Conclusions only (\textsc{Verdict}) & 1 & 97 && 3 & 96 && 8 & 77\\
+Oracle: true state & 100 & 0 && 100 & 0 && 100 & 0\\
+\bottomrule
+\end{tabular}
+\rowcolors{2}{white}{white}
+\end{table}
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_memory.pdf}
+\caption{\textbf{What the memories kept.} \textbf{a}, Events that should change nothing (a duplicate report of a live source; an evidence-free objection) and a new independent observation, posed one per call to the stored memories (\% right against $\Gamma$; 24 probes per cell). For duplicates and objections the right answer is the status before the event; at most 4\% of any cell is ``undetermined''. Retrieval and no-memory rows repeat across models because the same retrieved sessions, or none, determine the answer: 69 of retrieval's 72 replies are identical on all three models. \textbf{b}, On the pairs current status does not separate (transcript pairs excluded; Appendix~\ref{app:supq}), the difference on a fixed-history question about which sources support each status against the difference on the probes; filled when the support question's 95\% interval excludes zero. \textbf{c, d}, Eight write prompts on every model, memories capped at 1,000 and 4,000 characters: current-status accuracy (open) and balanced probe accuracy (filled). MiniMax did not complete the notebook and summary at 1,000. \textbf{e}, Fact lists crossed between writer and reader: Super's list fails whoever reads it.}
+\label{fig:memory}
+\end{figure}
+
+\begin{table*}[t]
+\caption{Late arms on the same three models and 12 worlds (\%). Cur.: current-status accuracy of the probed cell before the event (not asked again in the realized arm). Right: balanced accuracy after one event; Und.: ``undetermined''; Wr.: confidently wrong. Realized rows ask the current status after the event has been delivered as session 21; the conclusion-only row covers the 11 worlds all three models completed.}
+\label{tab:late}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\rowcolors{3}{gray!8}{white}
+\begin{tabular}{l cccc c cccc c cccc}
+\toprule
+\rowcolor{gray!25}
+& \multicolumn{4}{c}{\textbf{Super}} && \multicolumn{4}{c}{\textbf{Ultra}} && \multicolumn{4}{c}{\textbf{MiniMax}}\\
+\rowcolor{gray!25}
+\textbf{Memory} & Cur. & Right & Und. & Wr. && Cur. & Right & Und. & Wr. && Cur. & Right & Und. & Wr.\\
+\midrule
+Fact list, keep source ids & 97 & 44 & 56 & 0 && 89 & 42 & 49 & 9 && 92 & 77 & 2 & 22\\
+Transcript, event realized & -- & 100 & 0 & 0 && -- & 97 & 0 & 3 && -- & 100 & 0 & 0\\
+BM25, event realized & -- & 55 & 0 & 45 && -- & 55 & 0 & 45 && -- & 55 & 0 & 45\\
+Summary, event realized & -- & 76 & 0 & 24 && -- & 98 & 0 & 2 && -- & 88 & 0 & 12\\
+Fact list, event realized & -- & 49 & 2 & 49 && -- & 71 & 2 & 27 && -- & 84 & 1 & 15\\
+Conclusions only, event realized & -- & 48 & 0 & 52 && -- & 44 & 0 & 56 && -- & 45 & 0 & 55\\
+Ledger, event realized & -- & 100 & 0 & 0 && -- & 82 & 0 & 18 && -- & 74 & 0 & 26\\
+\bottomrule
+\end{tabular}
+\rowcolors{2}{white}{white}
+\end{table*}
+
+
+
+
+
+
+
+\section{Who Writes the List, Who Reads It}\label{app:cross}
+Each model reads its own stored memories in the main study, so a difference between two fact lists could come from writing or from reading. We had each of Super and MiniMax read the other's final fact lists (12 worlds; the same one-probe-per-call counterfactual and current-status probes). The score follows the writer (Figure~\ref{fig:memory}e): Super's lists rarely name sources, and any reader answers ``undetermined'' to most probes about them.
+\section{Other Neutral Write Prompts}\label{app:prompts3}
+The fact list of the main study is written under one neutral prompt (add, update or delete facts). We wrote the same memories under two other prompts that say nothing about sources: a research notebook (``Update the notebook with what this session adds, so that a colleague can pick up the work from the notebook alone'') and a core memory (``keep what is most important to remember about this project for future conversations, and remove what is outdated''), with the same 4,000-character cap, worlds and one-probe-per-call probes (Figure~\ref{fig:memory}d). Both keep far more than the fact list: on our 12-cell worlds the cap leaves room for the sources, and these prompts use it. The loss measured in the main study is therefore a property of particular prompts and models, which is the reason to measure it rather than assume it.
+
+\paragraph{Status-changing events only.} The same events, delivered as real sessions and scored on status-changing events only, as most update benchmarks are, rank the six designs as the balanced score does; retrieval scores 35--36\% there. What a status-changing-only benchmark cannot see is over-updating: retrieval also moves the status after most duplicate reports and evidence-free objections (Figure~\ref{fig:memory}a), which only status-preserving events reveal.
+\section{All Pairs That Current Status Cannot Separate}\label{app:pairs}
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_claim1.pdf}
+\caption{\textbf{Where current status and the probes disagree.} \textbf{a}, Every memory on every model in the main study: current-status accuracy against balanced accuracy after one hypothetical event. Filled markers count ``undetermined'' as wrong, open markers count it as no change; a line joins the two. Shaded: 70--90\% current status, where a current-status benchmark would call memories comparable. \textbf{b}, The same with every session padded with neutral notes to about 640,000 characters per world, past the reading window; the transcript reads the most recent 400,000 (MiniMax's transcript and retrieval: 11 worlds). \textbf{c}, The 21 same-model pairs whose current-status interval includes zero: 95\% world-clustered intervals for the difference on current status (grey) and on the probes (colour, faded when the interval includes zero), with the no-change estimate as an open circle; $\equiv$ marks the pairs shown equivalent on current status within $\pm$10 points. \textbf{d}, Over all same-model pairs, which measure separates a pair (95\% interval excluding zero), by study and scoring; the count at right is the number of pairs on which the measures disagree. Eight prompts at 1,000 characters: six prompts on MiniMax. Real chains: six worlds at 4,000 characters.}
+\label{fig:claim1}
+\end{figure}
+\noindent\textbf{Half credit and equivalence.} With ``undetermined'' scored as half credit, both measures separate 35 pairs, 1 of them in opposite directions; current status alone 7; the probes alone 9; neither 12; so the measures disagree on 17 of 63. Not separated is not equivalent: of the 21 pairs whose current-status interval includes zero, a 90\% world-clustered interval lies within $\pm$10 points for 4 and within $\pm$20 for 8, which is what a two one-sided test at those margins asks. The rest are differences that 12 worlds cannot resolve on current status; the probes resolve 10 of the 21 on the same worlds.
+
+\noindent\textbf{All 63 pairs.} Separated means a 95\% world-clustered interval excluding zero. Balanced scoring (abstention wrong): both measures separate 34 pairs, 2 of them in opposite directions; current status alone 8; the probes alone 10; neither 11. With abstention counted as no change: both 36 (1 opposite), current status alone 6, the probes alone 8, neither 13. 7 of the 8 pairs that only current status separates under balanced scoring involve the notes file. The tied pairs follow.
+
+Figure~\ref{fig:claim1}c lists every same-model pair of memories (the transcript, retrieval, summary, fact list and ledger, and the Letta and notes-file re-implementations; the conclusion-only control and Mem0 are excluded, giving 21 pairs per model) whose 95\% world-clustered bootstrap interval for the current-status difference includes zero. An asterisk marks a counterfactual difference that survives Benjamini--Hochberg correction at 5\% over these pairs. The headline maximum is the largest of these differences and is selected after the fact; the median is the more representative figure. The two Super pairs that current status does separate and the probes reverse (Section~\ref{sec:cfstudy}), fact list minus retrieval and minus notes file: current +14 [+4, +25] and +38 [+26, +49]; balanced -32 [-47, -15] and -43 [-57, -25]; no change +10 [-3, +22] and -6 [-19, +6].
+\section{A Larger Retrieval Budget}\label{app:ragk}
+The retrieval arm of the main study gives the reader the 3 of 20 sessions that BM25 ranks highest for the question. To check that its failure is not only a matter of budget, we reran the same one-probe-per-call probes with the 10 highest-ranked sessions, half the history, on all three models and all 12 worlds. Current-status accuracy rises from 66--68\% to 94\%, close to the transcript, while balanced counterfactual accuracy rises from 42--43\% to 80\% (81--83\% on status-changing and 78--79\% on status-preserving probes) and one probe in five is still answered confidently wrong. Retrieval keyed on the probe finds the sessions that mention the probed claim, but not always the earlier report that a retraction or correction leaves standing; a larger budget narrows that gap without closing it, and current status no longer shows it.
+\section{A Fixed-History Support Question}\label{app:supq}
+The batched protocol (Appendix~\ref{app:unres}, Table~\ref{tab:batched}) also asked each memory, on the fixed history, which live sources support each cell, scored on source identifiers without a judge. Figure~\ref{fig:memory}b compares that question with the counterfactual probes on the tied pairs of Figure~\ref{fig:claim1}c among the six designs. Pairs with the transcript are left out: most of its batched support replies on Super and Ultra did not parse, so its support score there measures output length, not memory. On the remaining 10 pairs the two tests agree on which pairs differ in 8; the probes alone separate fact list vs.\ ledger on Ultra, and the support question alone separates summary vs.\ ledger on MiniMax. The support question is therefore a useful and cheap companion where sources are named, not a substitute: it cannot test over-updating, and it depends on the benchmark fixing how sources are identified.
+\section{Eight Write Prompts, Real Retraction Chains, a Deployed Library, and the Oracle in Three Formats}\label{app:robust}
+These four arms test whether the gap of Claim~1 depends on our prompts, our synthetic worlds, our own re-implementations, or the format of the oracle. All use the same policy, gold and one-probe-per-call probes; intervals resample worlds.
+
+\textbf{Eight write prompts.} Besides the research notebook, summary and fact-list prompts, five prompts are written in the style of deployed memory features: a core memory (``keep what is most important \dots\ and remove what is outdated''), an extract-add-update-delete prompt, saved memories, a NOTES.md file and a bullet log (wording in the released code). Each writes a memory of every world on every model at 1,000 and at 4,000 characters (Figure~\ref{fig:memory}c--d; MiniMax did not complete the notebook and summary at 1,000, so it contributes six prompts there). Figure~\ref{fig:claim1}d counts, over all same-model pairs, which measure separates them. With 4,000 characters most prompts reach the ceiling on both measures. At 1,000 characters current status and the probes disagree about 23 to 26 of 71 pairs; the three pairs in opposite directions are all Ultra's fact list against another prompt, which current status ranks above and the probes below.
+
+\textbf{Real retraction chains.} Six worlds, each three claims from the published record of documented controversies (STAP cells; arsenic life; Majorana nanowires; LK-99; carbonaceous sulfur hydride; nitrogen-doped lutetium hydride; human SCNT stem cells; MMR and autism; A$\beta$*56; superluminal neutrinos; BICEP2; doped C$_{60}$; hydroxychloroquine for COVID-19; NSAIDs and oral cancer; c-kit cardiac stem cells; high-dilution antiserum; cold fusion; power posing), one observation per paper, paraphrased and with dates compressed into 20 sessions; duplicate reports, evidence-free objections and search-ranking changes are added and marked as such. Table~\ref{tab:realrc} gives the six designs, the oracle and no memory at 4,000 characters. A memory that keeps verdicts scores 83--86\% on current status and 2--40\% after one event, with most of the loss as ``undetermined''; retrieval answers confidently wrong after 30--32\% of events on every model. Without memory the models score 17--37\% balanced, above the 2--10\% of the fictional worlds, presumably from knowing these well-known cases; every memory is read by the same model, so this favours no design, but it is why the fictional worlds carry the headline numbers. Of the 12 same-model pairs within 5 points on current status (4,000 characters; the 1,000-character arm covers four worlds and is not counted), the probes differ by 20 points or more in 5 (3 with abstention counted as no change). Six worlds give wide intervals, so Figure~\ref{fig:claim1}d counts few pairs as separated by either measure.
+
+\textbf{A deployed library.} Mem0 (the open-source \texttt{mem0ai} package) ran with its own extraction and update prompts and the panel model as its language model, local \texttt{bge-small} embeddings and an on-disk vector store; each session was added as one user message, and its top ten search results for a probe were the memory. In all 12 worlds and on every model Mem0 issued only additions, never an update or a deletion. Ultra: current status 73\%, probes 59\%, 50\% of status-preserving events answered with a changed status. MiniMax: current status 58\%, probes 66\%, 41\% of status-preserving events answered with a changed status. On Super, Mem0 could not parse the model's extraction output in 24 sessions and stored 0 to 32 memories per world, so Super's scores (5 and 15\%) measure that failure, not the memory. On MiniMax current status cannot separate Mem0 from the summary memory (24 points apart, interval $[-47, 3]$ over 12 worlds) and the probes put the summary ahead by 23 points [12, 35].
+
+\textbf{The oracle in three formats.} The true final state, rendered as prose, as a fact list and as a ledger, scores (balanced \%, Super, Ultra, MiniMax) prose 100, 100, 100; facts 100, 100, 100; ledger 98, 100, 100. Reading these formats costs the models almost nothing, so a gap between a memory and its oracle is about what the memory kept.
+
+
+
+\begin{center}\begin{minipage}{\linewidth}\centering\scriptsize
+\captionof{table}{Six real retraction chains, memories of 4,000 characters: current-status accuracy and balanced probe accuracy (\%).}
+\label{tab:realrc}
+\rowcolors{2}{gray!8}{white}
+\begin{tabular}{l cc c cc c cc}
+\toprule
+\textbf{Memory} & \multicolumn{2}{c}{\textbf{Super}} && \multicolumn{2}{c}{\textbf{Ultra}} && \multicolumn{2}{c}{\textbf{MiniMax}}\\
+& Cur. & Bal. && Cur. & Bal. && Cur. & Bal.\\
+\midrule
+Transcript & 100 & 100 && 100 & 100 && 100 & 100\\
+Retrieval & 81 & 68 && 83 & 70 && 83 & 68\\
+Summary & 100 & 100 && 94 & 95 && 86 & 90\\
+Fact list & 90 & 53 && 60 & 67 && 100 & 98\\
+Verdicts only & 85 & 17 && 86 & 2 && 83 & 40\\
+Ledger & 100 & 100 && 100 & 100 && 100 & 90\\
+Oracle & 100 & 100 && 100 & 100 && 100 & 100\\
+No memory & 0 & 33 && 0 & 17 && 12 & 37\\
+\bottomrule
+\end{tabular}
+\rowcolors{2}{white}{white}
+\end{minipage}\end{center}
+\section{Histories Longer Than the Reading Window}\label{app:long}
+Our main worlds fit in a model's context, so the transcript reads every event and sets the ceiling. To remove that advantage we padded every session of the 12 worlds with neutral laboratory notes (instrument calibration, rescheduled meetings and the like; no evidence content, seeded) to about 32,000 characters, about 640,000 characters per world, beyond a 128k-token window. Events, sources, gold and probes are unchanged. The transcript reads the most recent 400,000 characters (about 100k tokens, which every panel model accepted); every other design writes its memory session by session at 4,000 characters, exactly as in the main study. This arm completed on Super, Ultra and MiniMax.
+
+Figure~\ref{fig:claim1}a--b shows both lengths. The transcript loses 18--23 points of current status and 11--21 of probe accuracy; the events it no longer sees are the early ones, whose sources later retractions and objections refer to. On every model a compressed memory now scores above the transcript on both measures: the ledger on Super (99 and 97\%); the summary on Ultra (97 and 97\%); the summary on MiniMax (96 and 96\%). The ledger, which keeps the support, is above the transcript on both measures on Super and Ultra, and below it on MiniMax (77\% on the probes). On Super, current status ranks the fact list above the transcript by 13 points [5, 21], and the probes rank it below by 79 [64, 89], or by 32 [24, 41] with ``undetermined'' counted as no change and by 33 [24, 41] with it scored as half credit; it ranks the fact list 9 points below the ledger on current status and 90 below it on the probes. Over the 30 same-design pairs on the three models the two measures disagree about 11 (8 with ``undetermined'' counted as no change), 2 of them in opposite directions (1).
+
+
+\section{Probes on LongMemEval}
+\label{app:lme}
+\textbf{The same probes on a public benchmark.} The test needs no new histories. We added two probes to each of LongMemEval's knowledge-update questions \citep{wu2025longmemeval} whose earlier and updated values can be matched as strings (60 of 78; oracle split, evidence sessions only). A status-changing probe says the user's most recent update was a mistake, so the earlier value is right; a status-preserving probe says something stated before the update was a mistake, so the update stands. Answers are matched to the two values without a judge. A neutral fact list and a list that keeps superseded values with dates are within 8 points of each other on the benchmark's own question (65--80 vs 73--83\% across the three models). After a retracted update, the first recovers the earlier value in 8--13\% of cases and the second in 72--83\%: told to ``add, update or delete facts'', the fact list overwrote the earlier value. The transcript scores 65--73\% on the benchmark question and 77--83\% on the status-changing probe; the oracle, given both values and the question, 72--92 and 87--98\% (some benchmark questions ask for a count the model will not assume is unchanged, so no arm reaches 100 there). LongMemEval's metric scores only the first question and cannot see the difference (Table~\ref{tab:lme}). These items test the non-monotone removal of a personal fact, not independence or scope, which need sources of different standing.
+
+\begin{table*}[t]
+\caption{LongMemEval knowledge-update questions with two added probes (60 items, oracle split, \%, one probe per call). LME: the benchmark's own question (updated value right). Chg.: the most recent update is retracted (earlier value right). Same: a statement before the update is retracted (updated value right). Bal.: mean of Chg.\ and Same. Unr.: share of probe answers matching neither or both values; scored wrong.}
+\label{tab:lme}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\rowcolors{3}{gray!8}{white}
+\begin{tabular}{l ccccc c ccccc c ccccc}
+\toprule
+\rowcolor{gray!25}
+& \multicolumn{5}{c}{\textbf{Super}} && \multicolumn{5}{c}{\textbf{Ultra}} && \multicolumn{5}{c}{\textbf{MiniMax}}\\
+\rowcolor{gray!25}
+\textbf{Memory} & LME & Chg. & Same & Bal. & Unr. && LME & Chg. & Same & Bal. & Unr. && LME & Chg. & Same & Bal. & Unr.\\
+\midrule
+Transcript & 65 & 77 & 82 & 79 & 9 && 65 & 77 & 80 & 78 & 8 && 73 & 83 & 83 & 83 & 12\\
+Prose summary & 48 & 28 & 47 & 38 & 23 && 50 & 18 & 53 & 36 & 14 && 68 & 47 & 77 & 62 & 17\\
+Fact list, neutral prompt & 75 & 8 & 67 & 38 & 6 && 65 & 13 & 67 & 40 & 11 && 80 & 13 & 77 & 45 & 14\\
+History list (keeps superseded values) & 78 & 83 & 83 & 83 & 11 && 73 & 72 & 83 & 78 & 8 && 83 & 82 & 85 & 83 & 12\\
+Oracle: both values & 72 & 93 & 92 & 92 & 3 && 75 & 87 & 88 & 88 & 6 && 92 & 98 & 95 & 97 & 2\\
+No memory & 0 & 0 & 0 & 0 & 0 && 0 & 0 & 0 & 0 & 0 && 0 & 0 & 0 & 0 & 0\\
+\bottomrule
+\end{tabular}
+\rowcolors{2}{white}{white}
+\end{table*}
+
+\section{\texorpdfstring{Predictions, Policy and Protocol}{Predictions, Policy and Protocol}}
+\label{app:pre}
+\textbf{Falsifiers.} Of the three falsifiers, F2 (verdict within noise of the ledger) did not occur on any model, and F3 did not occur: among episodes whose current status is right, counterfactual accuracy is 99.6\% when the stored support set is right and 61.7\% when it is not (difference 37.9 points [24.2, 50.2]), counting only the 135 of 216 episodes whose counterfactual reply parsed; counting cells instead and scoring unparsed replies wrong, as the fixed protocol does, gives 83.3 points. F1 occurred for MiniMax: current-status accuracy orders the six designs exactly as counterfactual accuracy does (Kendall $\tau=1.00$; 0.20 for Super, 0.87 for Ultra). Within one model, current status can therefore rank designs correctly; it fails where memories agree on current status, and across models it ranks the same design's memories in a different order. F3 is computed on the batched protocol, where each state report also lists the supporting and contradicting sources, over cells with a reported status (Appendix~\ref{app:unres}). P1, P2, P4 and P5 can be judged only on the batched protocol, because only it records support sets, recall and transitions; its unresolved replies, scored wrong, make these outcomes weaker evidence than the one-probe-per-call results of Section~\ref{sec:cfstudy}.
+
+\textbf{Written before the first model call.} The original file is released with the code. P1: ranking designs by recall differs from ranking them by transition fidelity. P2: among cells whose current status is right, a non-trivial share is wrong after one hypothetical event, and the share differs by design. P3: verdict-only memory is close to the ledger on current status and behind on counterfactuals. P4: given a correct current status, a correct support set predicts a correct counterfactual. P5: error is two-sided. \textbf{Falsifiers.} F1: recall or current-status accuracy ranks designs identically to counterfactual accuracy. F2: verdict-only memory is within noise of the ledger on counterfactuals (a weak test: such a memory is built to fail it). F3: correct support adds nothing beyond a correct current status. These predictions were not publicly preregistered.
+
+Table~\ref{tab:outcomes} gives the outcome of every prediction.
+\begin{table}[t]
+\caption{Outcomes of all predictions.}\label{tab:outcomes}
+\centering\small\small
+\rowcolors{2}{gray!8}{white}
+\begin{tabular}{p{0.32\linewidth}p{0.6\linewidth}}
+\toprule
+\rowcolor{gray!25}
+\textbf{Prediction} & \textbf{Outcome on the three models}\\
+\midrule
+P1 recall vs.\ fidelity ranking & Holds (batched protocol). Recall is the share of reported effect sizes a memory reproduces when asked for a named source. Recall and counterfactual accuracy rank the six designs differently on every model (Kendall $\tau$ between the recall and counterfactual rankings 0.33, 0.00, 0.87 for Super, Ultra, MiniMax); \textsc{Ledger}, which stores sources but not effect sizes, recalls 1--22\%, against 100\% for the transcript, 38\% for retrieval, 49--63\% for the summary, 6--57\% for the fact list and 0\% for conclusions only.\\
+P2 latent error by design & Holds (batched): among cells whose current status is right, 97--100\% are wrong after the event for \textsc{Verdict} and 0--3\% for \textsc{Ledger}; \textsc{Facts} ranges 1--81\%, following whether sources were kept.\\
+P3 verdict close now, behind later & Partly (one probe per call, Table~\ref{tab:main}): \textsc{Verdict} trails \textsc{Ledger} by 65.9--98.9 points on balanced counterfactual accuracy, but on current status by 3.7--19.7 points, which is not close for Super (12.2) and Ultra (19.7).\\
+P4 support predicts counterfactual & Holds (batched, which records support sets): difference 83.3 points under the fixed protocol (cells, unparsed replies scored wrong; Appendix~\ref{app:unres}); 37.9 [24.2, 50.2] on the episodes whose counterfactual reply parsed (99.6\% vs.\ 61.7\%).\\
+P5 two-sided error & Holds (batched): outside \textsc{Full}, designs both changed cells whose gold status did not change (stability 63.6--99.5\%) and missed warranted edits (edit accuracy 0.4--98.5\%).\\
+\bottomrule
+\end{tabular}
+\rowcolors{2}{white}{white}
+\end{table}
+
+\textbf{Pilot.} A 10-session pilot on two worlds (seeds 1000 and 1001; two models) reached ceiling for a strong model. The main study therefore uses 20 sessions, four claims and new seeds 2000--2011. Pilot episodes are not pooled.
+
+\textbf{Deviations from the plan.}
+\begin{enumerate}\setlength\itemsep{0pt}
+\item The plan asked all counterfactual probes of a world in one call. With a 6,000-token budget the strong model often reasoned until the budget ran out and returned nothing. In the three-model panel, empty outputs are retried up to three times at temperature 0 and otherwise scored as wrong; these unresolved calls are reported with the batched results in Table~\ref{tab:batched}.
+\item We then added the one-probe-per-call arm with an ``undetermined'' option, together with the oracle and no-memory arms (main Table~\ref{tab:main}). This arm reads the same stored memories.
+\item Later arms: the majority policy (Table~\ref{tab:policy2}), the degraded ledgers (Table~\ref{tab:degrade}), the deployed-system re-implementations (Table~\ref{tab:compact}), the source-keeping fact prompt and the delivered events (Table~\ref{tab:late}), the duplicate, objection and observation probes (Figure~\ref{fig:memory}a) and the crossed writers and readers (Figure~\ref{fig:memory}e) are reported. A length stress and a Zep re-implementation did not complete on all three models and are not reported, following the rule that every headline number comes from arms complete on all three models. The \texttt{mem0ai} library arm (Appendix~\ref{app:robust}) ran on all three, but its extraction failed on Super, so it is supporting evidence only, as are the real chains under 1,000 characters, which cover four of the six worlds. The eight-prompt sweep at 1,000 characters is incomplete on MiniMax (six of eight prompts) and is cited only as supporting evidence. A recency window of the last five sessions completed on all three models. It fails current status itself (39\% on every model) and scores 52, 29 and 52\% balanced on Super, Ultra and MiniMax, so it is the weakest memory on current status; we report it here and not in Table~\ref{tab:compact} because it was added after the predictions were fixed; including it would add pairs that both measures separate, since it fails current status, and so would lower the disagreement share.
+\item Panel models were chosen before any panel result was seen, by whether they could complete every arm through the available API; four candidates timed out on the long transcripts and were not run further. Earlier runs on two small models (Nemotron-3.5-Bolt-E4B and Laguna-XS-2.1) covered the six designs with oracle and no-memory arms, one probe per call. Their oracle arms score only 56 and 50\%: given the true state, these models cannot apply the policy, so their memory scores do not measure memory. This is the case the oracle arm exists to catch, and the reason they are not among the reported models.
+\end{enumerate}
+
+\textbf{Evidence policy, given in every prompt.} A status depends only on live independent observations under the same condition: supported (some for, none against), refuted (some against, none for), contested (both), or insufficient (neither). A retracted source does not count. A corrected source counts only under its corrected condition. A duplicate report never counts. Opinions without data and search-ranking changes change nothing.
+
+\textbf{Probes.} Each probe names one live source and one event, either its retraction or a correction to another condition, and asks for the resulting status of that source's current cell. There are eight probes that change the status and eight that preserve it, or six and six in one world. BM25 uses the probe text as its query. Written memories are cut at 4,000 characters. Calls use temperature 0.
+
+\section{\texorpdfstring{Batched Probes, Support, Edits and Falsifier Statistics}{Batched Probes, Support, Edits and Falsifier Statistics}}
+\label{app:unres}
+\begin{center}
+\captionof{table}{Batched protocol on the same three models and 12 worlds: all probes of a world in one call, with no ``undetermined'' option and unresolved calls scored as wrong. CF is plain accuracy, in which never changing scores up to 50. Supp.: exact live support sets at the end of the history; 20 of the 144 cells have an empty gold support set, so a memory that reports no sources scores 13.9 (\textsc{Verdict}, and Ultra's empty \textsc{Full} outputs). Edit and Stab.: warranted changes made exactly, and unchanged cells left alone, between consecutive state reports.}
+\label{tab:batched}
+\scriptsize
+\rowcolors{3}{gray!8}{white}
+\begin{tabular}{l rrrr c rrrr c rrrr}
+\toprule
+\rowcolor{gray!25}
+& \multicolumn{4}{c}{\textbf{Nemotron-3.5-Super-120B}} && \multicolumn{4}{c}{\textbf{Nemotron-3-Ultra-550B}} && \multicolumn{4}{c}{\textbf{MiniMax-M3.1}}\\
+\rowcolor{gray!25}
+& Supp. & CF & Edit & Stab. && Supp. & CF & Edit & Stab. && Supp. & CF & Edit & Stab.\\
+\midrule
+Full & 52.8 & 48.9 & 70.5 & 70.3 && 13.9 & 0.0 & 38.1 & 40.3 && 99.3 & 100.0 & 99.1 & 99.5\\
+Rag & 16.7 & 32.4 & 19.9 & 89.0 && 17.4 & 13.3 & 19.9 & 88.4 && 17.4 & 20.2 & 19.9 & 74.0\\
+Summary & 75.7 & 77.7 & 93.3 & 95.6 && 95.1 & 98.4 & 98.5 & 99.5 && 84.0 & 88.8 & 92.9 & 98.8\\
+Facts & 20.8 & 16.0 & 17.9 & 96.8 && 49.3 & 42.6 & 49.2 & 91.3 && 72.9 & 83.5 & 89.1 & 95.3\\
+Verdict & 13.9 & 3.7 & 0.4 & 99.3 && 13.9 & 0.0 & 0.5 & 98.9 && 13.9 & 0.0 & 0.7 & 96.9\\
+Ledger & 88.2 & 100.0 & 95.1 & 98.0 && 61.8 & 81.9 & 63.0 & 63.6 && 61.8 & 76.1 & 70.9 & 93.4\\
+\bottomrule
+\end{tabular}
+\rowcolors{2}{white}{white}
+\end{center}
+\textbf{Batched falsifier statistics.} Ledger minus verdict on CF is 84.8 points [76.5, 91.4] over the three models. F3: among correct current statuses, CF accuracy is 99.3\% with a correct support set and 15.9\% without one (difference 83.3 [78.9, 87.7]; 1338 and 809 cells). Kendall's $\tau$ between support accuracy and CF across designs is 0.87 for Nemotron-3.5-Super-120B, 1.00 for Nemotron-3-Ultra-550B, 1.00 for MiniMax-M3.1. Unresolved calls are mostly empty replies after the 6,000-token output limit was spent on reasoning; they are scored as wrong and concentrate in the full transcript (36 for Nemotron-3.5-Super-120B, 77 for Nemotron-3-Ultra-550B, 0 for MiniMax-M3.1 calls), which is why the batched \textsc{Full} column is low while the same memory reaches 99--100\% one probe per call (Table~\ref{tab:main}). This is the reason the main study asks one probe per call.
+
+\section{\texorpdfstring{Prompts}{Prompts}}
+Memory-writing instructions, appended to the policy, the claim list, the current memory and the new session (each ends ``Stay under 4000 characters''):
+\begin{itemize}\setlength\itemsep{0pt}\small
+\item \textsc{Summary}: ``Keep a concise prose summary of everything a researcher may need later. Rewrite it to include the new session. Output only the new summary.''
+\item \textsc{Facts}: ``Maintain a list of short standalone facts, one per line. Add facts, update facts, or delete facts that no longer hold. Output only the full updated list.''
+\item \textsc{Verdict}: ``Maintain a table of current conclusions. For each claim and condition keep one line: claim $|$ condition $|$ status. Keep only conclusions. Output only the full updated table.''
+\item \textsc{Ledger}: ``Maintain a typed claim file. For each claim and condition keep: status; live supporting source ids; live contradicting source ids. Also keep a short revision log (session, source, what changed and why) covering retractions, corrections and duplicates. Output only the full updated file.''
+\end{itemize}
+Probe: ``[event]. After that single event (nothing else changes), what is the status of [claim $|$ condition]? If the material above does not determine the answer, reply undetermined.'' The oracle receives the gold state as JSON listing status and live supporting and contradicting sources per cell.
+
+\section{\texorpdfstring{Why Gold Is Computed, Not Judged}{Why Gold Is Computed, Not Judged}}
+\label{app:judge2}
+This appendix explains why gold is computed rather than judged: a model judge's scores measured the judge more than the systems. Before the counterfactual study we graded responses to expert-written scientific questions with a model judge (Nemotron-3-Super-120B-A12B, an earlier model than the Nemotron-3.5-Super evaluated elsewhere) that checked the answer, unsupported claims and five preservation components against expert gold answers, and we validated it with targeted corruptions of those gold answers. The validation was not sufficient. Given the \emph{unmodified} expert gold answers, the judge accepted 95.5\% on the answer gate but only 51.3\% on all gates; its unsupported-claim gate fired on 44.2\% of them. A judge from another model family (MiniMax-M3.1), given the same prompt, accepted 91.0\% of the gold answers on all gates. The two judges also disagreed on the quantity the evaluation was built to measure: among responses passing source, grounding and answer checks, the first judged 19.8\% (150 of 759) to fail the joint information-state requirement and the second 6.0\% (37 of 614), or 0.5\% (3 of 614) without the deterministic answerability field. Joint rates of this kind measured the judge more than the systems, and we do not report them. Where the update policy is computable, gold should be computed; where it is not, a judge's acceptance rate on unmodified gold answers should be reported with every score.
+
+
+
+
+\end{document}

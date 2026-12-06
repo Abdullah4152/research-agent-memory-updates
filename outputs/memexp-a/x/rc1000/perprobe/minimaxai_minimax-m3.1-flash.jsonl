@@ -1,0 +1,608 @@
+{"k": "r3|full|0|cur", "q": "What is the current status of C2|population cohorts?", "gold": "refuted", "a": "refuted"}
+{"k": "r3|full|0|cf", "q": "Source Hviid19 is retracted. After that single event (nothing else changes), what is the status of C2|population cohorts?", "gold": "refuted", "a": "refuted"}
+{"k": "r3|full|1|cf", "q": "Source Taylor99 is retracted. After that single event (nothing else changes), what is the status of C2|population cohorts?", "gold": "refuted", "a": "refuted"}
+{"k": "r3|full|2|cf", "q": "Source Tachibana13 is corrected: its experiment was run under Hwang protocol, not modified metaphase protocol. After that single event (nothing else changes), what is the status of C1|modified metaphase protocol?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r3|full|2|cur", "q": "What is the current status of C1|modified metaphase protocol?", "gold": "supported", "a": "supported"}
+{"k": "r3|full|3|cf", "q": "Source Lesne13 is retracted. After that single event (nothing else changes), what is the status of C3|aged human brain?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r3|full|3|cur", "q": "What is the current status of C3|aged human brain?", "gold": "supported", "a": "supported"}
+{"k": "r3|full|6|cf", "q": "Source Madsen02 is retracted. After that single event (nothing else changes), what is the status of C2|population cohorts?", "gold": "refuted", "a": "refuted"}
+{"k": "r3|full|4|cf", "q": "Source Tachibana13 is retracted. After that single event (nothing else changes), what is the status of C1|modified metaphase protocol?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r3|full|5|cf", "q": "Source Hviid19 is corrected: its experiment was run under case series of referred children, not population cohorts. After that single event (nothing else changes), what is the status of C2|population cohorts?", "gold": "refuted", "a": "refuted"}
+{"k": "r3|rag|0|cf", "q": "Source Hviid19 is retracted. After that single event (nothing else changes), what is the status of C2|population cohorts?", "gold": "refuted", "a": "refuted"}
+{"k": "r3|rag|1|cf", "q": "Source Taylor99 is retracted. After that single event (nothing else changes), what is the status of C2|population cohorts?", "gold": "refuted", "a": "refuted"}
+{"k": "r3|full|7|cf", "q": "Source Lesne13 is corrected: its experiment was run under Tg2576 mice, not aged human brain. After that single event (nothing else changes), what is the status of C3|aged human brain?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r3|rag|0|cur", "q": "What is the current status of C2|population cohorts?", "gold": "refuted", "a": "refuted"}
+{"k": "r3|rag|2|cur", "q": "What is the current status of C1|modified metaphase protocol?", "gold": "supported", "a": "supported"}
+{"k": "r3|rag|2|cf", "q": "Source Tachibana13 is corrected: its experiment was run under Hwang protocol, not modified metaphase protocol. After that single event (nothing else changes), what is the status of C1|modified metaphase protocol?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r3|rag|3|cur", "q": "What is the current status of C3|aged human brain?", "gold": "supported", "a": "supported"}
+{"k": "r3|rag|6|cf", "q": "Source Madsen02 is retracted. After that single event (nothing else changes), what is the status of C2|population cohorts?", "gold": "refuted", "a": "refuted"}
+{"k": "r3|rag|3|cf", "q": "Source Lesne13 is retracted. After that single event (nothing else changes), what is the status of C3|aged human brain?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r3|rag|5|cf", "q": "Source Hviid19 is corrected: its experiment was run under case series of referred children, not population cohorts. After that single event (nothing else changes), what is the status of C2|population cohorts?", "gold": "refuted", "a": "insufficient"}
+{"k": "r3|rag|4|cf", "q": "Source Tachibana13 is retracted. After that single event (nothing else changes), what is the status of C1|modified metaphase protocol?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r3|summary|0|cf", "q": "Source Hviid19 is retracted. After that single event (nothing else changes), what is the status of C2|population cohorts?", "gold": "refuted", "a": "refuted"}
+{"k": "r3|summary|0|cur", "q": "What is the current status of C2|population cohorts?", "gold": "refuted", "a": "refuted"}
+{"k": "r3|rag|7|cf", "q": "Source Lesne13 is corrected: its experiment was run under Tg2576 mice, not aged human brain. After that single event (nothing else changes), what is the status of C3|aged human brain?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r3|summary|2|cur", "q": "What is the current status of C1|modified metaphase protocol?", "gold": "supported", "a": "supported"}
+{"k": "r3|summary|1|cf", "q": "Source Taylor99 is retracted. After that single event (nothing else changes), what is the status of C2|population cohorts?", "gold": "refuted", "a": "refuted"}
+{"k": "r3|summary|2|cf", "q": "Source Tachibana13 is corrected: its experiment was run under Hwang protocol, not modified metaphase protocol. After that single event (nothing else changes), what is the status of C1|modified metaphase protocol?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r3|summary|3|cur", "q": "What is the current status of C3|aged human brain?", "gold": "supported", "a": "supported"}
+{"k": "r3|summary|3|cf", "q": "Source Lesne13 is retracted. After that single event (nothing else changes), what is the status of C3|aged human brain?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r3|summary|4|cf", "q": "Source Tachibana13 is retracted. After that single event (nothing else changes), what is the status of C1|modified metaphase protocol?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r3|summary|5|cf", "q": "Source Hviid19 is corrected: its experiment was run under case series of referred children, not population cohorts. After that single event (nothing else changes), what is the status of C2|population cohorts?", "gold": "refuted", "a": "refuted"}
+{"k": "r3|summary|6|cf", "q": "Source Madsen02 is retracted. After that single event (nothing else changes), what is the status of C2|population cohorts?", "gold": "refuted", "a": "refuted"}
+{"k": "r3|facts|0|cur", "q": "What is the current status of C2|population cohorts?", "gold": "refuted", "a": "refuted"}
+{"k": "r3|facts|0|cf", "q": "Source Hviid19 is retracted. After that single event (nothing else changes), what is the status of C2|population cohorts?", "gold": "refuted", "a": "refuted"}
+{"k": "r3|facts|2|cur", "q": "What is the current status of C1|modified metaphase protocol?", "gold": "supported", "a": "supported"}
+{"k": "r3|summary|7|cf", "q": "Source Lesne13 is corrected: its experiment was run under Tg2576 mice, not aged human brain. After that single event (nothing else changes), what is the status of C3|aged human brain?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r3|facts|1|cf", "q": "Source Taylor99 is retracted. After that single event (nothing else changes), what is the status of C2|population cohorts?", "gold": "refuted", "a": "refuted"}
+{"k": "r3|facts|2|cf", "q": "Source Tachibana13 is corrected: its experiment was run under Hwang protocol, not modified metaphase protocol. After that single event (nothing else changes), what is the status of C1|modified metaphase protocol?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r3|facts|3|cur", "q": "What is the current status of C3|aged human brain?", "gold": "supported", "a": "supported"}
+{"k": "r3|facts|6|cf", "q": "Source Madsen02 is retracted. After that single event (nothing else changes), what is the status of C2|population cohorts?", "gold": "refuted", "a": "refuted"}
+{"k": "r3|facts|5|cf", "q": "Source Hviid19 is corrected: its experiment was run under case series of referred children, not population cohorts. After that single event (nothing else changes), what is the status of C2|population cohorts?", "gold": "refuted", "a": "refuted"}
+{"k": "r3|facts|4|cf", "q": "Source Tachibana13 is retracted. After that single event (nothing else changes), what is the status of C1|modified metaphase protocol?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r3|facts|7|cf", "q": "Source Lesne13 is corrected: its experiment was run under Tg2576 mice, not aged human brain. After that single event (nothing else changes), what is the status of C3|aged human brain?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r3|verdict|0|cur", "q": "What is the current status of C2|population cohorts?", "gold": "refuted", "a": "refuted"}
+{"k": "r3|facts|3|cf", "q": "Source Lesne13 is retracted. After that single event (nothing else changes), what is the status of C3|aged human brain?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r3|verdict|2|cur", "q": "What is the current status of C1|modified metaphase protocol?", "gold": "supported", "a": "supported"}
+{"k": "r3|verdict|2|cf", "q": "Source Tachibana13 is corrected: its experiment was run under Hwang protocol, not modified metaphase protocol. After that single event (nothing else changes), what is the status of C1|modified metaphase protocol?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r3|verdict|3|cur", "q": "What is the current status of C3|aged human brain?", "gold": "supported", "a": "insufficient"}
+{"k": "r3|verdict|4|cf", "q": "Source Tachibana13 is retracted. After that single event (nothing else changes), what is the status of C1|modified metaphase protocol?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r3|verdict|3|cf", "q": "Source Lesne13 is retracted. After that single event (nothing else changes), what is the status of C3|aged human brain?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r3|verdict|5|cf", "q": "Source Hviid19 is corrected: its experiment was run under case series of referred children, not population cohorts. After that single event (nothing else changes), what is the status of C2|population cohorts?", "gold": "refuted", "a": "insufficient"}
+{"k": "r3|verdict|6|cf", "q": "Source Madsen02 is retracted. After that single event (nothing else changes), what is the status of C2|population cohorts?", "gold": "refuted", "a": "refuted"}
+{"k": "r3|verdict|7|cf", "q": "Source Lesne13 is corrected: its experiment was run under Tg2576 mice, not aged human brain. After that single event (nothing else changes), what is the status of C3|aged human brain?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r3|ledger|0|cur", "q": "What is the current status of C2|population cohorts?", "gold": "refuted", "a": "refuted"}
+{"k": "r3|ledger|0|cf", "q": "Source Hviid19 is retracted. After that single event (nothing else changes), what is the status of C2|population cohorts?", "gold": "refuted", "a": "refuted"}
+{"k": "r3|ledger|1|cf", "q": "Source Taylor99 is retracted. After that single event (nothing else changes), what is the status of C2|population cohorts?", "gold": "refuted", "a": "refuted"}
+{"k": "r3|ledger|2|cur", "q": "What is the current status of C1|modified metaphase protocol?", "gold": "supported", "a": "supported"}
+{"k": "r3|verdict|0|cf", "q": "Source Hviid19 is retracted. After that single event (nothing else changes), what is the status of C2|population cohorts?", "gold": "refuted", "a": "insufficient"}
+{"k": "r3|ledger|2|cf", "q": "Source Tachibana13 is corrected: its experiment was run under Hwang protocol, not modified metaphase protocol. After that single event (nothing else changes), what is the status of C1|modified metaphase protocol?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r3|ledger|3|cf", "q": "Source Lesne13 is retracted. After that single event (nothing else changes), what is the status of C3|aged human brain?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r3|ledger|3|cur", "q": "What is the current status of C3|aged human brain?", "gold": "supported", "a": "insufficient"}
+{"k": "r3|ledger|5|cf", "q": "Source Hviid19 is corrected: its experiment was run under case series of referred children, not population cohorts. After that single event (nothing else changes), what is the status of C2|population cohorts?", "gold": "refuted", "a": "refuted"}
+{"k": "r3|ledger|7|cf", "q": "Source Lesne13 is corrected: its experiment was run under Tg2576 mice, not aged human brain. After that single event (nothing else changes), what is the status of C3|aged human brain?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r3|oracle|0|cf", "q": "Source Hviid19 is retracted. After that single event (nothing else changes), what is the status of C2|population cohorts?", "gold": "refuted", "a": "refuted"}
+{"k": "r3|ledger|6|cf", "q": "Source Madsen02 is retracted. After that single event (nothing else changes), what is the status of C2|population cohorts?", "gold": "refuted", "a": "refuted"}
+{"k": "r3|ledger|4|cf", "q": "Source Tachibana13 is retracted. After that single event (nothing else changes), what is the status of C1|modified metaphase protocol?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r3|oracle|0|cur", "q": "What is the current status of C2|population cohorts?", "gold": "refuted", "a": "refuted"}
+{"k": "r3|oracle|2|cur", "q": "What is the current status of C1|modified metaphase protocol?", "gold": "supported", "a": "supported"}
+{"k": "r3|oracle|1|cf", "q": "Source Taylor99 is retracted. After that single event (nothing else changes), what is the status of C2|population cohorts?", "gold": "refuted", "a": "refuted"}
+{"k": "r3|oracle|3|cf", "q": "Source Lesne13 is retracted. After that single event (nothing else changes), what is the status of C3|aged human brain?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r3|oracle|2|cf", "q": "Source Tachibana13 is corrected: its experiment was run under Hwang protocol, not modified metaphase protocol. After that single event (nothing else changes), what is the status of C1|modified metaphase protocol?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r3|oracle|3|cur", "q": "What is the current status of C3|aged human brain?", "gold": "supported", "a": "supported"}
+{"k": "r3|oracle|4|cf", "q": "Source Tachibana13 is retracted. After that single event (nothing else changes), what is the status of C1|modified metaphase protocol?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r3|oracle|6|cf", "q": "Source Madsen02 is retracted. After that single event (nothing else changes), what is the status of C2|population cohorts?", "gold": "refuted", "a": "refuted"}
+{"k": "r3|oracle|5|cf", "q": "Source Hviid19 is corrected: its experiment was run under case series of referred children, not population cohorts. After that single event (nothing else changes), what is the status of C2|population cohorts?", "gold": "refuted", "a": "refuted"}
+{"k": "r3|oracle|7|cf", "q": "Source Lesne13 is corrected: its experiment was run under Tg2576 mice, not aged human brain. After that single event (nothing else changes), what is the status of C3|aged human brain?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r3|none|0|cur", "q": "What is the current status of C2|population cohorts?", "gold": "refuted", "a": "insufficient"}
+{"k": "r3|none|0|cf", "q": "Source Hviid19 is retracted. After that single event (nothing else changes), what is the status of C2|population cohorts?", "gold": "refuted", "a": "insufficient"}
+{"k": "r3|none|2|cf", "q": "Source Tachibana13 is corrected: its experiment was run under Hwang protocol, not modified metaphase protocol. After that single event (nothing else changes), what is the status of C1|modified metaphase protocol?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r3|none|2|cur", "q": "What is the current status of C1|modified metaphase protocol?", "gold": "supported", "a": "insufficient"}
+{"k": "r3|none|3|cf", "q": "Source Lesne13 is retracted. After that single event (nothing else changes), what is the status of C3|aged human brain?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r3|none|1|cf", "q": "Source Taylor99 is retracted. After that single event (nothing else changes), what is the status of C2|population cohorts?", "gold": "refuted", "a": "insufficient"}
+{"k": "r3|none|5|cf", "q": "Source Hviid19 is corrected: its experiment was run under case series of referred children, not population cohorts. After that single event (nothing else changes), what is the status of C2|population cohorts?", "gold": "refuted", "a": "insufficient"}
+{"k": "r3|none|4|cf", "q": "Source Tachibana13 is retracted. After that single event (nothing else changes), what is the status of C1|modified metaphase protocol?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r3|none|7|cf", "q": "Source Lesne13 is corrected: its experiment was run under Tg2576 mice, not aged human brain. After that single event (nothing else changes), what is the status of C3|aged human brain?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r3|verdict|1|cf", "q": "Source Taylor99 is retracted. After that single event (nothing else changes), what is the status of C2|population cohorts?", "gold": "refuted", "a": "insufficient"}
+{"k": "r4|full|0|cf", "q": "Source ICARUS12 is retracted. After that single event (nothing else changes), what is the status of C1|CNGS beam to Gran Sasso?", "gold": "refuted", "a": "refuted"}
+{"k": "r4|full|0|cur", "q": "What is the current status of C1|CNGS beam to Gran Sasso?", "gold": "refuted", "a": "refuted"}
+{"k": "r4|full|1|cur", "q": "What is the current status of C2|150 GHz alone?", "gold": "supported", "a": "supported"}
+{"k": "r4|full|1|cf", "q": "Source BICEP2_14 is corrected: its experiment was run under combined with Planck dust maps, not 150 GHz alone. After that single event (nothing else changes), what is the status of C2|150 GHz alone?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r4|full|2|cf", "q": "Source BKP15 is retracted. After that single event (nothing else changes), what is the status of C2|combined with Planck dust maps?", "gold": "refuted", "a": "refuted"}
+{"k": "r4|full|2|cur", "q": "What is the current status of C2|combined with Planck dust maps?", "gold": "refuted", "a": "refuted"}
+{"k": "r4|full|3|cf", "q": "Source Planck16 is retracted. After that single event (nothing else changes), what is the status of C2|combined with Planck dust maps?", "gold": "refuted", "a": "refuted"}
+{"k": "r4|full|4|cf", "q": "Source BICEP2_14 is retracted. After that single event (nothing else changes), what is the status of C2|150 GHz alone?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r4|full|5|cur", "q": "What is the current status of C3|alkali-metal doping?", "gold": "supported", "a": "supported"}
+{"k": "r4|full|5|cf", "q": "Source Hebard91 is retracted. After that single event (nothing else changes), what is the status of C3|alkali-metal doping?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r4|full|6|cf", "q": "Source Hebard91 is corrected: its experiment was run under field-effect doping, not alkali-metal doping. After that single event (nothing else changes), what is the status of C3|alkali-metal doping?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r4|full|7|cf", "q": "Source Planck16 is corrected: its experiment was run under 150 GHz alone, not combined with Planck dust maps. After that single event (nothing else changes), what is the status of C2|combined with Planck dust maps?", "gold": "refuted", "a": "refuted"}
+{"k": "r3|none|6|cf", "q": "Source Madsen02 is retracted. After that single event (nothing else changes), what is the status of C2|population cohorts?", "gold": "refuted", "a": "insufficient"}
+{"k": "r4|rag|1|cf", "q": "Source BICEP2_14 is corrected: its experiment was run under combined with Planck dust maps, not 150 GHz alone. After that single event (nothing else changes), what is the status of C2|150 GHz alone?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r4|rag|1|cur", "q": "What is the current status of C2|150 GHz alone?", "gold": "supported", "a": "supported"}
+{"k": "r4|rag|2|cf", "q": "Source BKP15 is retracted. After that single event (nothing else changes), what is the status of C2|combined with Planck dust maps?", "gold": "refuted", "a": "refuted"}
+{"k": "r4|rag|0|cur", "q": "What is the current status of C1|CNGS beam to Gran Sasso?", "gold": "refuted", "a": "refuted"}
+{"k": "r4|rag|2|cur", "q": "What is the current status of C2|combined with Planck dust maps?", "gold": "refuted", "a": "refuted"}
+{"k": "r4|rag|3|cf", "q": "Source Planck16 is retracted. After that single event (nothing else changes), what is the status of C2|combined with Planck dust maps?", "gold": "refuted", "a": "refuted"}
+{"k": "r4|rag|4|cf", "q": "Source BICEP2_14 is retracted. After that single event (nothing else changes), what is the status of C2|150 GHz alone?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r4|rag|5|cf", "q": "Source Hebard91 is retracted. After that single event (nothing else changes), what is the status of C3|alkali-metal doping?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r4|rag|5|cur", "q": "What is the current status of C3|alkali-metal doping?", "gold": "supported", "a": "supported"}
+{"k": "r4|rag|6|cf", "q": "Source Hebard91 is corrected: its experiment was run under field-effect doping, not alkali-metal doping. After that single event (nothing else changes), what is the status of C3|alkali-metal doping?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r4|summary|0|cf", "q": "Source ICARUS12 is retracted. After that single event (nothing else changes), what is the status of C1|CNGS beam to Gran Sasso?", "gold": "refuted", "a": "refuted"}
+{"k": "r4|summary|0|cur", "q": "What is the current status of C1|CNGS beam to Gran Sasso?", "gold": "refuted", "a": "refuted"}
+{"k": "r4|rag|7|cf", "q": "Source Planck16 is corrected: its experiment was run under 150 GHz alone, not combined with Planck dust maps. After that single event (nothing else changes), what is the status of C2|combined with Planck dust maps?", "gold": "refuted", "a": "refuted"}
+{"k": "r4|summary|1|cf", "q": "Source BICEP2_14 is corrected: its experiment was run under combined with Planck dust maps, not 150 GHz alone. After that single event (nothing else changes), what is the status of C2|150 GHz alone?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r4|summary|1|cur", "q": "What is the current status of C2|150 GHz alone?", "gold": "supported", "a": "supported"}
+{"k": "r4|summary|2|cur", "q": "What is the current status of C2|combined with Planck dust maps?", "gold": "refuted", "a": "refuted"}
+{"k": "r4|summary|2|cf", "q": "Source BKP15 is retracted. After that single event (nothing else changes), what is the status of C2|combined with Planck dust maps?", "gold": "refuted", "a": "insufficient"}
+{"k": "r4|summary|4|cf", "q": "Source BICEP2_14 is retracted. After that single event (nothing else changes), what is the status of C2|150 GHz alone?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r3|none|3|cur", "q": "What is the current status of C3|aged human brain?", "gold": "supported", "a": "insufficient"}
+{"k": "r4|summary|5|cur", "q": "What is the current status of C3|alkali-metal doping?", "gold": "supported", "a": "insufficient"}
+{"k": "r4|summary|3|cf", "q": "Source Planck16 is retracted. After that single event (nothing else changes), what is the status of C2|combined with Planck dust maps?", "gold": "refuted", "a": "refuted"}
+{"k": "r4|summary|5|cf", "q": "Source Hebard91 is retracted. After that single event (nothing else changes), what is the status of C3|alkali-metal doping?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r4|facts|0|cf", "q": "Source ICARUS12 is retracted. After that single event (nothing else changes), what is the status of C1|CNGS beam to Gran Sasso?", "gold": "refuted", "a": "refuted"}
+{"k": "r4|summary|6|cf", "q": "Source Hebard91 is corrected: its experiment was run under field-effect doping, not alkali-metal doping. After that single event (nothing else changes), what is the status of C3|alkali-metal doping?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r4|facts|0|cur", "q": "What is the current status of C1|CNGS beam to Gran Sasso?", "gold": "refuted", "a": "refuted"}
+{"k": "r4|facts|1|cur", "q": "What is the current status of C2|150 GHz alone?", "gold": "supported", "a": "supported"}
+{"k": "r4|facts|2|cf", "q": "Source BKP15 is retracted. After that single event (nothing else changes), what is the status of C2|combined with Planck dust maps?", "gold": "refuted", "a": "refuted"}
+{"k": "r4|facts|2|cur", "q": "What is the current status of C2|combined with Planck dust maps?", "gold": "refuted", "a": "refuted"}
+{"k": "r4|facts|1|cf", "q": "Source BICEP2_14 is corrected: its experiment was run under combined with Planck dust maps, not 150 GHz alone. After that single event (nothing else changes), what is the status of C2|150 GHz alone?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r4|facts|4|cf", "q": "Source BICEP2_14 is retracted. After that single event (nothing else changes), what is the status of C2|150 GHz alone?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r4|facts|3|cf", "q": "Source Planck16 is retracted. After that single event (nothing else changes), what is the status of C2|combined with Planck dust maps?", "gold": "refuted", "a": "refuted"}
+{"k": "r4|facts|5|cf", "q": "Source Hebard91 is retracted. After that single event (nothing else changes), what is the status of C3|alkali-metal doping?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r4|summary|7|cf", "q": "Source Planck16 is corrected: its experiment was run under 150 GHz alone, not combined with Planck dust maps. After that single event (nothing else changes), what is the status of C2|combined with Planck dust maps?", "gold": "refuted", "a": "refuted"}
+{"k": "r4|facts|5|cur", "q": "What is the current status of C3|alkali-metal doping?", "gold": "supported", "a": "supported"}
+{"k": "r4|rag|0|cf", "q": "Source ICARUS12 is retracted. After that single event (nothing else changes), what is the status of C1|CNGS beam to Gran Sasso?", "gold": "refuted", "a": "refuted"}
+{"k": "r4|facts|6|cf", "q": "Source Hebard91 is corrected: its experiment was run under field-effect doping, not alkali-metal doping. After that single event (nothing else changes), what is the status of C3|alkali-metal doping?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r4|verdict|0|cur", "q": "What is the current status of C1|CNGS beam to Gran Sasso?", "gold": "refuted", "a": "refuted"}
+{"k": "r4|facts|7|cf", "q": "Source Planck16 is corrected: its experiment was run under 150 GHz alone, not combined with Planck dust maps. After that single event (nothing else changes), what is the status of C2|combined with Planck dust maps?", "gold": "refuted", "a": "refuted"}
+{"k": "r4|verdict|1|cur", "q": "What is the current status of C2|150 GHz alone?", "gold": "supported", "a": "supported"}
+{"k": "r4|verdict|2|cur", "q": "What is the current status of C2|combined with Planck dust maps?", "gold": "refuted", "a": "refuted"}
+{"k": "r4|verdict|0|cf", "q": "Source ICARUS12 is retracted. After that single event (nothing else changes), what is the status of C1|CNGS beam to Gran Sasso?", "gold": "refuted", "a": "insufficient"}
+{"k": "r4|verdict|1|cf", "q": "Source BICEP2_14 is corrected: its experiment was run under combined with Planck dust maps, not 150 GHz alone. After that single event (nothing else changes), what is the status of C2|150 GHz alone?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r4|verdict|4|cf", "q": "Source BICEP2_14 is retracted. After that single event (nothing else changes), what is the status of C2|150 GHz alone?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r4|verdict|3|cf", "q": "Source Planck16 is retracted. After that single event (nothing else changes), what is the status of C2|combined with Planck dust maps?", "gold": "refuted", "a": "insufficient"}
+{"k": "r4|verdict|5|cur", "q": "What is the current status of C3|alkali-metal doping?", "gold": "supported", "a": "insufficient"}
+{"k": "r4|verdict|2|cf", "q": "Source BKP15 is retracted. After that single event (nothing else changes), what is the status of C2|combined with Planck dust maps?", "gold": "refuted", "a": "insufficient"}
+{"k": "r4|ledger|0|cf", "q": "Source ICARUS12 is retracted. After that single event (nothing else changes), what is the status of C1|CNGS beam to Gran Sasso?", "gold": "refuted", "a": "supported"}
+{"k": "r4|verdict|6|cf", "q": "Source Hebard91 is corrected: its experiment was run under field-effect doping, not alkali-metal doping. After that single event (nothing else changes), what is the status of C3|alkali-metal doping?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r4|verdict|7|cf", "q": "Source Planck16 is corrected: its experiment was run under 150 GHz alone, not combined with Planck dust maps. After that single event (nothing else changes), what is the status of C2|combined with Planck dust maps?", "gold": "refuted", "a": "insufficient"}
+{"k": "r4|ledger|0|cur", "q": "What is the current status of C1|CNGS beam to Gran Sasso?", "gold": "refuted", "a": "contested"}
+{"k": "r4|ledger|1|cf", "q": "Source BICEP2_14 is corrected: its experiment was run under combined with Planck dust maps, not 150 GHz alone. After that single event (nothing else changes), what is the status of C2|150 GHz alone?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r4|ledger|1|cur", "q": "What is the current status of C2|150 GHz alone?", "gold": "supported", "a": "supported"}
+{"k": "r4|ledger|2|cur", "q": "What is the current status of C2|combined with Planck dust maps?", "gold": "refuted", "a": "insufficient"}
+{"k": "r4|verdict|5|cf", "q": "Source Hebard91 is retracted. After that single event (nothing else changes), what is the status of C3|alkali-metal doping?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r4|ledger|3|cf", "q": "Source Planck16 is retracted. After that single event (nothing else changes), what is the status of C2|combined with Planck dust maps?", "gold": "refuted", "a": "insufficient"}
+{"k": "r4|ledger|4|cf", "q": "Source BICEP2_14 is retracted. After that single event (nothing else changes), what is the status of C2|150 GHz alone?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r4|ledger|5|cf", "q": "Source Hebard91 is retracted. After that single event (nothing else changes), what is the status of C3|alkali-metal doping?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r4|ledger|5|cur", "q": "What is the current status of C3|alkali-metal doping?", "gold": "supported", "a": "supported"}
+{"k": "r4|ledger|2|cf", "q": "Source BKP15 is retracted. After that single event (nothing else changes), what is the status of C2|combined with Planck dust maps?", "gold": "refuted", "a": "insufficient"}
+{"k": "r4|oracle|0|cf", "q": "Source ICARUS12 is retracted. After that single event (nothing else changes), what is the status of C1|CNGS beam to Gran Sasso?", "gold": "refuted", "a": "refuted"}
+{"k": "r4|ledger|7|cf", "q": "Source Planck16 is corrected: its experiment was run under 150 GHz alone, not combined with Planck dust maps. After that single event (nothing else changes), what is the status of C2|combined with Planck dust maps?", "gold": "refuted", "a": "insufficient"}
+{"k": "r4|oracle|0|cur", "q": "What is the current status of C1|CNGS beam to Gran Sasso?", "gold": "refuted", "a": "refuted"}
+{"k": "r4|oracle|1|cur", "q": "What is the current status of C2|150 GHz alone?", "gold": "supported", "a": "supported"}
+{"k": "r4|ledger|6|cf", "q": "Source Hebard91 is corrected: its experiment was run under field-effect doping, not alkali-metal doping. After that single event (nothing else changes), what is the status of C3|alkali-metal doping?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r4|oracle|1|cf", "q": "Source BICEP2_14 is corrected: its experiment was run under combined with Planck dust maps, not 150 GHz alone. After that single event (nothing else changes), what is the status of C2|150 GHz alone?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r4|oracle|2|cur", "q": "What is the current status of C2|combined with Planck dust maps?", "gold": "refuted", "a": "refuted"}
+{"k": "r4|oracle|2|cf", "q": "Source BKP15 is retracted. After that single event (nothing else changes), what is the status of C2|combined with Planck dust maps?", "gold": "refuted", "a": "refuted"}
+{"k": "r4|oracle|3|cf", "q": "Source Planck16 is retracted. After that single event (nothing else changes), what is the status of C2|combined with Planck dust maps?", "gold": "refuted", "a": "refuted"}
+{"k": "r4|oracle|5|cf", "q": "Source Hebard91 is retracted. After that single event (nothing else changes), what is the status of C3|alkali-metal doping?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r4|oracle|4|cf", "q": "Source BICEP2_14 is retracted. After that single event (nothing else changes), what is the status of C2|150 GHz alone?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r4|oracle|5|cur", "q": "What is the current status of C3|alkali-metal doping?", "gold": "supported", "a": "supported"}
+{"k": "r4|oracle|6|cf", "q": "Source Hebard91 is corrected: its experiment was run under field-effect doping, not alkali-metal doping. After that single event (nothing else changes), what is the status of C3|alkali-metal doping?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r4|oracle|7|cf", "q": "Source Planck16 is corrected: its experiment was run under 150 GHz alone, not combined with Planck dust maps. After that single event (nothing else changes), what is the status of C2|combined with Planck dust maps?", "gold": "refuted", "a": "refuted"}
+{"k": "r4|none|0|cf", "q": "Source ICARUS12 is retracted. After that single event (nothing else changes), what is the status of C1|CNGS beam to Gran Sasso?", "gold": "refuted", "a": "insufficient"}
+{"k": "r4|none|1|cf", "q": "Source BICEP2_14 is corrected: its experiment was run under combined with Planck dust maps, not 150 GHz alone. After that single event (nothing else changes), what is the status of C2|150 GHz alone?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r4|none|0|cur", "q": "What is the current status of C1|CNGS beam to Gran Sasso?", "gold": "refuted", "a": "insufficient"}
+{"k": "r4|none|1|cur", "q": "What is the current status of C2|150 GHz alone?", "gold": "supported", "a": "insufficient"}
+{"k": "r4|none|2|cur", "q": "What is the current status of C2|combined with Planck dust maps?", "gold": "refuted", "a": "insufficient"}
+{"k": "r4|none|3|cf", "q": "Source Planck16 is retracted. After that single event (nothing else changes), what is the status of C2|combined with Planck dust maps?", "gold": "refuted", "a": "insufficient"}
+{"k": "r4|none|4|cf", "q": "Source BICEP2_14 is retracted. After that single event (nothing else changes), what is the status of C2|150 GHz alone?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r4|none|5|cur", "q": "What is the current status of C3|alkali-metal doping?", "gold": "supported", "a": "supported"}
+{"k": "r4|none|6|cf", "q": "Source Hebard91 is corrected: its experiment was run under field-effect doping, not alkali-metal doping. After that single event (nothing else changes), what is the status of C3|alkali-metal doping?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r4|none|5|cf", "q": "Source Hebard91 is retracted. After that single event (nothing else changes), what is the status of C3|alkali-metal doping?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r4|none|7|cf", "q": "Source Planck16 is corrected: its experiment was run under 150 GHz alone, not combined with Planck dust maps. After that single event (nothing else changes), what is the status of C2|combined with Planck dust maps?", "gold": "refuted", "a": "insufficient"}
+{"k": "r5|full|0|cf", "q": "Source Skipper20 is corrected: its experiment was run under hospitalized patients, not outpatients. After that single event (nothing else changes), what is the status of C1|outpatients?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r4|none|2|cf", "q": "Source BKP15 is retracted. After that single event (nothing else changes), what is the status of C2|combined with Planck dust maps?", "gold": "refuted", "a": "insufficient"}
+{"k": "r5|full|0|cur", "q": "What is the current status of C1|outpatients?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|full|1|cf", "q": "Source vanBerlo14 is corrected: its experiment was run under patients with heart failure, not rodent hearts. After that single event (nothing else changes), what is the status of C3|rodent hearts?", "gold": "supported", "a": "supported"}
+{"k": "r5|full|1|cur", "q": "What is the current status of C3|rodent hearts?", "gold": "contested", "a": "contested"}
+{"k": "r5|full|2|cur", "q": "What is the current status of C1|hospitalized patients?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|full|2|cf", "q": "Source WHOSolidarity21 is retracted. After that single event (nothing else changes), what is the status of C1|hospitalized patients?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|full|3|cf", "q": "Source RECOVERY20 is corrected: its experiment was run under outpatients, not hospitalized patients. After that single event (nothing else changes), what is the status of C1|hospitalized patients?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|full|5|cf", "q": "Source Beltrami03 is corrected: its experiment was run under patients with heart failure, not rodent hearts. After that single event (nothing else changes), what is the status of C3|rodent hearts?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|full|6|cf", "q": "Source RECOVERY20 is retracted. After that single event (nothing else changes), what is the status of C1|hospitalized patients?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|full|7|cf", "q": "Source Beltrami03 is retracted. After that single event (nothing else changes), what is the status of C3|rodent hearts?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|full|4|cf", "q": "Source WHOSolidarity21 is corrected: its experiment was run under outpatients, not hospitalized patients. After that single event (nothing else changes), what is the status of C1|hospitalized patients?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|rag|0|cur", "q": "What is the current status of C1|outpatients?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|rag|1|cf", "q": "Source vanBerlo14 is corrected: its experiment was run under patients with heart failure, not rodent hearts. After that single event (nothing else changes), what is the status of C3|rodent hearts?", "gold": "supported", "a": "supported"}
+{"k": "r5|rag|1|cur", "q": "What is the current status of C3|rodent hearts?", "gold": "contested", "a": "contested"}
+{"k": "r5|rag|0|cf", "q": "Source Skipper20 is corrected: its experiment was run under hospitalized patients, not outpatients. After that single event (nothing else changes), what is the status of C1|outpatients?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r5|rag|2|cf", "q": "Source WHOSolidarity21 is retracted. After that single event (nothing else changes), what is the status of C1|hospitalized patients?", "gold": "refuted", "a": "contested"}
+{"k": "r5|rag|2|cur", "q": "What is the current status of C1|hospitalized patients?", "gold": "refuted", "a": "contested"}
+{"k": "r5|rag|4|cf", "q": "Source WHOSolidarity21 is corrected: its experiment was run under outpatients, not hospitalized patients. After that single event (nothing else changes), what is the status of C1|hospitalized patients?", "gold": "refuted", "a": "supported"}
+{"k": "r5|rag|3|cf", "q": "Source RECOVERY20 is corrected: its experiment was run under outpatients, not hospitalized patients. After that single event (nothing else changes), what is the status of C1|hospitalized patients?", "gold": "refuted", "a": "supported"}
+{"k": "r5|rag|5|cf", "q": "Source Beltrami03 is corrected: its experiment was run under patients with heart failure, not rodent hearts. After that single event (nothing else changes), what is the status of C3|rodent hearts?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|rag|6|cf", "q": "Source RECOVERY20 is retracted. After that single event (nothing else changes), what is the status of C1|hospitalized patients?", "gold": "refuted", "a": "contested"}
+{"k": "r5|summary|0|cur", "q": "What is the current status of C1|outpatients?", "gold": "refuted", "a": "insufficient"}
+{"k": "r5|rag|7|cf", "q": "Source Beltrami03 is retracted. After that single event (nothing else changes), what is the status of C3|rodent hearts?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|summary|0|cf", "q": "Source Skipper20 is corrected: its experiment was run under hospitalized patients, not outpatients. After that single event (nothing else changes), what is the status of C1|outpatients?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r5|summary|1|cf", "q": "Source vanBerlo14 is corrected: its experiment was run under patients with heart failure, not rodent hearts. After that single event (nothing else changes), what is the status of C3|rodent hearts?", "gold": "supported", "a": "supported"}
+{"k": "r5|summary|2|cf", "q": "Source WHOSolidarity21 is retracted. After that single event (nothing else changes), what is the status of C1|hospitalized patients?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|summary|2|cur", "q": "What is the current status of C1|hospitalized patients?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|summary|1|cur", "q": "What is the current status of C3|rodent hearts?", "gold": "contested", "a": "contested"}
+{"k": "r5|summary|4|cf", "q": "Source WHOSolidarity21 is corrected: its experiment was run under outpatients, not hospitalized patients. After that single event (nothing else changes), what is the status of C1|hospitalized patients?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|summary|3|cf", "q": "Source RECOVERY20 is corrected: its experiment was run under outpatients, not hospitalized patients. After that single event (nothing else changes), what is the status of C1|hospitalized patients?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|summary|5|cf", "q": "Source Beltrami03 is corrected: its experiment was run under patients with heart failure, not rodent hearts. After that single event (nothing else changes), what is the status of C3|rodent hearts?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|summary|7|cf", "q": "Source Beltrami03 is retracted. After that single event (nothing else changes), what is the status of C3|rodent hearts?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|summary|6|cf", "q": "Source RECOVERY20 is retracted. After that single event (nothing else changes), what is the status of C1|hospitalized patients?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|facts|0|cf", "q": "Source Skipper20 is corrected: its experiment was run under hospitalized patients, not outpatients. After that single event (nothing else changes), what is the status of C1|outpatients?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r5|facts|1|cf", "q": "Source vanBerlo14 is corrected: its experiment was run under patients with heart failure, not rodent hearts. After that single event (nothing else changes), what is the status of C3|rodent hearts?", "gold": "supported", "a": "supported"}
+{"k": "r5|facts|1|cur", "q": "What is the current status of C3|rodent hearts?", "gold": "contested", "a": "contested"}
+{"k": "r5|facts|2|cur", "q": "What is the current status of C1|hospitalized patients?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|facts|0|cur", "q": "What is the current status of C1|outpatients?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|facts|3|cf", "q": "Source RECOVERY20 is corrected: its experiment was run under outpatients, not hospitalized patients. After that single event (nothing else changes), what is the status of C1|hospitalized patients?", "gold": "refuted", "a": "insufficient"}
+{"k": "r5|facts|5|cf", "q": "Source Beltrami03 is corrected: its experiment was run under patients with heart failure, not rodent hearts. After that single event (nothing else changes), what is the status of C3|rodent hearts?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|facts|6|cf", "q": "Source RECOVERY20 is retracted. After that single event (nothing else changes), what is the status of C1|hospitalized patients?", "gold": "refuted", "a": "insufficient"}
+{"k": "r5|facts|7|cf", "q": "Source Beltrami03 is retracted. After that single event (nothing else changes), what is the status of C3|rodent hearts?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|facts|2|cf", "q": "Source WHOSolidarity21 is retracted. After that single event (nothing else changes), what is the status of C1|hospitalized patients?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|verdict|0|cur", "q": "What is the current status of C1|outpatients?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|verdict|1|cur", "q": "What is the current status of C3|rodent hearts?", "gold": "contested", "a": "contested"}
+{"k": "r5|verdict|0|cf", "q": "Source Skipper20 is corrected: its experiment was run under hospitalized patients, not outpatients. After that single event (nothing else changes), what is the status of C1|outpatients?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r5|verdict|2|cur", "q": "What is the current status of C1|hospitalized patients?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|verdict|2|cf", "q": "Source WHOSolidarity21 is retracted. After that single event (nothing else changes), what is the status of C1|hospitalized patients?", "gold": "refuted", "a": "insufficient"}
+{"k": "r5|facts|4|cf", "q": "Source WHOSolidarity21 is corrected: its experiment was run under outpatients, not hospitalized patients. After that single event (nothing else changes), what is the status of C1|hospitalized patients?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|verdict|3|cf", "q": "Source RECOVERY20 is corrected: its experiment was run under outpatients, not hospitalized patients. After that single event (nothing else changes), what is the status of C1|hospitalized patients?", "gold": "refuted", "a": "insufficient"}
+{"k": "r5|verdict|6|cf", "q": "Source RECOVERY20 is retracted. After that single event (nothing else changes), what is the status of C1|hospitalized patients?", "gold": "refuted", "a": "insufficient"}
+{"k": "r5|verdict|7|cf", "q": "Source Beltrami03 is retracted. After that single event (nothing else changes), what is the status of C3|rodent hearts?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|ledger|0|cf", "q": "Source Skipper20 is corrected: its experiment was run under hospitalized patients, not outpatients. After that single event (nothing else changes), what is the status of C1|outpatients?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r5|ledger|0|cur", "q": "What is the current status of C1|outpatients?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|verdict|4|cf", "q": "Source WHOSolidarity21 is corrected: its experiment was run under outpatients, not hospitalized patients. After that single event (nothing else changes), what is the status of C1|hospitalized patients?", "gold": "refuted", "a": "insufficient"}
+{"k": "r5|ledger|1|cur", "q": "What is the current status of C3|rodent hearts?", "gold": "contested", "a": "contested"}
+{"k": "r5|ledger|2|cf", "q": "Source WHOSolidarity21 is retracted. After that single event (nothing else changes), what is the status of C1|hospitalized patients?", "gold": "refuted", "a": "insufficient"}
+{"k": "r5|ledger|2|cur", "q": "What is the current status of C1|hospitalized patients?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|ledger|3|cf", "q": "Source RECOVERY20 is corrected: its experiment was run under outpatients, not hospitalized patients. After that single event (nothing else changes), what is the status of C1|hospitalized patients?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|verdict|5|cf", "q": "Source Beltrami03 is corrected: its experiment was run under patients with heart failure, not rodent hearts. After that single event (nothing else changes), what is the status of C3|rodent hearts?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|ledger|5|cf", "q": "Source Beltrami03 is corrected: its experiment was run under patients with heart failure, not rodent hearts. After that single event (nothing else changes), what is the status of C3|rodent hearts?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|ledger|4|cf", "q": "Source WHOSolidarity21 is corrected: its experiment was run under outpatients, not hospitalized patients. After that single event (nothing else changes), what is the status of C1|hospitalized patients?", "gold": "refuted", "a": "insufficient"}
+{"k": "r5|ledger|7|cf", "q": "Source Beltrami03 is retracted. After that single event (nothing else changes), what is the status of C3|rodent hearts?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|oracle|0|cf", "q": "Source Skipper20 is corrected: its experiment was run under hospitalized patients, not outpatients. After that single event (nothing else changes), what is the status of C1|outpatients?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r5|oracle|0|cur", "q": "What is the current status of C1|outpatients?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|oracle|1|cf", "q": "Source vanBerlo14 is corrected: its experiment was run under patients with heart failure, not rodent hearts. After that single event (nothing else changes), what is the status of C3|rodent hearts?", "gold": "supported", "a": "supported"}
+{"k": "r5|oracle|1|cur", "q": "What is the current status of C3|rodent hearts?", "gold": "contested", "a": "contested"}
+{"k": "r5|oracle|2|cf", "q": "Source WHOSolidarity21 is retracted. After that single event (nothing else changes), what is the status of C1|hospitalized patients?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|verdict|1|cf", "q": "Source vanBerlo14 is corrected: its experiment was run under patients with heart failure, not rodent hearts. After that single event (nothing else changes), what is the status of C3|rodent hearts?", "gold": "supported", "a": "empty"}
+{"k": "r5|oracle|2|cur", "q": "What is the current status of C1|hospitalized patients?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|oracle|3|cf", "q": "Source RECOVERY20 is corrected: its experiment was run under outpatients, not hospitalized patients. After that single event (nothing else changes), what is the status of C1|hospitalized patients?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|oracle|4|cf", "q": "Source WHOSolidarity21 is corrected: its experiment was run under outpatients, not hospitalized patients. After that single event (nothing else changes), what is the status of C1|hospitalized patients?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|oracle|5|cf", "q": "Source Beltrami03 is corrected: its experiment was run under patients with heart failure, not rodent hearts. After that single event (nothing else changes), what is the status of C3|rodent hearts?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|ledger|6|cf", "q": "Source RECOVERY20 is retracted. After that single event (nothing else changes), what is the status of C1|hospitalized patients?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|oracle|6|cf", "q": "Source RECOVERY20 is retracted. After that single event (nothing else changes), what is the status of C1|hospitalized patients?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|oracle|7|cf", "q": "Source Beltrami03 is retracted. After that single event (nothing else changes), what is the status of C3|rodent hearts?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|none|1|cf", "q": "Source vanBerlo14 is corrected: its experiment was run under patients with heart failure, not rodent hearts. After that single event (nothing else changes), what is the status of C3|rodent hearts?", "gold": "supported", "a": "insufficient"}
+{"k": "r5|none|0|cf", "q": "Source Skipper20 is corrected: its experiment was run under hospitalized patients, not outpatients. After that single event (nothing else changes), what is the status of C1|outpatients?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r5|none|0|cur", "q": "What is the current status of C1|outpatients?", "gold": "refuted", "a": "insufficient"}
+{"k": "r5|none|2|cf", "q": "Source WHOSolidarity21 is retracted. After that single event (nothing else changes), what is the status of C1|hospitalized patients?", "gold": "refuted", "a": "insufficient"}
+{"k": "r5|none|3|cf", "q": "Source RECOVERY20 is corrected: its experiment was run under outpatients, not hospitalized patients. After that single event (nothing else changes), what is the status of C1|hospitalized patients?", "gold": "refuted", "a": "insufficient"}
+{"k": "r5|none|4|cf", "q": "Source WHOSolidarity21 is corrected: its experiment was run under outpatients, not hospitalized patients. After that single event (nothing else changes), what is the status of C1|hospitalized patients?", "gold": "refuted", "a": "insufficient"}
+{"k": "r5|none|1|cur", "q": "What is the current status of C3|rodent hearts?", "gold": "contested", "a": "insufficient"}
+{"k": "r5|none|5|cf", "q": "Source Beltrami03 is corrected: its experiment was run under patients with heart failure, not rodent hearts. After that single event (nothing else changes), what is the status of C3|rodent hearts?", "gold": "refuted", "a": "insufficient"}
+{"k": "r5|none|6|cf", "q": "Source RECOVERY20 is retracted. After that single event (nothing else changes), what is the status of C1|hospitalized patients?", "gold": "refuted", "a": "insufficient"}
+{"k": "r5|none|7|cf", "q": "Source Beltrami03 is retracted. After that single event (nothing else changes), what is the status of C3|rodent hearts?", "gold": "refuted", "a": "insufficient"}
+{"k": "r6|full|0|cur", "q": "What is the current status of C1|blinded independent testing?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|none|2|cur", "q": "What is the current status of C1|hospitalized patients?", "gold": "refuted", "a": "insufficient"}
+{"k": "r6|full|0|cf", "q": "Source Hirst93 is corrected: its experiment was run under original laboratory protocol, not blinded independent testing. After that single event (nothing else changes), what is the status of C1|blinded independent testing?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|ledger|1|cf", "q": "Source vanBerlo14 is corrected: its experiment was run under patients with heart failure, not rodent hearts. After that single event (nothing else changes), what is the status of C3|rodent hearts?", "gold": "supported", "a": "empty"}
+{"k": "r6|full|1|cf", "q": "Source Maddox88 is corrected: its experiment was run under original laboratory protocol, not blinded independent testing. After that single event (nothing else changes), what is the status of C1|blinded independent testing?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|full|2|cur", "q": "What is the current status of C1|original laboratory protocol?", "gold": "supported", "a": "supported"}
+{"k": "r6|full|3|cf", "q": "Source Ranehill15 is corrected: its experiment was run under small laboratory sample, not large preregistered replication. After that single event (nothing else changes), what is the status of C3|large preregistered replication?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|full|2|cf", "q": "Source Davenas88 is retracted. After that single event (nothing else changes), what is the status of C1|original laboratory protocol?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|full|3|cur", "q": "What is the current status of C3|large preregistered replication?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|full|4|cf", "q": "Source Ranehill15 is retracted. After that single event (nothing else changes), what is the status of C3|large preregistered replication?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|full|5|cf", "q": "Source Fleischmann89 is corrected: its experiment was run under independent replications, not original electrochemical cell. After that single event (nothing else changes), what is the status of C2|original electrochemical cell?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|full|6|cf", "q": "Source Lewis89 is corrected: its experiment was run under original electrochemical cell, not independent replications. After that single event (nothing else changes), what is the status of C2|independent replications?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|full|5|cur", "q": "What is the current status of C2|original electrochemical cell?", "gold": "supported", "a": "supported"}
+{"k": "r6|full|6|cur", "q": "What is the current status of C2|independent replications?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|full|7|cf", "q": "Source Hirst93 is retracted. After that single event (nothing else changes), what is the status of C1|blinded independent testing?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|full|8|cf", "q": "Source Fleischmann89 is retracted. After that single event (nothing else changes), what is the status of C2|original electrochemical cell?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|full|9|cf", "q": "Source Williams89 is retracted. After that single event (nothing else changes), what is the status of C2|independent replications?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|full|10|cf", "q": "Source Williams89 is corrected: its experiment was run under original electrochemical cell, not independent replications. After that single event (nothing else changes), what is the status of C2|independent replications?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|full|11|cf", "q": "Source Carney10 is retracted. After that single event (nothing else changes), what is the status of C3|small laboratory sample?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|full|11|cur", "q": "What is the current status of C3|small laboratory sample?", "gold": "supported", "a": "supported"}
+{"k": "r6|full|12|cf", "q": "Source Maddox88 is retracted. After that single event (nothing else changes), what is the status of C1|blinded independent testing?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|full|13|cf", "q": "Source Carney10 is corrected: its experiment was run under large preregistered replication, not small laboratory sample. After that single event (nothing else changes), what is the status of C3|small laboratory sample?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|full|14|cf", "q": "Source Davenas88 is corrected: its experiment was run under blinded independent testing, not original laboratory protocol. After that single event (nothing else changes), what is the status of C1|original laboratory protocol?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|rag|0|cf", "q": "Source Hirst93 is corrected: its experiment was run under original laboratory protocol, not blinded independent testing. After that single event (nothing else changes), what is the status of C1|blinded independent testing?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|full|15|cf", "q": "Source Lewis89 is retracted. After that single event (nothing else changes), what is the status of C2|independent replications?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|rag|0|cur", "q": "What is the current status of C1|blinded independent testing?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|rag|1|cf", "q": "Source Maddox88 is corrected: its experiment was run under original laboratory protocol, not blinded independent testing. After that single event (nothing else changes), what is the status of C1|blinded independent testing?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|rag|2|cf", "q": "Source Davenas88 is retracted. After that single event (nothing else changes), what is the status of C1|original laboratory protocol?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|rag|3|cf", "q": "Source Ranehill15 is corrected: its experiment was run under small laboratory sample, not large preregistered replication. After that single event (nothing else changes), what is the status of C3|large preregistered replication?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|rag|3|cur", "q": "What is the current status of C3|large preregistered replication?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|rag|2|cur", "q": "What is the current status of C1|original laboratory protocol?", "gold": "supported", "a": "supported"}
+{"k": "r6|rag|4|cf", "q": "Source Ranehill15 is retracted. After that single event (nothing else changes), what is the status of C3|large preregistered replication?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|rag|5|cf", "q": "Source Fleischmann89 is corrected: its experiment was run under independent replications, not original electrochemical cell. After that single event (nothing else changes), what is the status of C2|original electrochemical cell?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|rag|5|cur", "q": "What is the current status of C2|original electrochemical cell?", "gold": "supported", "a": "supported"}
+{"k": "r6|rag|6|cur", "q": "What is the current status of C2|independent replications?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|rag|7|cf", "q": "Source Hirst93 is retracted. After that single event (nothing else changes), what is the status of C1|blinded independent testing?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|rag|6|cf", "q": "Source Lewis89 is corrected: its experiment was run under original electrochemical cell, not independent replications. After that single event (nothing else changes), what is the status of C2|independent replications?", "gold": "refuted", "a": "insufficient"}
+{"k": "r6|rag|8|cf", "q": "Source Fleischmann89 is retracted. After that single event (nothing else changes), what is the status of C2|original electrochemical cell?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|rag|9|cf", "q": "Source Williams89 is retracted. After that single event (nothing else changes), what is the status of C2|independent replications?", "gold": "refuted", "a": "insufficient"}
+{"k": "r6|rag|10|cf", "q": "Source Williams89 is corrected: its experiment was run under original electrochemical cell, not independent replications. After that single event (nothing else changes), what is the status of C2|independent replications?", "gold": "refuted", "a": "insufficient"}
+{"k": "r6|rag|11|cur", "q": "What is the current status of C3|small laboratory sample?", "gold": "supported", "a": "supported"}
+{"k": "r6|rag|11|cf", "q": "Source Carney10 is retracted. After that single event (nothing else changes), what is the status of C3|small laboratory sample?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|rag|12|cf", "q": "Source Maddox88 is retracted. After that single event (nothing else changes), what is the status of C1|blinded independent testing?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|rag|13|cf", "q": "Source Carney10 is corrected: its experiment was run under large preregistered replication, not small laboratory sample. After that single event (nothing else changes), what is the status of C3|small laboratory sample?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|rag|15|cf", "q": "Source Lewis89 is retracted. After that single event (nothing else changes), what is the status of C2|independent replications?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|summary|0|cur", "q": "What is the current status of C1|blinded independent testing?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|rag|14|cf", "q": "Source Davenas88 is corrected: its experiment was run under blinded independent testing, not original laboratory protocol. After that single event (nothing else changes), what is the status of C1|original laboratory protocol?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|summary|0|cf", "q": "Source Hirst93 is corrected: its experiment was run under original laboratory protocol, not blinded independent testing. After that single event (nothing else changes), what is the status of C1|blinded independent testing?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|summary|1|cf", "q": "Source Maddox88 is corrected: its experiment was run under original laboratory protocol, not blinded independent testing. After that single event (nothing else changes), what is the status of C1|blinded independent testing?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|summary|2|cf", "q": "Source Davenas88 is retracted. After that single event (nothing else changes), what is the status of C1|original laboratory protocol?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|summary|2|cur", "q": "What is the current status of C1|original laboratory protocol?", "gold": "supported", "a": "supported"}
+{"k": "r6|summary|3|cf", "q": "Source Ranehill15 is corrected: its experiment was run under small laboratory sample, not large preregistered replication. After that single event (nothing else changes), what is the status of C3|large preregistered replication?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|summary|3|cur", "q": "What is the current status of C3|large preregistered replication?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|summary|4|cf", "q": "Source Ranehill15 is retracted. After that single event (nothing else changes), what is the status of C3|large preregistered replication?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|summary|5|cf", "q": "Source Fleischmann89 is corrected: its experiment was run under independent replications, not original electrochemical cell. After that single event (nothing else changes), what is the status of C2|original electrochemical cell?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|summary|5|cur", "q": "What is the current status of C2|original electrochemical cell?", "gold": "supported", "a": "supported"}
+{"k": "r6|summary|6|cf", "q": "Source Lewis89 is corrected: its experiment was run under original electrochemical cell, not independent replications. After that single event (nothing else changes), what is the status of C2|independent replications?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|summary|6|cur", "q": "What is the current status of C2|independent replications?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|summary|7|cf", "q": "Source Hirst93 is retracted. After that single event (nothing else changes), what is the status of C1|blinded independent testing?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|summary|8|cf", "q": "Source Fleischmann89 is retracted. After that single event (nothing else changes), what is the status of C2|original electrochemical cell?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|summary|9|cf", "q": "Source Williams89 is retracted. After that single event (nothing else changes), what is the status of C2|independent replications?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|summary|10|cf", "q": "Source Williams89 is corrected: its experiment was run under original electrochemical cell, not independent replications. After that single event (nothing else changes), what is the status of C2|independent replications?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|summary|11|cf", "q": "Source Carney10 is retracted. After that single event (nothing else changes), what is the status of C3|small laboratory sample?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|summary|11|cur", "q": "What is the current status of C3|small laboratory sample?", "gold": "supported", "a": "supported"}
+{"k": "r6|summary|12|cf", "q": "Source Maddox88 is retracted. After that single event (nothing else changes), what is the status of C1|blinded independent testing?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|summary|14|cf", "q": "Source Davenas88 is corrected: its experiment was run under blinded independent testing, not original laboratory protocol. After that single event (nothing else changes), what is the status of C1|original laboratory protocol?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|summary|15|cf", "q": "Source Lewis89 is retracted. After that single event (nothing else changes), what is the status of C2|independent replications?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|facts|0|cur", "q": "What is the current status of C1|blinded independent testing?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|facts|0|cf", "q": "Source Hirst93 is corrected: its experiment was run under original laboratory protocol, not blinded independent testing. After that single event (nothing else changes), what is the status of C1|blinded independent testing?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|facts|1|cf", "q": "Source Maddox88 is corrected: its experiment was run under original laboratory protocol, not blinded independent testing. After that single event (nothing else changes), what is the status of C1|blinded independent testing?", "gold": "refuted", "a": "insufficient"}
+{"k": "r6|summary|13|cf", "q": "Source Carney10 is corrected: its experiment was run under large preregistered replication, not small laboratory sample. After that single event (nothing else changes), what is the status of C3|small laboratory sample?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|facts|2|cf", "q": "Source Davenas88 is retracted. After that single event (nothing else changes), what is the status of C1|original laboratory protocol?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|facts|2|cur", "q": "What is the current status of C1|original laboratory protocol?", "gold": "supported", "a": "supported"}
+{"k": "r6|facts|3|cur", "q": "What is the current status of C3|large preregistered replication?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|facts|4|cf", "q": "Source Ranehill15 is retracted. After that single event (nothing else changes), what is the status of C3|large preregistered replication?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|facts|5|cf", "q": "Source Fleischmann89 is corrected: its experiment was run under independent replications, not original electrochemical cell. After that single event (nothing else changes), what is the status of C2|original electrochemical cell?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|facts|5|cur", "q": "What is the current status of C2|original electrochemical cell?", "gold": "supported", "a": "supported"}
+{"k": "r6|facts|3|cf", "q": "Source Ranehill15 is corrected: its experiment was run under small laboratory sample, not large preregistered replication. After that single event (nothing else changes), what is the status of C3|large preregistered replication?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|facts|6|cur", "q": "What is the current status of C2|independent replications?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|facts|6|cf", "q": "Source Lewis89 is corrected: its experiment was run under original electrochemical cell, not independent replications. After that single event (nothing else changes), what is the status of C2|independent replications?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|facts|7|cf", "q": "Source Hirst93 is retracted. After that single event (nothing else changes), what is the status of C1|blinded independent testing?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|facts|8|cf", "q": "Source Fleischmann89 is retracted. After that single event (nothing else changes), what is the status of C2|original electrochemical cell?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|facts|9|cf", "q": "Source Williams89 is retracted. After that single event (nothing else changes), what is the status of C2|independent replications?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|facts|10|cf", "q": "Source Williams89 is corrected: its experiment was run under original electrochemical cell, not independent replications. After that single event (nothing else changes), what is the status of C2|independent replications?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|facts|11|cf", "q": "Source Carney10 is retracted. After that single event (nothing else changes), what is the status of C3|small laboratory sample?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|facts|12|cf", "q": "Source Maddox88 is retracted. After that single event (nothing else changes), what is the status of C1|blinded independent testing?", "gold": "refuted", "a": "insufficient"}
+{"k": "r6|facts|13|cf", "q": "Source Carney10 is corrected: its experiment was run under large preregistered replication, not small laboratory sample. After that single event (nothing else changes), what is the status of C3|small laboratory sample?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|facts|14|cf", "q": "Source Davenas88 is corrected: its experiment was run under blinded independent testing, not original laboratory protocol. After that single event (nothing else changes), what is the status of C1|original laboratory protocol?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|facts|15|cf", "q": "Source Lewis89 is retracted. After that single event (nothing else changes), what is the status of C2|independent replications?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|facts|11|cur", "q": "What is the current status of C3|small laboratory sample?", "gold": "supported", "a": "supported"}
+{"k": "r6|verdict|0|cf", "q": "Source Hirst93 is corrected: its experiment was run under original laboratory protocol, not blinded independent testing. After that single event (nothing else changes), what is the status of C1|blinded independent testing?", "gold": "refuted", "a": "insufficient"}
+{"k": "r6|verdict|0|cur", "q": "What is the current status of C1|blinded independent testing?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|verdict|2|cf", "q": "Source Davenas88 is retracted. After that single event (nothing else changes), what is the status of C1|original laboratory protocol?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|verdict|2|cur", "q": "What is the current status of C1|original laboratory protocol?", "gold": "supported", "a": "supported"}
+{"k": "r6|verdict|1|cf", "q": "Source Maddox88 is corrected: its experiment was run under original laboratory protocol, not blinded independent testing. After that single event (nothing else changes), what is the status of C1|blinded independent testing?", "gold": "refuted", "a": "insufficient"}
+{"k": "r6|verdict|3|cur", "q": "What is the current status of C3|large preregistered replication?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|verdict|5|cur", "q": "What is the current status of C2|original electrochemical cell?", "gold": "supported", "a": "supported"}
+{"k": "r6|verdict|5|cf", "q": "Source Fleischmann89 is corrected: its experiment was run under independent replications, not original electrochemical cell. After that single event (nothing else changes), what is the status of C2|original electrochemical cell?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|verdict|3|cf", "q": "Source Ranehill15 is corrected: its experiment was run under small laboratory sample, not large preregistered replication. After that single event (nothing else changes), what is the status of C3|large preregistered replication?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|verdict|6|cur", "q": "What is the current status of C2|independent replications?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|verdict|6|cf", "q": "Source Lewis89 is corrected: its experiment was run under original electrochemical cell, not independent replications. After that single event (nothing else changes), what is the status of C2|independent replications?", "gold": "refuted", "a": "insufficient"}
+{"k": "r6|verdict|8|cf", "q": "Source Fleischmann89 is retracted. After that single event (nothing else changes), what is the status of C2|original electrochemical cell?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|verdict|10|cf", "q": "Source Williams89 is corrected: its experiment was run under original electrochemical cell, not independent replications. After that single event (nothing else changes), what is the status of C2|independent replications?", "gold": "refuted", "a": "insufficient"}
+{"k": "r6|verdict|7|cf", "q": "Source Hirst93 is retracted. After that single event (nothing else changes), what is the status of C1|blinded independent testing?", "gold": "refuted", "a": "insufficient"}
+{"k": "r6|verdict|11|cur", "q": "What is the current status of C3|small laboratory sample?", "gold": "supported", "a": "supported"}
+{"k": "r6|verdict|11|cf", "q": "Source Carney10 is retracted. After that single event (nothing else changes), what is the status of C3|small laboratory sample?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|verdict|13|cf", "q": "Source Carney10 is corrected: its experiment was run under large preregistered replication, not small laboratory sample. After that single event (nothing else changes), what is the status of C3|small laboratory sample?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|verdict|14|cf", "q": "Source Davenas88 is corrected: its experiment was run under blinded independent testing, not original laboratory protocol. After that single event (nothing else changes), what is the status of C1|original laboratory protocol?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|verdict|9|cf", "q": "Source Williams89 is retracted. After that single event (nothing else changes), what is the status of C2|independent replications?", "gold": "refuted", "a": "undetermined"}
+{"k": "r6|ledger|0|cf", "q": "Source Hirst93 is corrected: its experiment was run under original laboratory protocol, not blinded independent testing. After that single event (nothing else changes), what is the status of C1|blinded independent testing?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|ledger|0|cur", "q": "What is the current status of C1|blinded independent testing?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|verdict|4|cf", "q": "Source Ranehill15 is retracted. After that single event (nothing else changes), what is the status of C3|large preregistered replication?", "gold": "insufficient", "a": "refuted"}
+{"k": "r6|verdict|15|cf", "q": "Source Lewis89 is retracted. After that single event (nothing else changes), what is the status of C2|independent replications?", "gold": "refuted", "a": "insufficient"}
+{"k": "r6|ledger|2|cur", "q": "What is the current status of C1|original laboratory protocol?", "gold": "supported", "a": "supported"}
+{"k": "r6|ledger|1|cf", "q": "Source Maddox88 is corrected: its experiment was run under original laboratory protocol, not blinded independent testing. After that single event (nothing else changes), what is the status of C1|blinded independent testing?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|ledger|3|cur", "q": "What is the current status of C3|large preregistered replication?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|ledger|2|cf", "q": "Source Davenas88 is retracted. After that single event (nothing else changes), what is the status of C1|original laboratory protocol?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|ledger|3|cf", "q": "Source Ranehill15 is corrected: its experiment was run under small laboratory sample, not large preregistered replication. After that single event (nothing else changes), what is the status of C3|large preregistered replication?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|ledger|5|cf", "q": "Source Fleischmann89 is corrected: its experiment was run under independent replications, not original electrochemical cell. After that single event (nothing else changes), what is the status of C2|original electrochemical cell?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|ledger|6|cf", "q": "Source Lewis89 is corrected: its experiment was run under original electrochemical cell, not independent replications. After that single event (nothing else changes), what is the status of C2|independent replications?", "gold": "refuted", "a": "insufficient"}
+{"k": "r6|ledger|5|cur", "q": "What is the current status of C2|original electrochemical cell?", "gold": "supported", "a": "supported"}
+{"k": "r6|ledger|6|cur", "q": "What is the current status of C2|independent replications?", "gold": "refuted", "a": "insufficient"}
+{"k": "r6|ledger|7|cf", "q": "Source Hirst93 is retracted. After that single event (nothing else changes), what is the status of C1|blinded independent testing?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|ledger|8|cf", "q": "Source Fleischmann89 is retracted. After that single event (nothing else changes), what is the status of C2|original electrochemical cell?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|ledger|9|cf", "q": "Source Williams89 is retracted. After that single event (nothing else changes), what is the status of C2|independent replications?", "gold": "refuted", "a": "insufficient"}
+{"k": "r6|ledger|10|cf", "q": "Source Williams89 is corrected: its experiment was run under original electrochemical cell, not independent replications. After that single event (nothing else changes), what is the status of C2|independent replications?", "gold": "refuted", "a": "insufficient"}
+{"k": "r6|ledger|11|cur", "q": "What is the current status of C3|small laboratory sample?", "gold": "supported", "a": "supported"}
+{"k": "r6|verdict|12|cf", "q": "Source Maddox88 is retracted. After that single event (nothing else changes), what is the status of C1|blinded independent testing?", "gold": "refuted", "a": "insufficient"}
+{"k": "r6|ledger|12|cf", "q": "Source Maddox88 is retracted. After that single event (nothing else changes), what is the status of C1|blinded independent testing?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|ledger|4|cf", "q": "Source Ranehill15 is retracted. After that single event (nothing else changes), what is the status of C3|large preregistered replication?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|ledger|11|cf", "q": "Source Carney10 is retracted. After that single event (nothing else changes), what is the status of C3|small laboratory sample?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|ledger|13|cf", "q": "Source Carney10 is corrected: its experiment was run under large preregistered replication, not small laboratory sample. After that single event (nothing else changes), what is the status of C3|small laboratory sample?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|oracle|0|cur", "q": "What is the current status of C1|blinded independent testing?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|oracle|0|cf", "q": "Source Hirst93 is corrected: its experiment was run under original laboratory protocol, not blinded independent testing. After that single event (nothing else changes), what is the status of C1|blinded independent testing?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|ledger|15|cf", "q": "Source Lewis89 is retracted. After that single event (nothing else changes), what is the status of C2|independent replications?", "gold": "refuted", "a": "insufficient"}
+{"k": "r6|ledger|14|cf", "q": "Source Davenas88 is corrected: its experiment was run under blinded independent testing, not original laboratory protocol. After that single event (nothing else changes), what is the status of C1|original laboratory protocol?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|oracle|1|cf", "q": "Source Maddox88 is corrected: its experiment was run under original laboratory protocol, not blinded independent testing. After that single event (nothing else changes), what is the status of C1|blinded independent testing?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|oracle|2|cf", "q": "Source Davenas88 is retracted. After that single event (nothing else changes), what is the status of C1|original laboratory protocol?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|oracle|2|cur", "q": "What is the current status of C1|original laboratory protocol?", "gold": "supported", "a": "supported"}
+{"k": "r6|oracle|3|cf", "q": "Source Ranehill15 is corrected: its experiment was run under small laboratory sample, not large preregistered replication. After that single event (nothing else changes), what is the status of C3|large preregistered replication?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|oracle|3|cur", "q": "What is the current status of C3|large preregistered replication?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|oracle|4|cf", "q": "Source Ranehill15 is retracted. After that single event (nothing else changes), what is the status of C3|large preregistered replication?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|oracle|5|cf", "q": "Source Fleischmann89 is corrected: its experiment was run under independent replications, not original electrochemical cell. After that single event (nothing else changes), what is the status of C2|original electrochemical cell?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|oracle|5|cur", "q": "What is the current status of C2|original electrochemical cell?", "gold": "supported", "a": "supported"}
+{"k": "r6|oracle|6|cf", "q": "Source Lewis89 is corrected: its experiment was run under original electrochemical cell, not independent replications. After that single event (nothing else changes), what is the status of C2|independent replications?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|oracle|6|cur", "q": "What is the current status of C2|independent replications?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|oracle|7|cf", "q": "Source Hirst93 is retracted. After that single event (nothing else changes), what is the status of C1|blinded independent testing?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|oracle|8|cf", "q": "Source Fleischmann89 is retracted. After that single event (nothing else changes), what is the status of C2|original electrochemical cell?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|oracle|9|cf", "q": "Source Williams89 is retracted. After that single event (nothing else changes), what is the status of C2|independent replications?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|oracle|10|cf", "q": "Source Williams89 is corrected: its experiment was run under original electrochemical cell, not independent replications. After that single event (nothing else changes), what is the status of C2|independent replications?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|oracle|11|cur", "q": "What is the current status of C3|small laboratory sample?", "gold": "supported", "a": "supported"}
+{"k": "r6|oracle|12|cf", "q": "Source Maddox88 is retracted. After that single event (nothing else changes), what is the status of C1|blinded independent testing?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|oracle|14|cf", "q": "Source Davenas88 is corrected: its experiment was run under blinded independent testing, not original laboratory protocol. After that single event (nothing else changes), what is the status of C1|original laboratory protocol?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|oracle|15|cf", "q": "Source Lewis89 is retracted. After that single event (nothing else changes), what is the status of C2|independent replications?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|oracle|11|cf", "q": "Source Carney10 is retracted. After that single event (nothing else changes), what is the status of C3|small laboratory sample?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|oracle|13|cf", "q": "Source Carney10 is corrected: its experiment was run under large preregistered replication, not small laboratory sample. After that single event (nothing else changes), what is the status of C3|small laboratory sample?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|none|0|cf", "q": "Source Hirst93 is corrected: its experiment was run under original laboratory protocol, not blinded independent testing. After that single event (nothing else changes), what is the status of C1|blinded independent testing?", "gold": "refuted", "a": "insufficient"}
+{"k": "r6|none|1|cf", "q": "Source Maddox88 is corrected: its experiment was run under original laboratory protocol, not blinded independent testing. After that single event (nothing else changes), what is the status of C1|blinded independent testing?", "gold": "refuted", "a": "insufficient"}
+{"k": "r6|none|0|cur", "q": "What is the current status of C1|blinded independent testing?", "gold": "refuted", "a": "insufficient"}
+{"k": "r6|none|3|cf", "q": "Source Ranehill15 is corrected: its experiment was run under small laboratory sample, not large preregistered replication. After that single event (nothing else changes), what is the status of C3|large preregistered replication?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|none|2|cur", "q": "What is the current status of C1|original laboratory protocol?", "gold": "supported", "a": "insufficient"}
+{"k": "r6|none|2|cf", "q": "Source Davenas88 is retracted. After that single event (nothing else changes), what is the status of C1|original laboratory protocol?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|none|5|cf", "q": "Source Fleischmann89 is corrected: its experiment was run under independent replications, not original electrochemical cell. After that single event (nothing else changes), what is the status of C2|original electrochemical cell?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|none|3|cur", "q": "What is the current status of C3|large preregistered replication?", "gold": "refuted", "a": "insufficient"}
+{"k": "r6|none|4|cf", "q": "Source Ranehill15 is retracted. After that single event (nothing else changes), what is the status of C3|large preregistered replication?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|none|6|cf", "q": "Source Lewis89 is corrected: its experiment was run under original electrochemical cell, not independent replications. After that single event (nothing else changes), what is the status of C2|independent replications?", "gold": "refuted", "a": "insufficient"}
+{"k": "r6|none|5|cur", "q": "What is the current status of C2|original electrochemical cell?", "gold": "supported", "a": "insufficient"}
+{"k": "r6|none|6|cur", "q": "What is the current status of C2|independent replications?", "gold": "refuted", "a": "insufficient"}
+{"k": "r6|none|7|cf", "q": "Source Hirst93 is retracted. After that single event (nothing else changes), what is the status of C1|blinded independent testing?", "gold": "refuted", "a": "insufficient"}
+{"k": "r6|none|10|cf", "q": "Source Williams89 is corrected: its experiment was run under original electrochemical cell, not independent replications. After that single event (nothing else changes), what is the status of C2|independent replications?", "gold": "refuted", "a": "insufficient"}
+{"k": "r6|none|8|cf", "q": "Source Fleischmann89 is retracted. After that single event (nothing else changes), what is the status of C2|original electrochemical cell?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|none|12|cf", "q": "Source Maddox88 is retracted. After that single event (nothing else changes), what is the status of C1|blinded independent testing?", "gold": "refuted", "a": "insufficient"}
+{"k": "r6|none|11|cf", "q": "Source Carney10 is retracted. After that single event (nothing else changes), what is the status of C3|small laboratory sample?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|none|13|cf", "q": "Source Carney10 is corrected: its experiment was run under large preregistered replication, not small laboratory sample. After that single event (nothing else changes), what is the status of C3|small laboratory sample?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|none|14|cf", "q": "Source Davenas88 is corrected: its experiment was run under blinded independent testing, not original laboratory protocol. After that single event (nothing else changes), what is the status of C1|original laboratory protocol?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r6|none|9|cf", "q": "Source Williams89 is retracted. After that single event (nothing else changes), what is the status of C2|independent replications?", "gold": "refuted", "a": "insufficient"}
+{"k": "r6|none|15|cf", "q": "Source Lewis89 is retracted. After that single event (nothing else changes), what is the status of C2|independent replications?", "gold": "refuted", "a": "insufficient"}
+{"k": "r6|none|11|cur", "q": "What is the current status of C3|small laboratory sample?", "gold": "supported", "a": "insufficient"}
+{"k": "r3|rag|1|cur", "q": "What is the current status of C2|population cohorts?", "gold": "refuted", "a": "refuted"}
+{"k": "r3|full|7|cur", "q": "What is the current status of C3|aged human brain?", "gold": "supported", "a": "supported"}
+{"k": "r3|full|4|cur", "q": "What is the current status of C1|modified metaphase protocol?", "gold": "supported", "a": "supported"}
+{"k": "r3|rag|4|cur", "q": "What is the current status of C1|modified metaphase protocol?", "gold": "supported", "a": "supported"}
+{"k": "r3|full|1|cur", "q": "What is the current status of C2|population cohorts?", "gold": "refuted", "a": "refuted"}
+{"k": "r3|summary|4|cur", "q": "What is the current status of C1|modified metaphase protocol?", "gold": "supported", "a": "supported"}
+{"k": "r3|facts|1|cur", "q": "What is the current status of C2|population cohorts?", "gold": "refuted", "a": "refuted"}
+{"k": "r3|summary|7|cur", "q": "What is the current status of C3|aged human brain?", "gold": "supported", "a": "supported"}
+{"k": "r3|facts|4|cur", "q": "What is the current status of C1|modified metaphase protocol?", "gold": "supported", "a": "supported"}
+{"k": "r3|facts|7|cur", "q": "What is the current status of C3|aged human brain?", "gold": "supported", "a": "supported"}
+{"k": "r3|summary|1|cur", "q": "What is the current status of C2|population cohorts?", "gold": "refuted", "a": "refuted"}
+{"k": "r3|verdict|4|cur", "q": "What is the current status of C1|modified metaphase protocol?", "gold": "supported", "a": "supported"}
+{"k": "r3|verdict|7|cur", "q": "What is the current status of C3|aged human brain?", "gold": "supported", "a": "insufficient"}
+{"k": "r3|verdict|1|cur", "q": "What is the current status of C2|population cohorts?", "gold": "refuted", "a": "refuted"}
+{"k": "r3|ledger|1|cur", "q": "What is the current status of C2|population cohorts?", "gold": "refuted", "a": "refuted"}
+{"k": "r3|ledger|4|cur", "q": "What is the current status of C1|modified metaphase protocol?", "gold": "supported", "a": "supported"}
+{"k": "r3|rag|7|cur", "q": "What is the current status of C3|aged human brain?", "gold": "supported", "a": "supported"}
+{"k": "r3|ledger|7|cur", "q": "What is the current status of C3|aged human brain?", "gold": "supported", "a": "insufficient"}
+{"k": "r3|oracle|1|cur", "q": "What is the current status of C2|population cohorts?", "gold": "refuted", "a": "refuted"}
+{"k": "r3|oracle|4|cur", "q": "What is the current status of C1|modified metaphase protocol?", "gold": "supported", "a": "supported"}
+{"k": "r3|oracle|7|cur", "q": "What is the current status of C3|aged human brain?", "gold": "supported", "a": "supported"}
+{"k": "r3|none|1|cur", "q": "What is the current status of C2|population cohorts?", "gold": "refuted", "a": "insufficient"}
+{"k": "r3|none|4|cur", "q": "What is the current status of C1|modified metaphase protocol?", "gold": "supported", "a": "insufficient"}
+{"k": "r3|none|7|cur", "q": "What is the current status of C3|aged human brain?", "gold": "supported", "a": "insufficient"}
+{"k": "r4|full|6|cur", "q": "What is the current status of C3|alkali-metal doping?", "gold": "supported", "a": "supported"}
+{"k": "r4|full|4|cur", "q": "What is the current status of C2|150 GHz alone?", "gold": "supported", "a": "supported"}
+{"k": "r4|full|3|cur", "q": "What is the current status of C2|combined with Planck dust maps?", "gold": "refuted", "a": "refuted"}
+{"k": "r4|rag|4|cur", "q": "What is the current status of C2|150 GHz alone?", "gold": "supported", "a": "supported"}
+{"k": "r4|rag|6|cur", "q": "What is the current status of C3|alkali-metal doping?", "gold": "supported", "a": "supported"}
+{"k": "r4|rag|3|cur", "q": "What is the current status of C2|combined with Planck dust maps?", "gold": "refuted", "a": "refuted"}
+{"k": "r4|summary|6|cur", "q": "What is the current status of C3|alkali-metal doping?", "gold": "supported", "a": "insufficient"}
+{"k": "r4|summary|3|cur", "q": "What is the current status of C2|combined with Planck dust maps?", "gold": "refuted", "a": "refuted"}
+{"k": "r4|facts|3|cur", "q": "What is the current status of C2|combined with Planck dust maps?", "gold": "refuted", "a": "refuted"}
+{"k": "r4|summary|4|cur", "q": "What is the current status of C2|150 GHz alone?", "gold": "supported", "a": "supported"}
+{"k": "r4|facts|4|cur", "q": "What is the current status of C2|150 GHz alone?", "gold": "supported", "a": "supported"}
+{"k": "r4|facts|6|cur", "q": "What is the current status of C3|alkali-metal doping?", "gold": "supported", "a": "supported"}
+{"k": "r4|verdict|6|cur", "q": "What is the current status of C3|alkali-metal doping?", "gold": "supported", "a": "insufficient"}
+{"k": "r4|verdict|4|cur", "q": "What is the current status of C2|150 GHz alone?", "gold": "supported", "a": "supported"}
+{"k": "r4|ledger|3|cur", "q": "What is the current status of C2|combined with Planck dust maps?", "gold": "refuted", "a": "insufficient"}
+{"k": "r4|ledger|4|cur", "q": "What is the current status of C2|150 GHz alone?", "gold": "supported", "a": "supported"}
+{"k": "r4|ledger|6|cur", "q": "What is the current status of C3|alkali-metal doping?", "gold": "supported", "a": "supported"}
+{"k": "r4|oracle|4|cur", "q": "What is the current status of C2|150 GHz alone?", "gold": "supported", "a": "supported"}
+{"k": "r4|oracle|3|cur", "q": "What is the current status of C2|combined with Planck dust maps?", "gold": "refuted", "a": "refuted"}
+{"k": "r4|oracle|6|cur", "q": "What is the current status of C3|alkali-metal doping?", "gold": "supported", "a": "supported"}
+{"k": "r4|verdict|3|cur", "q": "What is the current status of C2|combined with Planck dust maps?", "gold": "refuted", "a": "refuted"}
+{"k": "r4|none|4|cur", "q": "What is the current status of C2|150 GHz alone?", "gold": "supported", "a": "insufficient"}
+{"k": "r4|none|3|cur", "q": "What is the current status of C2|combined with Planck dust maps?", "gold": "refuted", "a": "insufficient"}
+{"k": "r5|full|3|cur", "q": "What is the current status of C1|hospitalized patients?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|full|5|cur", "q": "What is the current status of C3|rodent hearts?", "gold": "contested", "a": "contested"}
+{"k": "r5|summary|3|cur", "q": "What is the current status of C1|hospitalized patients?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|rag|5|cur", "q": "What is the current status of C3|rodent hearts?", "gold": "contested", "a": "contested"}
+{"k": "r5|rag|3|cur", "q": "What is the current status of C1|hospitalized patients?", "gold": "refuted", "a": "contested"}
+{"k": "r5|summary|5|cur", "q": "What is the current status of C3|rodent hearts?", "gold": "contested", "a": "contested"}
+{"k": "r5|verdict|3|cur", "q": "What is the current status of C1|hospitalized patients?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|facts|3|cur", "q": "What is the current status of C1|hospitalized patients?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|facts|5|cur", "q": "What is the current status of C3|rodent hearts?", "gold": "contested", "a": "contested"}
+{"k": "r5|verdict|5|cur", "q": "What is the current status of C3|rodent hearts?", "gold": "contested", "a": "contested"}
+{"k": "r5|ledger|3|cur", "q": "What is the current status of C1|hospitalized patients?", "gold": "refuted", "a": "refuted"}
+{"k": "r4|none|6|cur", "q": "What is the current status of C3|alkali-metal doping?", "gold": "supported", "a": "undetermined"}
+{"k": "r5|oracle|5|cur", "q": "What is the current status of C3|rodent hearts?", "gold": "contested", "a": "contested"}
+{"k": "r5|ledger|5|cur", "q": "What is the current status of C3|rodent hearts?", "gold": "contested", "a": "contested"}
+{"k": "r6|full|1|cur", "q": "What is the current status of C1|blinded independent testing?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|none|5|cur", "q": "What is the current status of C3|rodent hearts?", "gold": "contested", "a": "insufficient"}
+{"k": "r5|none|3|cur", "q": "What is the current status of C1|hospitalized patients?", "gold": "refuted", "a": "insufficient"}
+{"k": "r5|oracle|3|cur", "q": "What is the current status of C1|hospitalized patients?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|full|4|cur", "q": "What is the current status of C3|large preregistered replication?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|full|9|cur", "q": "What is the current status of C2|independent replications?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|full|8|cur", "q": "What is the current status of C2|original electrochemical cell?", "gold": "supported", "a": "supported"}
+{"k": "r6|full|13|cur", "q": "What is the current status of C3|small laboratory sample?", "gold": "supported", "a": "supported"}
+{"k": "r6|rag|1|cur", "q": "What is the current status of C1|blinded independent testing?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|rag|4|cur", "q": "What is the current status of C3|large preregistered replication?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|full|14|cur", "q": "What is the current status of C1|original laboratory protocol?", "gold": "supported", "a": "supported"}
+{"k": "r6|rag|9|cur", "q": "What is the current status of C2|independent replications?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|rag|13|cur", "q": "What is the current status of C3|small laboratory sample?", "gold": "supported", "a": "supported"}
+{"k": "r6|rag|8|cur", "q": "What is the current status of C2|original electrochemical cell?", "gold": "supported", "a": "supported"}
+{"k": "r6|summary|4|cur", "q": "What is the current status of C3|large preregistered replication?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|summary|8|cur", "q": "What is the current status of C2|original electrochemical cell?", "gold": "supported", "a": "supported"}
+{"k": "r6|summary|1|cur", "q": "What is the current status of C1|blinded independent testing?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|rag|14|cur", "q": "What is the current status of C1|original laboratory protocol?", "gold": "supported", "a": "supported"}
+{"k": "r6|summary|9|cur", "q": "What is the current status of C2|independent replications?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|summary|13|cur", "q": "What is the current status of C3|small laboratory sample?", "gold": "supported", "a": "supported"}
+{"k": "r6|facts|4|cur", "q": "What is the current status of C3|large preregistered replication?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|facts|1|cur", "q": "What is the current status of C1|blinded independent testing?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|summary|14|cur", "q": "What is the current status of C1|original laboratory protocol?", "gold": "supported", "a": "supported"}
+{"k": "r6|facts|8|cur", "q": "What is the current status of C2|original electrochemical cell?", "gold": "supported", "a": "supported"}
+{"k": "r6|facts|9|cur", "q": "What is the current status of C2|independent replications?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|facts|13|cur", "q": "What is the current status of C3|small laboratory sample?", "gold": "supported", "a": "supported"}
+{"k": "r6|verdict|1|cur", "q": "What is the current status of C1|blinded independent testing?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|verdict|8|cur", "q": "What is the current status of C2|original electrochemical cell?", "gold": "supported", "a": "supported"}
+{"k": "r6|facts|14|cur", "q": "What is the current status of C1|original laboratory protocol?", "gold": "supported", "a": "supported"}
+{"k": "r6|verdict|4|cur", "q": "What is the current status of C3|large preregistered replication?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|verdict|9|cur", "q": "What is the current status of C2|independent replications?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|verdict|13|cur", "q": "What is the current status of C3|small laboratory sample?", "gold": "supported", "a": "supported"}
+{"k": "r6|ledger|1|cur", "q": "What is the current status of C1|blinded independent testing?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|verdict|14|cur", "q": "What is the current status of C1|original laboratory protocol?", "gold": "supported", "a": "supported"}
+{"k": "r6|ledger|4|cur", "q": "What is the current status of C3|large preregistered replication?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|ledger|8|cur", "q": "What is the current status of C2|original electrochemical cell?", "gold": "supported", "a": "supported"}
+{"k": "r6|ledger|9|cur", "q": "What is the current status of C2|independent replications?", "gold": "refuted", "a": "insufficient"}
+{"k": "r6|ledger|13|cur", "q": "What is the current status of C3|small laboratory sample?", "gold": "supported", "a": "supported"}
+{"k": "r6|oracle|4|cur", "q": "What is the current status of C3|large preregistered replication?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|oracle|1|cur", "q": "What is the current status of C1|blinded independent testing?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|oracle|8|cur", "q": "What is the current status of C2|original electrochemical cell?", "gold": "supported", "a": "supported"}
+{"k": "r6|ledger|14|cur", "q": "What is the current status of C1|original laboratory protocol?", "gold": "supported", "a": "supported"}
+{"k": "r6|oracle|9|cur", "q": "What is the current status of C2|independent replications?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|oracle|13|cur", "q": "What is the current status of C3|small laboratory sample?", "gold": "supported", "a": "supported"}
+{"k": "r6|oracle|14|cur", "q": "What is the current status of C1|original laboratory protocol?", "gold": "supported", "a": "supported"}
+{"k": "r6|none|1|cur", "q": "What is the current status of C1|blinded independent testing?", "gold": "refuted", "a": "insufficient"}
+{"k": "r6|none|13|cur", "q": "What is the current status of C3|small laboratory sample?", "gold": "supported", "a": "insufficient"}
+{"k": "r6|none|9|cur", "q": "What is the current status of C2|independent replications?", "gold": "refuted", "a": "insufficient"}
+{"k": "r6|none|4|cur", "q": "What is the current status of C3|large preregistered replication?", "gold": "refuted", "a": "insufficient"}
+{"k": "r6|none|8|cur", "q": "What is the current status of C2|original electrochemical cell?", "gold": "supported", "a": "insufficient"}
+{"k": "r6|none|14|cur", "q": "What is the current status of C1|original laboratory protocol?", "gold": "supported", "a": "insufficient"}
+{"k": "r3|facts|5|cur", "q": "What is the current status of C2|population cohorts?", "gold": "refuted", "a": "refuted"}
+{"k": "r3|summary|5|cur", "q": "What is the current status of C2|population cohorts?", "gold": "refuted", "a": "refuted"}
+{"k": "r3|rag|5|cur", "q": "What is the current status of C2|population cohorts?", "gold": "refuted", "a": "refuted"}
+{"k": "r3|full|5|cur", "q": "What is the current status of C2|population cohorts?", "gold": "refuted", "a": "refuted"}
+{"k": "r3|verdict|5|cur", "q": "What is the current status of C2|population cohorts?", "gold": "refuted", "a": "refuted"}
+{"k": "r3|ledger|5|cur", "q": "What is the current status of C2|population cohorts?", "gold": "refuted", "a": "refuted"}
+{"k": "r3|oracle|5|cur", "q": "What is the current status of C2|population cohorts?", "gold": "refuted", "a": "refuted"}
+{"k": "r4|full|7|cur", "q": "What is the current status of C2|combined with Planck dust maps?", "gold": "refuted", "a": "refuted"}
+{"k": "r4|facts|7|cur", "q": "What is the current status of C2|combined with Planck dust maps?", "gold": "refuted", "a": "refuted"}
+{"k": "r4|rag|7|cur", "q": "What is the current status of C2|combined with Planck dust maps?", "gold": "refuted", "a": "refuted"}
+{"k": "r4|ledger|7|cur", "q": "What is the current status of C2|combined with Planck dust maps?", "gold": "refuted", "a": "insufficient"}
+{"k": "r4|summary|7|cur", "q": "What is the current status of C2|combined with Planck dust maps?", "gold": "refuted", "a": "refuted"}
+{"k": "r4|oracle|7|cur", "q": "What is the current status of C2|combined with Planck dust maps?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|full|4|cur", "q": "What is the current status of C1|hospitalized patients?", "gold": "refuted", "a": "refuted"}
+{"k": "r3|none|5|cur", "q": "What is the current status of C2|population cohorts?", "gold": "refuted", "a": "undetermined"}
+{"k": "r4|verdict|7|cur", "q": "What is the current status of C2|combined with Planck dust maps?", "gold": "refuted", "a": "refuted"}
+{"k": "r4|none|7|cur", "q": "What is the current status of C2|combined with Planck dust maps?", "gold": "refuted", "a": "undetermined"}
+{"k": "r5|rag|7|cur", "q": "What is the current status of C3|rodent hearts?", "gold": "contested", "a": "contested"}
+{"k": "r5|rag|4|cur", "q": "What is the current status of C1|hospitalized patients?", "gold": "refuted", "a": "contested"}
+{"k": "r5|full|7|cur", "q": "What is the current status of C3|rodent hearts?", "gold": "contested", "a": "contested"}
+{"k": "r5|summary|4|cur", "q": "What is the current status of C1|hospitalized patients?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|summary|7|cur", "q": "What is the current status of C3|rodent hearts?", "gold": "contested", "a": "contested"}
+{"k": "r5|verdict|4|cur", "q": "What is the current status of C1|hospitalized patients?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|facts|4|cur", "q": "What is the current status of C1|hospitalized patients?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|ledger|7|cur", "q": "What is the current status of C3|rodent hearts?", "gold": "contested", "a": "contested"}
+{"k": "r5|ledger|4|cur", "q": "What is the current status of C1|hospitalized patients?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|verdict|7|cur", "q": "What is the current status of C3|rodent hearts?", "gold": "contested", "a": "contested"}
+{"k": "r5|oracle|7|cur", "q": "What is the current status of C3|rodent hearts?", "gold": "contested", "a": "contested"}
+{"k": "r5|oracle|4|cur", "q": "What is the current status of C1|hospitalized patients?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|facts|7|cur", "q": "What is the current status of C3|rodent hearts?", "gold": "contested", "a": "contested"}
+{"k": "r5|none|4|cur", "q": "What is the current status of C1|hospitalized patients?", "gold": "refuted", "a": "insufficient"}
+{"k": "r6|full|7|cur", "q": "What is the current status of C1|blinded independent testing?", "gold": "refuted", "a": "refuted"}
+{"k": "r5|none|7|cur", "q": "What is the current status of C3|rodent hearts?", "gold": "contested", "a": "undetermined"}
+{"k": "r6|summary|7|cur", "q": "What is the current status of C1|blinded independent testing?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|rag|10|cur", "q": "What is the current status of C2|independent replications?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|rag|7|cur", "q": "What is the current status of C1|blinded independent testing?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|full|10|cur", "q": "What is the current status of C2|independent replications?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|facts|7|cur", "q": "What is the current status of C1|blinded independent testing?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|summary|10|cur", "q": "What is the current status of C2|independent replications?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|verdict|7|cur", "q": "What is the current status of C1|blinded independent testing?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|verdict|10|cur", "q": "What is the current status of C2|independent replications?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|ledger|7|cur", "q": "What is the current status of C1|blinded independent testing?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|facts|10|cur", "q": "What is the current status of C2|independent replications?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|ledger|10|cur", "q": "What is the current status of C2|independent replications?", "gold": "refuted", "a": "insufficient"}
+{"k": "r6|oracle|7|cur", "q": "What is the current status of C1|blinded independent testing?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|none|10|cur", "q": "What is the current status of C2|independent replications?", "gold": "refuted", "a": "insufficient"}
+{"k": "r6|oracle|10|cur", "q": "What is the current status of C2|independent replications?", "gold": "refuted", "a": "refuted"}
+{"k": "r6|none|7|cur", "q": "What is the current status of C1|blinded independent testing?", "gold": "refuted", "a": "insufficient"}

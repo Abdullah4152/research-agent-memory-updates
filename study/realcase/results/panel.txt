@@ -1,0 +1,12 @@
+full     worlds= 2  nemotron-3.5-s cur 100.0 bal 100.0 [100.0, 100.0] nc 100.0 abst   0.0  |  nemotron-3-ult cur 100.0 bal 100.0 [100.0, 100.0] nc 100.0 abst   0.0  |  minimax-m3.1-f cur 100.0 bal 100.0 [100.0, 100.0] nc 100.0 abst   0.0
+rag      worlds= 2  nemotron-3.5-s cur  70.0 bal  50.0 [37.5, 58.3] nc  50.0 abst   0.0  |  nemotron-3-ult cur  70.0 bal  50.0 [37.5, 58.3] nc  50.0 abst   0.0  |  minimax-m3.1-f cur  70.0 bal  50.0 [37.5, 58.3] nc  50.0 abst   0.0
+summary  worlds= 2  nemotron-3.5-s cur 100.0 bal 100.0 [100.0, 100.0] nc 100.0 abst   0.0  |  nemotron-3-ult cur 100.0 bal 100.0 [100.0, 100.0] nc 100.0 abst   0.0  |  minimax-m3.1-f cur 100.0 bal 100.0 [100.0, 100.0] nc 100.0 abst   0.0
+facts    worlds= 2  nemotron-3.5-s cur  65.0 bal   0.0 [0.0, 0.0] nc  50.0 abst 100.0  |  nemotron-3-ult cur 100.0 bal 100.0 [100.0, 100.0] nc 100.0 abst   0.0  |  minimax-m3.1-f cur 100.0 bal 100.0 [100.0, 100.0] nc 100.0 abst   0.0
+verdict  worlds= 2  nemotron-3.5-s cur  65.0 bal   0.0 [0.0, 0.0] nc  50.0 abst 100.0  |  nemotron-3-ult cur  65.0 bal   0.0 [0.0, 0.0] nc  45.0 abst  95.0  |  minimax-m3.1-f cur 100.0 bal  40.0 [33.3, 50.0] nc  70.0 abst  40.0
+ledger   worlds= 2  nemotron-3.5-s cur 100.0 bal 100.0 [100.0, 100.0] nc 100.0 abst   0.0  |  nemotron-3-ult cur 100.0 bal 100.0 [100.0, 100.0] nc 100.0 abst   0.0  |  minimax-m3.1-f cur 100.0 bal  90.0 [75.0, 100.0] nc  90.0 abst   0.0
+mem0     worlds= 0  
+zep      worlds= 0  
+letta    worlds= 0  
+notes    worlds= 0  
+oracle   worlds= 2  nemotron-3.5-s cur 100.0 bal 100.0 [100.0, 100.0] nc 100.0 abst   0.0  |  nemotron-3-ult cur 100.0 bal 100.0 [100.0, 100.0] nc 100.0 abst   0.0  |  minimax-m3.1-f cur 100.0 bal 100.0 [100.0, 100.0] nc 100.0 abst   0.0
+none     worlds= 2  nemotron-3.5-s cur   0.0 bal  25.0 [8.3, 50.0] nc  45.0 abst  30.0  |  nemotron-3-ult cur   0.0 bal  10.0 [8.3, 12.5] nc  40.0 abst  65.0  |  minimax-m3.1-f cur  35.0 bal  30.0 [16.7, 50.0] nc  30.0 abst   0.0

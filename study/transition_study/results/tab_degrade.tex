@@ -1,0 +1,25 @@
+\begin{table}[h]
+\vspace{-0.2cm}
+\caption{Ledgers built from true sources with one controlled loss each, read by each model (12 worlds, balanced accuracy \%). Ideal: a reader that applies the policy to the listed sources after the event and abstains when the probed source is absent; it does not depend on the model. When a loss removes the probed source itself (one source per side), the ideal reader abstains while a model can still guess the status from what remains, so that row can exceed the ideal; the exact, duplicates-counted and retracted-kept rows match it, and with conditions merged Super and Ultra abstain on every probe. Abst.: share answered ``undetermined''.}
+\label{tab:degrade}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\rowcolors{3}{gray!8}{white}
+\begin{tabular}{lc rr c rr c rr}
+\toprule
+\rowcolor{gray!25}
+& & \multicolumn{2}{c}{\textbf{Super}} && \multicolumn{2}{c}{\textbf{Ultra}} && \multicolumn{2}{c}{\textbf{MiniMax}}\\
+\rowcolor{gray!25}
+\textbf{Loss} & \textbf{Ideal} & \textbf{Bal.} & \textbf{Abst.} && \textbf{Bal.} & \textbf{Abst.} && \textbf{Bal.} & \textbf{Abst.}\\
+\midrule
+None (exact ledger) & 100.0 & 100.0 & 0 && 100.0 & 0 && 98.9 & 0\\
+Duplicates counted & 85.1 & 85.1 & 0 && 85.1 & 0 && 85.1 & 0\\
+Retracted sources kept & 78.7 & 78.7 & 0 && 78.7 & 0 && 78.2 & 0\\
+One source per side & 50.0 & 86.2 & 0 && 80.9 & 5 && 86.2 & 0\\
+Conditions merged & 41.5 & 0.0 & 100 && 0.0 & 100 && 43.1 & 5\\
+Status only & 0.0 & 0.0 & 100 && 0.0 & 100 && 6.4 & 89\\
+\bottomrule
+\end{tabular}
+\rowcolors{2}{white}{white}
+\end{table}

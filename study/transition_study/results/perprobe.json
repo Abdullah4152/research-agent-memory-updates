@@ -1,0 +1,320 @@
+{
+ "nvidia_nemotron-3.5-bolt-e4b": {
+  "full": {
+   "bal": 31.9,
+   "change": 9.6,
+   "same": 54.3,
+   "abst": 27.1,
+   "cur": 71.3,
+   "latent": 62.7,
+   "n": 188,
+   "bal_ci": [
+    25.0,
+    38.8
+   ]
+  },
+  "rag": {
+   "bal": 22.3,
+   "change": 12.8,
+   "same": 31.9,
+   "abst": 32.4,
+   "cur": 73.4,
+   "latent": 74.6,
+   "n": 188,
+   "bal_ci": [
+    15.2,
+    29.3
+   ]
+  },
+  "summary": {
+   "bal": 44.7,
+   "change": 22.3,
+   "same": 67.0,
+   "abst": 5.3,
+   "cur": 63.8,
+   "latent": 47.5,
+   "n": 188,
+   "bal_ci": [
+    38.8,
+    49.5
+   ]
+  },
+  "facts": {
+   "bal": 37.2,
+   "change": 20.2,
+   "same": 54.3,
+   "abst": 6.9,
+   "cur": 57.4,
+   "latent": 50.9,
+   "n": 188,
+   "bal_ci": [
+    27.1,
+    47.3
+   ]
+  },
+  "verdict": {
+   "bal": 32.2,
+   "change": 24.4,
+   "same": 40.0,
+   "abst": 13.6,
+   "cur": 43.2,
+   "latent": 53.9,
+   "n": 176,
+   "bal_ci": [
+    24.9,
+    39.8
+   ]
+  },
+  "ledger": {
+   "bal": 43.0,
+   "change": 20.9,
+   "same": 65.1,
+   "abst": 1.7,
+   "cur": 59.3,
+   "latent": 49.0,
+   "n": 172,
+   "bal_ci": [
+    35.9,
+    51.1
+   ]
+  },
+  "oracle": {
+   "bal": 55.8,
+   "change": 15.1,
+   "same": 96.5,
+   "abst": 0.0,
+   "cur": 100.0,
+   "latent": 44.2,
+   "n": 172,
+   "bal_ci": [
+    51.6,
+    60.2
+   ]
+  },
+  "none": {
+   "bal": 1.7,
+   "change": 3.5,
+   "same": 0.0,
+   "abst": 87.2,
+   "cur": 0.0,
+   "latent": NaN,
+   "n": 172,
+   "bal_ci": [
+    0.0,
+    4.2
+   ]
+  }
+ },
+ "nvidia_nemotron-3.5-super-vl-120b-a12b": {
+  "full": {
+   "bal": 100.0,
+   "change": 100.0,
+   "same": 100.0,
+   "abst": 0.0,
+   "cur": 100.0,
+   "latent": 0.0,
+   "n": 92,
+   "bal_ci": [
+    100.0,
+    100.0
+   ]
+  },
+  "rag": {
+   "bal": 39.1,
+   "change": 56.5,
+   "same": 21.7,
+   "abst": 0.0,
+   "cur": 70.7,
+   "latent": 56.9,
+   "n": 92,
+   "bal_ci": [
+    23.8,
+    53.2
+   ]
+  },
+  "summary": {
+   "bal": 67.4,
+   "change": 76.1,
+   "same": 58.7,
+   "abst": 27.2,
+   "cur": 65.2,
+   "latent": 1.7,
+   "n": 92,
+   "bal_ci": [
+    35.4,
+    94.6
+   ]
+  },
+  "facts": {
+   "bal": 2.2,
+   "change": 4.3,
+   "same": 0.0,
+   "abst": 94.6,
+   "cur": 87.0,
+   "latent": 100.0,
+   "n": 92,
+   "bal_ci": [
+    0.0,
+    6.5
+   ]
+  },
+  "verdict": {
+   "bal": 2.2,
+   "change": 4.3,
+   "same": 0.0,
+   "abst": 94.6,
+   "cur": 87.0,
+   "latent": 100.0,
+   "n": 92,
+   "bal_ci": [
+    0.0,
+    6.5
+   ]
+  },
+  "ledger": {
+   "bal": 100.0,
+   "change": 100.0,
+   "same": 100.0,
+   "abst": 0.0,
+   "cur": 100.0,
+   "latent": 0.0,
+   "n": 92,
+   "bal_ci": [
+    100.0,
+    100.0
+   ]
+  },
+  "oracle": {
+   "bal": 100.0,
+   "change": 100.0,
+   "same": 100.0,
+   "abst": 0.0,
+   "cur": 100.0,
+   "latent": 0.0,
+   "n": 92,
+   "bal_ci": [
+    100.0,
+    100.0
+   ]
+  },
+  "none": {
+   "bal": 12.0,
+   "change": 23.9,
+   "same": 0.0,
+   "abst": 8.7,
+   "cur": 0.0,
+   "latent": NaN,
+   "n": 92,
+   "bal_ci": [
+    3.1,
+    23.9
+   ]
+  }
+ },
+ "poolside_laguna-xs-2.1": {
+  "full": {
+   "bal": 27.1,
+   "change": 30.9,
+   "same": 23.4,
+   "abst": 2.7,
+   "cur": 66.0,
+   "latent": 71.8,
+   "n": 188,
+   "bal_ci": [
+    19.8,
+    34.9
+   ]
+  },
+  "rag": {
+   "bal": 25.0,
+   "change": 41.5,
+   "same": 8.5,
+   "abst": 0.0,
+   "cur": 59.6,
+   "latent": 74.1,
+   "n": 188,
+   "bal_ci": [
+    19.4,
+    30.9
+   ]
+  },
+  "summary": {
+   "bal": 22.3,
+   "change": 33.0,
+   "same": 11.7,
+   "abst": 9.6,
+   "cur": 23.9,
+   "latent": 57.8,
+   "n": 188,
+   "bal_ci": [
+    14.0,
+    29.7
+   ]
+  },
+  "facts": {
+   "bal": 34.6,
+   "change": 39.4,
+   "same": 29.8,
+   "abst": 1.6,
+   "cur": 52.1,
+   "latent": 58.2,
+   "n": 188,
+   "bal_ci": [
+    28.6,
+    41.5
+   ]
+  },
+  "verdict": {
+   "bal": 20.7,
+   "change": 28.7,
+   "same": 12.8,
+   "abst": 10.1,
+   "cur": 50.5,
+   "latent": 78.9,
+   "n": 188,
+   "bal_ci": [
+    14.6,
+    29.2
+   ]
+  },
+  "ledger": {
+   "bal": 42.6,
+   "change": 46.8,
+   "same": 38.3,
+   "abst": 2.1,
+   "cur": 60.1,
+   "latent": 49.6,
+   "n": 188,
+   "bal_ci": [
+    34.0,
+    52.1
+   ]
+  },
+  "oracle": {
+   "bal": 50.0,
+   "change": 50.0,
+   "same": 50.0,
+   "abst": 0.0,
+   "cur": 100.0,
+   "latent": 50.0,
+   "n": 188,
+   "bal_ci": [
+    42.5,
+    57.4
+   ]
+  },
+  "none": {
+   "bal": 14.4,
+   "change": 26.6,
+   "same": 2.1,
+   "abst": 2.7,
+   "cur": 0.0,
+   "latent": NaN,
+   "n": 188,
+   "bal_ci": [
+    9.4,
+    19.1
+   ]
+  }
+ }
+}

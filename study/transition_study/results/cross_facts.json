@@ -1,0 +1,34 @@
+{
+ "Super reads Super": {
+  "bal": 11.2,
+  "bal_nc": 52.7,
+  "und": 82.4,
+  "cur": 79.4,
+  "n": 188.0,
+  "ncur": 97.0
+ },
+ "Super reads MiniMax": {
+  "bal": 83.5,
+  "bal_nc": 85.1,
+  "und": 3.7,
+  "cur": 77.3,
+  "n": 188.0,
+  "ncur": 97.0
+ },
+ "MiniMax reads Super": {
+  "bal": 15.4,
+  "bal_nc": 51.6,
+  "und": 70.7,
+  "cur": 79.4,
+  "n": 188.0,
+  "ncur": 97.0
+ },
+ "MiniMax reads MiniMax": {
+  "bal": 84.0,
+  "bal_nc": 85.1,
+  "und": 1.6,
+  "cur": 77.3,
+  "n": 188.0,
+  "ncur": 97.0
+ }
+}

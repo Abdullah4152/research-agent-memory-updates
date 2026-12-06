@@ -1,0 +1,250 @@
+{
+ "summary": {
+  "n_tied": 21,
+  "n_covered": 12,
+  "bal_sep": 7,
+  "sup_sep": 9,
+  "both": 6,
+  "sup_only": 3,
+  "bal_only": 1,
+  "agree_sign_when_both": 6,
+  "median_abs_bal_all": 15.957446808510653,
+  "median_abs_nc_all": 11.170212765957444
+ },
+ "rows": [
+  {
+   "model": "Super",
+   "a": "full",
+   "b": "ledger",
+   "covered": true,
+   "dsup": -35.416666666666664,
+   "ci": [
+    -59.02777777777777,
+    -12.5
+   ],
+   "dbal": -1.0638297872340559,
+   "bal_sep": false,
+   "sup_sep": true,
+   "same_sign": true
+  },
+  {
+   "model": "Super",
+   "a": "rag",
+   "b": "summary",
+   "covered": true,
+   "dsup": -59.02777777777778,
+   "ci": [
+    -75.0,
+    -41.66666666666667
+   ],
+   "dbal": -31.382978723404264,
+   "bal_sep": true,
+   "sup_sep": true,
+   "same_sign": true
+  },
+  {
+   "model": "Super",
+   "a": "summary",
+   "b": "facts",
+   "covered": true,
+   "dsup": 54.86111111111111,
+   "ci": [
+    29.86111111111111,
+    75.69444444444444
+   ],
+   "dbal": 63.29787234042554,
+   "bal_sep": true,
+   "sup_sep": true,
+   "same_sign": true
+  },
+  {
+   "model": "Super",
+   "a": "summary",
+   "b": "letta",
+   "covered": false
+  },
+  {
+   "model": "Super",
+   "a": "facts",
+   "b": "letta",
+   "covered": false
+  },
+  {
+   "model": "Ultra",
+   "a": "full",
+   "b": "summary",
+   "covered": true,
+   "dsup": -81.25,
+   "ci": [
+    -87.5,
+    -73.61111111111111
+   ],
+   "dbal": 1.0638297872340559,
+   "bal_sep": false,
+   "sup_sep": true,
+   "same_sign": false
+  },
+  {
+   "model": "Ultra",
+   "a": "rag",
+   "b": "notes",
+   "covered": false
+  },
+  {
+   "model": "Ultra",
+   "a": "summary",
+   "b": "ledger",
+   "covered": true,
+   "dsup": 33.33333333333333,
+   "ci": [
+    20.138888888888896,
+    48.61111111111111
+   ],
+   "dbal": 11.702127659574458,
+   "bal_sep": true,
+   "sup_sep": true,
+   "same_sign": true
+  },
+  {
+   "model": "Ultra",
+   "a": "facts",
+   "b": "ledger",
+   "covered": true,
+   "dsup": -12.5,
+   "ci": [
+    -40.27777777777778,
+    15.972222222222221
+   ],
+   "dbal": -38.82978723404256,
+   "bal_sep": true,
+   "sup_sep": false,
+   "same_sign": true
+  },
+  {
+   "model": "Ultra",
+   "a": "facts",
+   "b": "letta",
+   "covered": false
+  },
+  {
+   "model": "Ultra",
+   "a": "facts",
+   "b": "notes",
+   "covered": false
+  },
+  {
+   "model": "Ultra",
+   "a": "ledger",
+   "b": "letta",
+   "covered": false
+  },
+  {
+   "model": "MiniMax",
+   "a": "rag",
+   "b": "summary",
+   "covered": true,
+   "dsup": -66.66666666666667,
+   "ci": [
+    -81.25,
+    -48.61111111111111
+   ],
+   "dbal": -46.808510638297875,
+   "bal_sep": true,
+   "sup_sep": true,
+   "same_sign": true
+  },
+  {
+   "model": "MiniMax",
+   "a": "rag",
+   "b": "facts",
+   "covered": true,
+   "dsup": -55.55555555555556,
+   "ci": [
+    -72.91666666666667,
+    -37.5
+   ],
+   "dbal": -40.95744680851064,
+   "bal_sep": true,
+   "sup_sep": true,
+   "same_sign": true
+  },
+  {
+   "model": "MiniMax",
+   "a": "rag",
+   "b": "ledger",
+   "covered": true,
+   "dsup": -44.44444444444445,
+   "ci": [
+    -61.11111111111111,
+    -29.166666666666664
+   ],
+   "dbal": -30.851063829787222,
+   "bal_sep": true,
+   "sup_sep": true,
+   "same_sign": true
+  },
+  {
+   "model": "MiniMax",
+   "a": "summary",
+   "b": "facts",
+   "covered": true,
+   "dsup": 11.111111111111116,
+   "ci": [
+    -11.805555555555546,
+    34.02777777777777
+   ],
+   "dbal": 5.851063829787236,
+   "bal_sep": false,
+   "sup_sep": false,
+   "same_sign": true
+  },
+  {
+   "model": "MiniMax",
+   "a": "summary",
+   "b": "ledger",
+   "covered": true,
+   "dsup": 22.22222222222222,
+   "ci": [
+    1.3888888888888946,
+    39.583333333333336
+   ],
+   "dbal": 15.957446808510653,
+   "bal_sep": false,
+   "sup_sep": true,
+   "same_sign": true
+  },
+  {
+   "model": "MiniMax",
+   "a": "summary",
+   "b": "letta",
+   "covered": false
+  },
+  {
+   "model": "MiniMax",
+   "a": "facts",
+   "b": "ledger",
+   "covered": true,
+   "dsup": 11.111111111111105,
+   "ci": [
+    -11.111111111111116,
+    29.166666666666675
+   ],
+   "dbal": 10.106382978723417,
+   "bal_sep": false,
+   "sup_sep": false,
+   "same_sign": true
+  },
+  {
+   "model": "MiniMax",
+   "a": "facts",
+   "b": "letta",
+   "covered": false
+  },
+  {
+   "model": "MiniMax",
+   "a": "ledger",
+   "b": "letta",
+   "covered": false
+  }
+ ]
+}

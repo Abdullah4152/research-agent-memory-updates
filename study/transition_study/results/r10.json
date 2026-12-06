@@ -1,0 +1,144 @@
+{
+ "prompts": {
+  "notebook|Super": {
+   "cur": 86.7,
+   "bal": 76.6,
+   "und": 18.1,
+   "wrong": 5.3,
+   "n": 188.0
+  },
+  "notebook|Ultra": {
+   "cur": 94.7,
+   "bal": 76.6,
+   "und": 22.3,
+   "wrong": 1.1,
+   "n": 188.0
+  },
+  "notebook|MiniMax": {
+   "cur": 100.0,
+   "bal": 99.5,
+   "und": 0.0,
+   "wrong": 0.5,
+   "n": 188.0
+  },
+  "core|Super": {
+   "cur": 100.0,
+   "bal": 100.0,
+   "und": 0.0,
+   "wrong": 0.0,
+   "n": 188.0
+  },
+  "core|Ultra": {
+   "cur": 98.4,
+   "bal": 98.9,
+   "und": 0.0,
+   "wrong": 1.1,
+   "n": 188.0
+  },
+  "core|MiniMax": {
+   "cur": 98.9,
+   "bal": 100.0,
+   "und": 0.0,
+   "wrong": 0.0,
+   "n": 188.0
+  }
+ },
+ "realized": {
+  "Super": {
+   "full": {
+    "change_only": 100.0,
+    "same_only": 98.9,
+    "bal": 99.5
+   },
+   "rag": {
+    "change_only": 36.2,
+    "same_only": 73.4,
+    "bal": 54.8
+   },
+   "summary": {
+    "change_only": 78.7,
+    "same_only": 72.3,
+    "bal": 75.5
+   },
+   "facts": {
+    "change_only": 20.2,
+    "same_only": 77.7,
+    "bal": 48.9
+   },
+   "verdict": {
+    "change_only": 10.6,
+    "same_only": 84.0,
+    "bal": 47.3
+   },
+   "ledger": {
+    "change_only": 100.0,
+    "same_only": 100.0,
+    "bal": 100.0
+   }
+  },
+  "Ultra": {
+   "full": {
+    "change_only": 97.9,
+    "same_only": 95.7,
+    "bal": 96.8
+   },
+   "rag": {
+    "change_only": 36.2,
+    "same_only": 73.4,
+    "bal": 54.8
+   },
+   "summary": {
+    "change_only": 96.8,
+    "same_only": 98.9,
+    "bal": 97.9
+   },
+   "facts": {
+    "change_only": 54.3,
+    "same_only": 88.3,
+    "bal": 71.3
+   },
+   "verdict": {
+    "change_only": 18.1,
+    "same_only": 69.1,
+    "bal": 43.6
+   },
+   "ledger": {
+    "change_only": 73.4,
+    "same_only": 90.4,
+    "bal": 81.9
+   }
+  },
+  "MiniMax": {
+   "full": {
+    "change_only": 100.0,
+    "same_only": 100.0,
+    "bal": 100.0
+   },
+   "rag": {
+    "change_only": 35.1,
+    "same_only": 74.5,
+    "bal": 54.8
+   },
+   "summary": {
+    "change_only": 93.6,
+    "same_only": 83.0,
+    "bal": 88.3
+   },
+   "facts": {
+    "change_only": 89.4,
+    "same_only": 77.7,
+    "bal": 83.5
+   },
+   "verdict": {
+    "change_only": 34.4,
+    "same_only": 59.6,
+    "bal": 47.0
+   },
+   "ledger": {
+    "change_only": 81.9,
+    "same_only": 66.0,
+    "bal": 73.9
+   }
+  }
+ }
+}

@@ -1,0 +1,276 @@
+{
+ "paras": [
+  "\\textbf{Keeping source names is not keeping support.} To test whether the spread above only reflects whether a model wrote source identifiers, we reran the fact list with one added sentence, ``Keep with each fact the ids of the sources it rests on.'' The new lists answer 89--97\\% of current statuses correctly on all three models. After one event Super's and Ultra's lists answer 44 and 42\\% of probes correctly, abstaining on 56 and 49\\%, while MiniMax's answers 77\\%, close to its ledger (74\\%). Whether a list of sources per fact is enough to apply the policy depends on the model that writes it, and current status, near ceiling for all three, cannot tell which.",
+  "\\textbf{Realizing the event instead.} We also reran every probe with its event delivered rather than posed: the event arrives as session 21, written memories are rewritten with it by their own prompt, and the model is asked the cell's current status. Kendall $\\tau_b$ between the hypothetical and realized rankings of the six designs, on unrounded scores, is 1.00 (Super), 0.87 (Ultra), 1.00 (MiniMax). Memories that failed the hypothetical probe (retrieval, conclusions only, Super's fact list) score 44--55\\% once the event is real, near the 50\\% of a memory that never updates, while the transcript stays at 97--100\\% and the ledger scores 100, 82, 74\\% on the three models. What changes is the form of failure: a realized event leaves a memory that has lost the sources no way to say it cannot tell, so Super's fact list moves from 82\\% ``undetermined'' to 49\\% confidently wrong. Hypothetical probes give the same ranking from one stored memory per world (Table~\\ref{tab:late})."
+ ],
+ "rows": [
+  [
+   "Fact list, keep source ids",
+   {
+    "worlds": 12,
+    "per_model_worlds": {
+     "nvidia/nemotron-3.5-super-vl-120b-a12b": 12,
+     "nvidia/nemotron-3-ultra-550b-a55b": 12,
+     "minimaxai/minimax-m3.1-flash": 12
+    },
+    "nvidia/nemotron-3.5-super-vl-120b-a12b": {
+     "cur": 96.8,
+     "bal": 43.6,
+     "abst": 55.9,
+     "wrong": 0.5,
+     "n": 188
+    },
+    "nvidia/nemotron-3-ultra-550b-a55b": {
+     "cur": 89.4,
+     "bal": 42.0,
+     "abst": 48.9,
+     "wrong": 9.0,
+     "n": 188
+    },
+    "minimaxai/minimax-m3.1-flash": {
+     "cur": 91.5,
+     "bal": 76.6,
+     "abst": 1.6,
+     "wrong": 21.8,
+     "n": 188
+    }
+   }
+  ],
+  [
+   "Transcript, event realized",
+   {
+    "worlds": 12,
+    "per_model_worlds": {
+     "nvidia/nemotron-3.5-super-vl-120b-a12b": 12,
+     "nvidia/nemotron-3-ultra-550b-a55b": 12,
+     "minimaxai/minimax-m3.1-flash": 12
+    },
+    "nvidia/nemotron-3.5-super-vl-120b-a12b": {
+     "cur": null,
+     "bal": 99.5,
+     "abst": 0.0,
+     "wrong": 0.5,
+     "n": 188
+    },
+    "nvidia/nemotron-3-ultra-550b-a55b": {
+     "cur": null,
+     "bal": 96.8,
+     "abst": 0.0,
+     "wrong": 3.2,
+     "n": 188
+    },
+    "minimaxai/minimax-m3.1-flash": {
+     "cur": null,
+     "bal": 100.0,
+     "abst": 0.0,
+     "wrong": 0.0,
+     "n": 188
+    }
+   }
+  ],
+  [
+   "BM25, event realized",
+   {
+    "worlds": 12,
+    "per_model_worlds": {
+     "nvidia/nemotron-3.5-super-vl-120b-a12b": 12,
+     "nvidia/nemotron-3-ultra-550b-a55b": 12,
+     "minimaxai/minimax-m3.1-flash": 12
+    },
+    "nvidia/nemotron-3.5-super-vl-120b-a12b": {
+     "cur": null,
+     "bal": 54.8,
+     "abst": 0.0,
+     "wrong": 45.2,
+     "n": 188
+    },
+    "nvidia/nemotron-3-ultra-550b-a55b": {
+     "cur": null,
+     "bal": 54.8,
+     "abst": 0.0,
+     "wrong": 45.2,
+     "n": 188
+    },
+    "minimaxai/minimax-m3.1-flash": {
+     "cur": null,
+     "bal": 54.8,
+     "abst": 0.0,
+     "wrong": 45.2,
+     "n": 188
+    }
+   }
+  ],
+  [
+   "Summary, event realized",
+   {
+    "worlds": 12,
+    "per_model_worlds": {
+     "nvidia/nemotron-3.5-super-vl-120b-a12b": 12,
+     "nvidia/nemotron-3-ultra-550b-a55b": 12,
+     "minimaxai/minimax-m3.1-flash": 12
+    },
+    "nvidia/nemotron-3.5-super-vl-120b-a12b": {
+     "cur": null,
+     "bal": 75.5,
+     "abst": 0.5,
+     "wrong": 23.9,
+     "n": 188
+    },
+    "nvidia/nemotron-3-ultra-550b-a55b": {
+     "cur": null,
+     "bal": 97.9,
+     "abst": 0.0,
+     "wrong": 2.1,
+     "n": 188
+    },
+    "minimaxai/minimax-m3.1-flash": {
+     "cur": null,
+     "bal": 88.3,
+     "abst": 0.0,
+     "wrong": 11.7,
+     "n": 188
+    }
+   }
+  ],
+  [
+   "Fact list, event realized",
+   {
+    "worlds": 12,
+    "per_model_worlds": {
+     "nvidia/nemotron-3.5-super-vl-120b-a12b": 12,
+     "nvidia/nemotron-3-ultra-550b-a55b": 12,
+     "minimaxai/minimax-m3.1-flash": 12
+    },
+    "nvidia/nemotron-3.5-super-vl-120b-a12b": {
+     "cur": null,
+     "bal": 48.9,
+     "abst": 2.1,
+     "wrong": 48.9,
+     "n": 188
+    },
+    "nvidia/nemotron-3-ultra-550b-a55b": {
+     "cur": null,
+     "bal": 71.3,
+     "abst": 2.1,
+     "wrong": 26.6,
+     "n": 188
+    },
+    "minimaxai/minimax-m3.1-flash": {
+     "cur": null,
+     "bal": 83.5,
+     "abst": 1.1,
+     "wrong": 15.4,
+     "n": 188
+    }
+   }
+  ],
+  [
+   "Conclusions only, event realized",
+   {
+    "worlds": 11,
+    "per_model_worlds": {
+     "nvidia/nemotron-3.5-super-vl-120b-a12b": 12,
+     "nvidia/nemotron-3-ultra-550b-a55b": 12,
+     "minimaxai/minimax-m3.1-flash": 11
+    },
+    "nvidia/nemotron-3.5-super-vl-120b-a12b": {
+     "cur": null,
+     "bal": 48.3,
+     "abst": 0.0,
+     "wrong": 51.7,
+     "n": 172
+    },
+    "nvidia/nemotron-3-ultra-550b-a55b": {
+     "cur": null,
+     "bal": 43.6,
+     "abst": 0.0,
+     "wrong": 56.4,
+     "n": 172
+    },
+    "minimaxai/minimax-m3.1-flash": {
+     "cur": null,
+     "bal": 45.3,
+     "abst": 0.0,
+     "wrong": 54.7,
+     "n": 172
+    }
+   }
+  ],
+  [
+   "Ledger, event realized",
+   {
+    "worlds": 12,
+    "per_model_worlds": {
+     "nvidia/nemotron-3.5-super-vl-120b-a12b": 12,
+     "nvidia/nemotron-3-ultra-550b-a55b": 12,
+     "minimaxai/minimax-m3.1-flash": 12
+    },
+    "nvidia/nemotron-3.5-super-vl-120b-a12b": {
+     "cur": null,
+     "bal": 100.0,
+     "abst": 0.0,
+     "wrong": 0.0,
+     "n": 188
+    },
+    "nvidia/nemotron-3-ultra-550b-a55b": {
+     "cur": null,
+     "bal": 81.9,
+     "abst": 0.5,
+     "wrong": 17.6,
+     "n": 188
+    },
+    "minimaxai/minimax-m3.1-flash": {
+     "cur": null,
+     "bal": 73.9,
+     "abst": 0.0,
+     "wrong": 26.1,
+     "n": 188
+    }
+   }
+  ]
+ ],
+ "flags": {
+  "factsrc": true,
+  "realized": true
+ },
+ "realized": {
+  "tau": {
+   "Super": 1.0,
+   "Ultra": 0.87,
+   "MiniMax": 1.0
+  },
+  "diff": {
+   "full": [
+    0.5999999999999943,
+    -2.700000000000003,
+    0.0
+   ],
+   "rag": [
+    11.699999999999996,
+    12.799999999999997,
+    11.699999999999996
+   ],
+   "summary": [
+    1.0,
+    -0.5,
+    -1.6000000000000085
+   ],
+   "facts": [
+    37.7,
+    23.4,
+    -0.5
+   ],
+   "verdict": [
+    47.199999999999996,
+    42.0,
+    37.3
+   ],
+   "ledger": [
+    0.0,
+    -4.799999999999997,
+    0.0
+   ]
+  }
+ },
+ "table": "\\begin{table*}[t]\n\\caption{Late arms on the same three models and 12 worlds (\\%). Cur.: current-status accuracy of the probed cell before the event (not asked again in the realized arm). Right: balanced accuracy after one event; Und.: ``undetermined''; Wr.: confidently wrong. Realized rows ask the current status after the event has been delivered as session 21; the conclusion-only row covers the 11 worlds all three models completed.}\n\\label{tab:late}\n\\centering\n\\scriptsize\n\\setlength{\\tabcolsep}{3pt}\n\\rowcolors{3}{gray!8}{white}\n\\begin{tabular}{l cccc c cccc c cccc}\n\\toprule\n\\rowcolor{gray!25}\n& \\multicolumn{4}{c}{\\textbf{Super}} && \\multicolumn{4}{c}{\\textbf{Ultra}} && \\multicolumn{4}{c}{\\textbf{MiniMax}}\\\\\n\\rowcolor{gray!25}\n\\textbf{Memory} & Cur. & Right & Und. & Wr. && Cur. & Right & Und. & Wr. && Cur. & Right & Und. & Wr.\\\\\n\\midrule\nFact list, keep source ids & 97 & 44 & 56 & 0 && 89 & 42 & 49 & 9 && 92 & 77 & 2 & 22\\\\\nTranscript, event realized & -- & 100 & 0 & 0 && -- & 97 & 0 & 3 && -- & 100 & 0 & 0\\\\\nBM25, event realized & -- & 55 & 0 & 45 && -- & 55 & 0 & 45 && -- & 55 & 0 & 45\\\\\nSummary, event realized & -- & 76 & 0 & 24 && -- & 98 & 0 & 2 && -- & 88 & 0 & 12\\\\\nFact list, event realized & -- & 49 & 2 & 49 && -- & 71 & 2 & 27 && -- & 84 & 1 & 15\\\\\nConclusions only, event realized & -- & 48 & 0 & 52 && -- & 44 & 0 & 56 && -- & 45 & 0 & 55\\\\\nLedger, event realized & -- & 100 & 0 & 0 && -- & 82 & 0 & 18 && -- & 74 & 0 & 26\\\\\n\\bottomrule\n\\end{tabular}\n\\rowcolors{2}{white}{white}\n\\end{table*}\n"
+}

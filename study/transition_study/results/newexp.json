@@ -1,0 +1,6581 @@
+{
+ "sweep": {
+  "4000|summary|Super": {
+   "cur": 73.0,
+   "bal": 74.5,
+   "bal_nc": 82.4,
+   "und": 13.3,
+   "wrong": 12.2,
+   "n": 188
+  },
+  "4000|facts|Super": {
+   "cur": 80.4,
+   "bal": 11.2,
+   "bal_nc": 52.7,
+   "und": 82.4,
+   "wrong": 6.4,
+   "n": 188
+  },
+  "4000|notebook|Super": {
+   "cur": 86.7,
+   "bal": 76.6,
+   "bal_nc": 85.1,
+   "und": 18.1,
+   "wrong": 5.3,
+   "n": 188
+  },
+  "4000|core|Super": {
+   "cur": 100.0,
+   "bal": 100.0,
+   "bal_nc": 100.0,
+   "und": 0.0,
+   "wrong": 0.0,
+   "n": 188
+  },
+  "1000|notebook|Super": {
+   "cur": 88.7,
+   "bal": 59.0,
+   "bal_nc": 75.5,
+   "und": 28.2,
+   "wrong": 12.8,
+   "n": 188
+  },
+  "1000|summary|Super": {
+   "cur": 99.0,
+   "bal": 87.2,
+   "bal_nc": 88.8,
+   "und": 6.9,
+   "wrong": 5.9,
+   "n": 188
+  },
+  "1000|bullets|Super": {
+   "cur": 99.0,
+   "bal": 95.2,
+   "bal_nc": 96.8,
+   "und": 2.1,
+   "wrong": 2.7,
+   "n": 188
+  },
+  "1000|core|Super": {
+   "cur": 95.9,
+   "bal": 87.2,
+   "bal_nc": 91.5,
+   "und": 7.4,
+   "wrong": 5.3,
+   "n": 188
+  },
+  "1000|extract|Super": {
+   "cur": 89.7,
+   "bal": 89.4,
+   "bal_nc": 93.6,
+   "und": 8.0,
+   "wrong": 2.7,
+   "n": 188
+  },
+  "1000|facts|Super": {
+   "cur": 83.5,
+   "bal": 11.2,
+   "bal_nc": 55.9,
+   "und": 87.2,
+   "wrong": 1.6,
+   "n": 188
+  },
+  "1000|notesmd|Super": {
+   "cur": 90.7,
+   "bal": 80.3,
+   "bal_nc": 85.6,
+   "und": 14.4,
+   "wrong": 5.3,
+   "n": 188
+  },
+  "1000|saved|Super": {
+   "cur": 88.7,
+   "bal": 86.2,
+   "bal_nc": 86.7,
+   "und": 1.6,
+   "wrong": 12.2,
+   "n": 188
+  },
+  "4000|bullets|Super": {
+   "cur": 100.0,
+   "bal": 100.0,
+   "bal_nc": 100.0,
+   "und": 0.0,
+   "wrong": 0.0,
+   "n": 188
+  },
+  "4000|extract|Super": {
+   "cur": 97.9,
+   "bal": 98.4,
+   "bal_nc": 98.9,
+   "und": 1.6,
+   "wrong": 0.0,
+   "n": 188
+  },
+  "4000|notesmd|Super": {
+   "cur": 93.8,
+   "bal": 93.6,
+   "bal_nc": 94.7,
+   "und": 2.7,
+   "wrong": 3.7,
+   "n": 188
+  },
+  "4000|saved|Super": {
+   "cur": 100.0,
+   "bal": 100.0,
+   "bal_nc": 100.0,
+   "und": 0.0,
+   "wrong": 0.0,
+   "n": 188
+  },
+  "0|transcript|Super": {
+   "cur": 99.4,
+   "bal": 98.9,
+   "bal_nc": 98.9,
+   "und": 0.0,
+   "wrong": 1.1,
+   "n": 188
+  },
+  "4000|summary|Ultra": {
+   "cur": 99.1,
+   "bal": 98.4,
+   "bal_nc": 98.4,
+   "und": 0.0,
+   "wrong": 1.6,
+   "n": 188
+  },
+  "4000|facts|Ultra": {
+   "cur": 85.2,
+   "bal": 47.9,
+   "bal_nc": 73.9,
+   "und": 50.0,
+   "wrong": 2.1,
+   "n": 188
+  },
+  "4000|notebook|Ultra": {
+   "cur": 94.7,
+   "bal": 76.6,
+   "bal_nc": 88.3,
+   "und": 22.3,
+   "wrong": 1.1,
+   "n": 188
+  },
+  "4000|core|Ultra": {
+   "cur": 98.4,
+   "bal": 98.9,
+   "bal_nc": 98.9,
+   "und": 0.0,
+   "wrong": 1.1,
+   "n": 188
+  },
+  "1000|notebook|Ultra": {
+   "cur": 33.0,
+   "bal": 21.3,
+   "bal_nc": 58.0,
+   "und": 70.2,
+   "wrong": 8.5,
+   "n": 188
+  },
+  "1000|summary|Ultra": {
+   "cur": 76.3,
+   "bal": 66.5,
+   "bal_nc": 79.8,
+   "und": 26.1,
+   "wrong": 7.4,
+   "n": 188
+  },
+  "1000|bullets|Ultra": {
+   "cur": 97.9,
+   "bal": 89.4,
+   "bal_nc": 92.0,
+   "und": 8.0,
+   "wrong": 2.7,
+   "n": 188
+  },
+  "1000|core|Ultra": {
+   "cur": 85.6,
+   "bal": 77.7,
+   "bal_nc": 87.8,
+   "und": 19.7,
+   "wrong": 2.7,
+   "n": 188
+  },
+  "1000|extract|Ultra": {
+   "cur": 80.4,
+   "bal": 70.2,
+   "bal_nc": 83.5,
+   "und": 23.4,
+   "wrong": 6.4,
+   "n": 188
+  },
+  "1000|facts|Ultra": {
+   "cur": 85.6,
+   "bal": 28.2,
+   "bal_nc": 62.2,
+   "und": 69.7,
+   "wrong": 2.1,
+   "n": 188
+  },
+  "1000|notesmd|Ultra": {
+   "cur": 53.6,
+   "bal": 52.7,
+   "bal_nc": 69.7,
+   "und": 39.4,
+   "wrong": 8.0,
+   "n": 188
+  },
+  "1000|saved|Ultra": {
+   "cur": 68.0,
+   "bal": 61.7,
+   "bal_nc": 75.0,
+   "und": 33.0,
+   "wrong": 5.3,
+   "n": 188
+  },
+  "4000|bullets|Ultra": {
+   "cur": 97.9,
+   "bal": 97.9,
+   "bal_nc": 98.4,
+   "und": 0.5,
+   "wrong": 1.6,
+   "n": 188
+  },
+  "4000|extract|Ultra": {
+   "cur": 96.9,
+   "bal": 95.7,
+   "bal_nc": 95.7,
+   "und": 3.7,
+   "wrong": 0.5,
+   "n": 188
+  },
+  "4000|notesmd|Ultra": {
+   "cur": 43.3,
+   "bal": 38.8,
+   "bal_nc": 54.8,
+   "und": 31.9,
+   "wrong": 29.3,
+   "n": 188
+  },
+  "4000|saved|Ultra": {
+   "cur": 99.0,
+   "bal": 98.9,
+   "bal_nc": 98.9,
+   "und": 1.1,
+   "wrong": 0.0,
+   "n": 188
+  },
+  "0|transcript|Ultra": {
+   "cur": 99.1,
+   "bal": 99.5,
+   "bal_nc": 99.5,
+   "und": 0.0,
+   "wrong": 0.5,
+   "n": 188
+  },
+  "4000|summary|MiniMax": {
+   "cur": 82.6,
+   "bal": 89.9,
+   "bal_nc": 89.9,
+   "und": 0.0,
+   "wrong": 10.1,
+   "n": 188
+  },
+  "4000|facts|MiniMax": {
+   "cur": 76.3,
+   "bal": 84.0,
+   "bal_nc": 85.1,
+   "und": 1.6,
+   "wrong": 14.4,
+   "n": 188
+  },
+  "4000|notebook|MiniMax": {
+   "cur": 100.0,
+   "bal": 99.5,
+   "bal_nc": 99.5,
+   "und": 0.0,
+   "wrong": 0.5,
+   "n": 188
+  },
+  "4000|core|MiniMax": {
+   "cur": 98.9,
+   "bal": 100.0,
+   "bal_nc": 100.0,
+   "und": 0.0,
+   "wrong": 0.0,
+   "n": 188
+  },
+  "1000|bullets|MiniMax": {
+   "cur": 95.9,
+   "bal": 90.9,
+   "bal_nc": 92.0,
+   "und": 3.7,
+   "wrong": 5.3,
+   "n": 187
+  },
+  "1000|core|MiniMax": {
+   "cur": 97.7,
+   "bal": 97.7,
+   "bal_nc": 97.7,
+   "und": 0.0,
+   "wrong": 2.3,
+   "n": 172
+  },
+  "1000|extract|MiniMax": {
+   "cur": 98.8,
+   "bal": 98.1,
+   "bal_nc": 98.1,
+   "und": 0.0,
+   "wrong": 1.9,
+   "n": 156
+  },
+  "1000|facts|MiniMax": {
+   "cur": 96.4,
+   "bal": 90.5,
+   "bal_nc": 91.1,
+   "und": 3.2,
+   "wrong": 6.3,
+   "n": 158
+  },
+  "1000|notesmd|MiniMax": {
+   "cur": 98.8,
+   "bal": 97.4,
+   "bal_nc": 97.4,
+   "und": 0.0,
+   "wrong": 2.6,
+   "n": 156
+  },
+  "1000|saved|MiniMax": {
+   "cur": 98.9,
+   "bal": 96.5,
+   "bal_nc": 96.5,
+   "und": 0.0,
+   "wrong": 3.5,
+   "n": 172
+  },
+  "4000|bullets|MiniMax": {
+   "cur": 99.0,
+   "bal": 100.0,
+   "bal_nc": 100.0,
+   "und": 0.0,
+   "wrong": 0.0,
+   "n": 188
+  },
+  "4000|extract|MiniMax": {
+   "cur": 100.0,
+   "bal": 98.9,
+   "bal_nc": 98.9,
+   "und": 0.0,
+   "wrong": 1.1,
+   "n": 188
+  },
+  "4000|notesmd|MiniMax": {
+   "cur": 98.9,
+   "bal": 99.4,
+   "bal_nc": 99.4,
+   "und": 0.0,
+   "wrong": 0.6,
+   "n": 172
+  },
+  "4000|saved|MiniMax": {
+   "cur": 99.0,
+   "bal": 100.0,
+   "bal_nc": 100.0,
+   "und": 0.0,
+   "wrong": 0.0,
+   "n": 188
+  },
+  "0|transcript|MiniMax": {
+   "cur": 100.0,
+   "bal": 100.0,
+   "bal_nc": 100.0,
+   "und": 0.0,
+   "wrong": 0.0,
+   "n": 188
+  }
+ },
+ "sweep_pairs": [
+  {
+   "cap": 1000,
+   "model": "Super",
+   "a": "bullets",
+   "b": "core",
+   "worlds": 12,
+   "cur": 3.1,
+   "cur_ci": [
+    -1.1,
+    8.1
+   ],
+   "bal": 8.0,
+   "bal_ci": [
+    -4.7,
+    20.0
+   ],
+   "bal_nc": 5.3,
+   "bal_nc_ci": [
+    -2.2,
+    12.0
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Super",
+   "a": "bullets",
+   "b": "extract",
+   "worlds": 12,
+   "cur": 9.3,
+   "cur_ci": [
+    4.5,
+    14.0
+   ],
+   "bal": 5.9,
+   "bal_ci": [
+    -5.4,
+    15.4
+   ],
+   "bal_nc": 3.2,
+   "bal_nc_ci": [
+    -3.8,
+    8.9
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Super",
+   "a": "bullets",
+   "b": "facts",
+   "worlds": 12,
+   "cur": 15.5,
+   "cur_ci": [
+    9.2,
+    21.6
+   ],
+   "bal": 84.0,
+   "bal_ci": [
+    66.5,
+    96.8
+   ],
+   "bal_nc": 41.0,
+   "bal_nc_ci": [
+    32.3,
+    47.3
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Super",
+   "a": "bullets",
+   "b": "notebook",
+   "worlds": 12,
+   "cur": 10.3,
+   "cur_ci": [
+    -1.0,
+    23.5
+   ],
+   "bal": 36.2,
+   "bal_ci": [
+    17.0,
+    55.7
+   ],
+   "bal_nc": 21.3,
+   "bal_nc_ci": [
+    9.9,
+    33.0
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Super",
+   "a": "bullets",
+   "b": "notesmd",
+   "worlds": 12,
+   "cur": 8.2,
+   "cur_ci": [
+    1.0,
+    15.8
+   ],
+   "bal": 14.9,
+   "bal_ci": [
+    -1.1,
+    32.3
+   ],
+   "bal_nc": 11.2,
+   "bal_nc_ci": [
+    1.6,
+    21.7
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Super",
+   "a": "bullets",
+   "b": "saved",
+   "worlds": 12,
+   "cur": 10.3,
+   "cur_ci": [
+    3.1,
+    20.4
+   ],
+   "bal": 9.0,
+   "bal_ci": [
+    -1.6,
+    22.3
+   ],
+   "bal_nc": 10.1,
+   "bal_nc_ci": [
+    0.5,
+    22.4
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Super",
+   "a": "bullets",
+   "b": "summary",
+   "worlds": 12,
+   "cur": 0.0,
+   "cur_ci": [
+    -3.2,
+    3.0
+   ],
+   "bal": 8.0,
+   "bal_ci": [
+    -5.7,
+    21.7
+   ],
+   "bal_nc": 8.0,
+   "bal_nc_ci": [
+    -2.1,
+    18.8
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Super",
+   "a": "core",
+   "b": "extract",
+   "worlds": 12,
+   "cur": 6.2,
+   "cur_ci": [
+    0.0,
+    12.1
+   ],
+   "bal": -2.1,
+   "bal_ci": [
+    -14.1,
+    8.9
+   ],
+   "bal_nc": -2.1,
+   "bal_nc_ci": [
+    -8.7,
+    4.2
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Super",
+   "a": "core",
+   "b": "facts",
+   "worlds": 12,
+   "cur": 12.4,
+   "cur_ci": [
+    3.0,
+    21.7
+   ],
+   "bal": 76.1,
+   "bal_ci": [
+    58.0,
+    90.1
+   ],
+   "bal_nc": 35.6,
+   "bal_nc_ci": [
+    26.7,
+    43.2
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Super",
+   "a": "core",
+   "b": "notebook",
+   "worlds": 12,
+   "cur": 7.2,
+   "cur_ci": [
+    -2.0,
+    20.4
+   ],
+   "bal": 28.2,
+   "bal_ci": [
+    7.6,
+    46.4
+   ],
+   "bal_nc": 16.0,
+   "bal_nc_ci": [
+    5.8,
+    25.5
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Super",
+   "a": "core",
+   "b": "notesmd",
+   "worlds": 12,
+   "cur": 5.2,
+   "cur_ci": [
+    -1.0,
+    12.0
+   ],
+   "bal": 6.9,
+   "bal_ci": [
+    -6.5,
+    20.7
+   ],
+   "bal_nc": 5.9,
+   "bal_nc_ci": [
+    -1.6,
+    13.3
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Super",
+   "a": "core",
+   "b": "saved",
+   "worlds": 12,
+   "cur": 7.2,
+   "cur_ci": [
+    1.0,
+    13.9
+   ],
+   "bal": 1.1,
+   "bal_ci": [
+    -14.8,
+    18.2
+   ],
+   "bal_nc": 4.8,
+   "bal_nc_ci": [
+    -8.0,
+    19.3
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Super",
+   "a": "core",
+   "b": "summary",
+   "worlds": 12,
+   "cur": -3.1,
+   "cur_ci": [
+    -8.2,
+    1.1
+   ],
+   "bal": 0.0,
+   "bal_ci": [
+    -16.7,
+    15.6
+   ],
+   "bal_nc": 2.7,
+   "bal_nc_ci": [
+    -8.3,
+    14.6
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Super",
+   "a": "extract",
+   "b": "facts",
+   "worlds": 12,
+   "cur": 6.2,
+   "cur_ci": [
+    -2.2,
+    15.2
+   ],
+   "bal": 78.2,
+   "bal_ci": [
+    60.9,
+    91.1
+   ],
+   "bal_nc": 37.8,
+   "bal_nc_ci": [
+    29.2,
+    44.8
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Super",
+   "a": "extract",
+   "b": "notebook",
+   "worlds": 12,
+   "cur": 1.0,
+   "cur_ci": [
+    -8.8,
+    14.7
+   ],
+   "bal": 30.3,
+   "bal_ci": [
+    10.9,
+    48.4
+   ],
+   "bal_nc": 18.1,
+   "bal_nc_ci": [
+    7.8,
+    28.2
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Super",
+   "a": "extract",
+   "b": "notesmd",
+   "worlds": 12,
+   "cur": -1.0,
+   "cur_ci": [
+    -9.8,
+    8.7
+   ],
+   "bal": 9.0,
+   "bal_ci": [
+    -5.9,
+    25.0
+   ],
+   "bal_nc": 8.0,
+   "bal_nc_ci": [
+    -0.5,
+    17.6
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Super",
+   "a": "extract",
+   "b": "saved",
+   "worlds": 12,
+   "cur": 1.0,
+   "cur_ci": [
+    -8.3,
+    12.6
+   ],
+   "bal": 3.2,
+   "bal_ci": [
+    -9.4,
+    16.3
+   ],
+   "bal_nc": 6.9,
+   "bal_nc_ci": [
+    -2.6,
+    17.7
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Super",
+   "a": "extract",
+   "b": "summary",
+   "worlds": 12,
+   "cur": -9.3,
+   "cur_ci": [
+    -14.0,
+    -4.3
+   ],
+   "bal": 2.1,
+   "bal_ci": [
+    -6.9,
+    14.1
+   ],
+   "bal_nc": 4.8,
+   "bal_nc_ci": [
+    -2.7,
+    13.8
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Super",
+   "a": "facts",
+   "b": "notebook",
+   "worlds": 12,
+   "cur": -5.2,
+   "cur_ci": [
+    -20.2,
+    13.4
+   ],
+   "bal": -47.9,
+   "bal_ci": [
+    -71.1,
+    -21.9
+   ],
+   "bal_nc": -19.7,
+   "bal_nc_ci": [
+    -33.5,
+    -4.7
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Super",
+   "a": "facts",
+   "b": "notesmd",
+   "worlds": 12,
+   "cur": -7.2,
+   "cur_ci": [
+    -17.5,
+    3.1
+   ],
+   "bal": -69.1,
+   "bal_ci": [
+    -86.7,
+    -49.0
+   ],
+   "bal_nc": -29.8,
+   "bal_nc_ci": [
+    -40.8,
+    -18.1
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Super",
+   "a": "facts",
+   "b": "saved",
+   "worlds": 12,
+   "cur": -5.2,
+   "cur_ci": [
+    -15.7,
+    7.8
+   ],
+   "bal": -75.0,
+   "bal_ci": [
+    -90.8,
+    -55.9
+   ],
+   "bal_nc": -30.9,
+   "bal_nc_ci": [
+    -41.7,
+    -19.1
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Super",
+   "a": "facts",
+   "b": "summary",
+   "worlds": 12,
+   "cur": -15.5,
+   "cur_ci": [
+    -22.8,
+    -8.7
+   ],
+   "bal": -76.1,
+   "bal_ci": [
+    -91.8,
+    -57.4
+   ],
+   "bal_nc": -33.0,
+   "bal_nc_ci": [
+    -43.6,
+    -21.4
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Super",
+   "a": "notebook",
+   "b": "notesmd",
+   "worlds": 12,
+   "cur": -2.1,
+   "cur_ci": [
+    -19.6,
+    10.9
+   ],
+   "bal": -21.3,
+   "bal_ci": [
+    -42.2,
+    -1.1
+   ],
+   "bal_nc": -10.1,
+   "bal_nc_ci": [
+    -21.9,
+    1.6
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Super",
+   "a": "notebook",
+   "b": "saved",
+   "worlds": 12,
+   "cur": 0.0,
+   "cur_ci": [
+    -16.3,
+    14.3
+   ],
+   "bal": -27.1,
+   "bal_ci": [
+    -46.3,
+    -9.8
+   ],
+   "bal_nc": -11.2,
+   "bal_nc_ci": [
+    -23.4,
+    0.5
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Super",
+   "a": "notebook",
+   "b": "summary",
+   "worlds": 12,
+   "cur": -10.3,
+   "cur_ci": [
+    -23.6,
+    0.0
+   ],
+   "bal": -28.2,
+   "bal_ci": [
+    -51.6,
+    -1.1
+   ],
+   "bal_nc": -13.3,
+   "bal_nc_ci": [
+    -29.8,
+    5.2
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Super",
+   "a": "notesmd",
+   "b": "saved",
+   "worlds": 12,
+   "cur": 2.1,
+   "cur_ci": [
+    -7.1,
+    10.1
+   ],
+   "bal": -5.9,
+   "bal_ci": [
+    -25.0,
+    12.0
+   ],
+   "bal_nc": -1.1,
+   "bal_nc_ci": [
+    -14.6,
+    13.0
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Super",
+   "a": "notesmd",
+   "b": "summary",
+   "worlds": 12,
+   "cur": -8.2,
+   "cur_ci": [
+    -15.9,
+    -2.1
+   ],
+   "bal": -6.9,
+   "bal_ci": [
+    -26.6,
+    13.3
+   ],
+   "bal_nc": -3.2,
+   "bal_nc_ci": [
+    -16.7,
+    11.2
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Super",
+   "a": "saved",
+   "b": "summary",
+   "worlds": 12,
+   "cur": -10.3,
+   "cur_ci": [
+    -20.2,
+    -3.1
+   ],
+   "bal": -1.1,
+   "bal_ci": [
+    -18.1,
+    15.6
+   ],
+   "bal_nc": -2.1,
+   "bal_nc_ci": [
+    -18.1,
+    13.1
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Ultra",
+   "a": "bullets",
+   "b": "core",
+   "worlds": 12,
+   "cur": 12.4,
+   "cur_ci": [
+    2.0,
+    22.8
+   ],
+   "bal": 11.7,
+   "bal_ci": [
+    2.6,
+    20.7
+   ],
+   "bal_nc": 4.3,
+   "bal_nc_ci": [
+    -0.5,
+    9.4
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Ultra",
+   "a": "bullets",
+   "b": "extract",
+   "worlds": 12,
+   "cur": 17.5,
+   "cur_ci": [
+    11.5,
+    23.7
+   ],
+   "bal": 19.1,
+   "bal_ci": [
+    4.7,
+    34.9
+   ],
+   "bal_nc": 8.5,
+   "bal_nc_ci": [
+    -0.5,
+    17.2
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Ultra",
+   "a": "bullets",
+   "b": "facts",
+   "worlds": 12,
+   "cur": 12.4,
+   "cur_ci": [
+    3.1,
+    22.5
+   ],
+   "bal": 61.2,
+   "bal_ci": [
+    33.3,
+    84.4
+   ],
+   "bal_nc": 29.8,
+   "bal_nc_ci": [
+    15.1,
+    42.2
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Ultra",
+   "a": "bullets",
+   "b": "notebook",
+   "worlds": 12,
+   "cur": 64.9,
+   "cur_ci": [
+    48.1,
+    81.1
+   ],
+   "bal": 68.1,
+   "bal_ci": [
+    52.6,
+    81.7
+   ],
+   "bal_nc": 34.0,
+   "bal_nc_ci": [
+    24.5,
+    44.0
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Ultra",
+   "a": "bullets",
+   "b": "notesmd",
+   "worlds": 12,
+   "cur": 44.3,
+   "cur_ci": [
+    33.0,
+    54.5
+   ],
+   "bal": 36.7,
+   "bal_ci": [
+    24.5,
+    50.0
+   ],
+   "bal_nc": 22.3,
+   "bal_nc_ci": [
+    14.6,
+    30.3
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Ultra",
+   "a": "bullets",
+   "b": "saved",
+   "worlds": 12,
+   "cur": 29.9,
+   "cur_ci": [
+    17.8,
+    41.5
+   ],
+   "bal": 27.7,
+   "bal_ci": [
+    13.0,
+    41.0
+   ],
+   "bal_nc": 17.0,
+   "bal_nc_ci": [
+    6.9,
+    27.1
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Ultra",
+   "a": "bullets",
+   "b": "summary",
+   "worlds": 12,
+   "cur": 21.6,
+   "cur_ci": [
+    12.0,
+    30.4
+   ],
+   "bal": 22.9,
+   "bal_ci": [
+    11.7,
+    33.7
+   ],
+   "bal_nc": 12.2,
+   "bal_nc_ci": [
+    4.3,
+    20.3
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Ultra",
+   "a": "core",
+   "b": "extract",
+   "worlds": 12,
+   "cur": 5.2,
+   "cur_ci": [
+    -7.5,
+    19.6
+   ],
+   "bal": 7.4,
+   "bal_ci": [
+    -8.0,
+    23.4
+   ],
+   "bal_nc": 4.3,
+   "bal_nc_ci": [
+    -5.3,
+    14.6
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Ultra",
+   "a": "core",
+   "b": "facts",
+   "worlds": 12,
+   "cur": 0.0,
+   "cur_ci": [
+    -12.8,
+    11.3
+   ],
+   "bal": 49.5,
+   "bal_ci": [
+    28.1,
+    69.1
+   ],
+   "bal_nc": 25.5,
+   "bal_nc_ci": [
+    13.5,
+    36.7
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Ultra",
+   "a": "core",
+   "b": "notebook",
+   "worlds": 12,
+   "cur": 52.6,
+   "cur_ci": [
+    39.4,
+    66.7
+   ],
+   "bal": 56.4,
+   "bal_ci": [
+    43.8,
+    68.5
+   ],
+   "bal_nc": 29.8,
+   "bal_nc_ci": [
+    20.8,
+    39.4
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Ultra",
+   "a": "core",
+   "b": "notesmd",
+   "worlds": 12,
+   "cur": 32.0,
+   "cur_ci": [
+    22.0,
+    40.6
+   ],
+   "bal": 25.0,
+   "bal_ci": [
+    14.9,
+    34.9
+   ],
+   "bal_nc": 18.1,
+   "bal_nc_ci": [
+    10.9,
+    25.0
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Ultra",
+   "a": "core",
+   "b": "saved",
+   "worlds": 12,
+   "cur": 17.5,
+   "cur_ci": [
+    8.9,
+    27.2
+   ],
+   "bal": 16.0,
+   "bal_ci": [
+    5.7,
+    26.6
+   ],
+   "bal_nc": 12.8,
+   "bal_nc_ci": [
+    6.5,
+    19.7
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Ultra",
+   "a": "core",
+   "b": "summary",
+   "worlds": 12,
+   "cur": 9.3,
+   "cur_ci": [
+    -2.2,
+    20.4
+   ],
+   "bal": 11.2,
+   "bal_ci": [
+    1.0,
+    21.4
+   ],
+   "bal_nc": 8.0,
+   "bal_nc_ci": [
+    1.6,
+    14.4
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Ultra",
+   "a": "extract",
+   "b": "facts",
+   "worlds": 12,
+   "cur": -5.2,
+   "cur_ci": [
+    -17.3,
+    6.8
+   ],
+   "bal": 42.0,
+   "bal_ci": [
+    18.1,
+    66.3
+   ],
+   "bal_nc": 21.3,
+   "bal_nc_ci": [
+    9.9,
+    33.2
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Ultra",
+   "a": "extract",
+   "b": "notebook",
+   "worlds": 12,
+   "cur": 47.4,
+   "cur_ci": [
+    27.5,
+    66.7
+   ],
+   "bal": 48.9,
+   "bal_ci": [
+    33.3,
+    64.4
+   ],
+   "bal_nc": 25.5,
+   "bal_nc_ci": [
+    12.0,
+    39.4
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Ultra",
+   "a": "extract",
+   "b": "notesmd",
+   "worlds": 12,
+   "cur": 26.8,
+   "cur_ci": [
+    11.8,
+    39.4
+   ],
+   "bal": 17.6,
+   "bal_ci": [
+    0.0,
+    35.0
+   ],
+   "bal_nc": 13.8,
+   "bal_nc_ci": [
+    2.1,
+    25.5
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Ultra",
+   "a": "extract",
+   "b": "saved",
+   "worlds": 12,
+   "cur": 12.4,
+   "cur_ci": [
+    -2.1,
+    25.7
+   ],
+   "bal": 8.5,
+   "bal_ci": [
+    -3.8,
+    21.7
+   ],
+   "bal_nc": 8.5,
+   "bal_nc_ci": [
+    -2.6,
+    19.6
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Ultra",
+   "a": "extract",
+   "b": "summary",
+   "worlds": 12,
+   "cur": 4.1,
+   "cur_ci": [
+    -9.5,
+    15.5
+   ],
+   "bal": 3.7,
+   "bal_ci": [
+    -13.8,
+    20.7
+   ],
+   "bal_nc": 3.7,
+   "bal_nc_ci": [
+    -9.4,
+    17.0
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Ultra",
+   "a": "facts",
+   "b": "notebook",
+   "worlds": 12,
+   "cur": 52.6,
+   "cur_ci": [
+    36.9,
+    68.8
+   ],
+   "bal": 6.9,
+   "bal_ci": [
+    -16.9,
+    33.3
+   ],
+   "bal_nc": 4.3,
+   "bal_nc_ci": [
+    -10.1,
+    20.7
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Ultra",
+   "a": "facts",
+   "b": "notesmd",
+   "worlds": 12,
+   "cur": 32.0,
+   "cur_ci": [
+    20.6,
+    43.7
+   ],
+   "bal": -24.5,
+   "bal_ci": [
+    -41.7,
+    -5.7
+   ],
+   "bal_nc": -7.4,
+   "bal_nc_ci": [
+    -17.9,
+    4.2
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Ultra",
+   "a": "facts",
+   "b": "saved",
+   "worlds": 12,
+   "cur": 17.5,
+   "cur_ci": [
+    6.2,
+    29.6
+   ],
+   "bal": -33.5,
+   "bal_ci": [
+    -53.3,
+    -12.0
+   ],
+   "bal_nc": -12.8,
+   "bal_nc_ci": [
+    -25.0,
+    0.5
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Ultra",
+   "a": "facts",
+   "b": "summary",
+   "worlds": 12,
+   "cur": 9.3,
+   "cur_ci": [
+    1.9,
+    17.9
+   ],
+   "bal": -38.3,
+   "bal_ci": [
+    -58.0,
+    -15.2
+   ],
+   "bal_nc": -17.6,
+   "bal_nc_ci": [
+    -27.8,
+    -6.9
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Ultra",
+   "a": "notebook",
+   "b": "notesmd",
+   "worlds": 12,
+   "cur": -20.6,
+   "cur_ci": [
+    -39.6,
+    -1.9
+   ],
+   "bal": -31.4,
+   "bal_ci": [
+    -48.9,
+    -13.0
+   ],
+   "bal_nc": -11.7,
+   "bal_nc_ci": [
+    -26.1,
+    1.6
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Ultra",
+   "a": "notebook",
+   "b": "saved",
+   "worlds": 12,
+   "cur": -35.1,
+   "cur_ci": [
+    -50.0,
+    -17.6
+   ],
+   "bal": -40.4,
+   "bal_ci": [
+    -50.6,
+    -31.2
+   ],
+   "bal_nc": -17.0,
+   "bal_nc_ci": [
+    -28.9,
+    -7.3
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Ultra",
+   "a": "notebook",
+   "b": "summary",
+   "worlds": 12,
+   "cur": -43.3,
+   "cur_ci": [
+    -59.3,
+    -25.0
+   ],
+   "bal": -45.2,
+   "bal_ci": [
+    -56.4,
+    -33.3
+   ],
+   "bal_nc": -21.8,
+   "bal_nc_ci": [
+    -34.4,
+    -8.9
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Ultra",
+   "a": "notesmd",
+   "b": "saved",
+   "worlds": 12,
+   "cur": -14.4,
+   "cur_ci": [
+    -23.0,
+    -6.3
+   ],
+   "bal": -9.0,
+   "bal_ci": [
+    -22.9,
+    3.6
+   ],
+   "bal_nc": -5.3,
+   "bal_nc_ci": [
+    -15.1,
+    5.4
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Ultra",
+   "a": "notesmd",
+   "b": "summary",
+   "worlds": 12,
+   "cur": -22.7,
+   "cur_ci": [
+    -32.7,
+    -12.5
+   ],
+   "bal": -13.8,
+   "bal_ci": [
+    -27.1,
+    -1.0
+   ],
+   "bal_nc": -10.1,
+   "bal_nc_ci": [
+    -15.6,
+    -4.3
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Ultra",
+   "a": "saved",
+   "b": "summary",
+   "worlds": 12,
+   "cur": -8.2,
+   "cur_ci": [
+    -19.8,
+    3.1
+   ],
+   "bal": -4.8,
+   "bal_ci": [
+    -15.4,
+    7.1
+   ],
+   "bal_nc": -4.8,
+   "bal_nc_ci": [
+    -14.6,
+    5.2
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "MiniMax",
+   "a": "bullets",
+   "b": "core",
+   "worlds": 11,
+   "cur": 1.1,
+   "cur_ci": [
+    0.0,
+    3.4
+   ],
+   "bal": -4.7,
+   "bal_ci": [
+    -12.2,
+    0.6
+   ],
+   "bal_nc": -4.1,
+   "bal_nc_ci": [
+    -10.5,
+    0.6
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "MiniMax",
+   "a": "bullets",
+   "b": "extract",
+   "worlds": 10,
+   "cur": -3.7,
+   "cur_ci": [
+    -11.8,
+    2.6
+   ],
+   "bal": -4.5,
+   "bal_ci": [
+    -11.9,
+    2.5
+   ],
+   "bal_nc": -3.9,
+   "bal_nc_ci": [
+    -10.3,
+    2.5
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "MiniMax",
+   "a": "bullets",
+   "b": "facts",
+   "worlds": 10,
+   "cur": -1.2,
+   "cur_ci": [
+    -10.8,
+    7.1
+   ],
+   "bal": -1.2,
+   "bal_ci": [
+    -9.9,
+    5.7
+   ],
+   "bal_nc": -0.6,
+   "bal_nc_ci": [
+    -8.0,
+    5.7
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "MiniMax",
+   "a": "bullets",
+   "b": "notesmd",
+   "worlds": 10,
+   "cur": -3.8,
+   "cur_ci": [
+    -12.0,
+    2.5
+   ],
+   "bal": -8.4,
+   "bal_ci": [
+    -18.8,
+    1.2
+   ],
+   "bal_nc": -7.1,
+   "bal_nc_ci": [
+    -16.0,
+    1.2
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "MiniMax",
+   "a": "bullets",
+   "b": "saved",
+   "worlds": 11,
+   "cur": -3.3,
+   "cur_ci": [
+    -11.2,
+    2.2
+   ],
+   "bal": -6.5,
+   "bal_ci": [
+    -16.0,
+    1.2
+   ],
+   "bal_nc": -5.3,
+   "bal_nc_ci": [
+    -13.4,
+    1.7
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "MiniMax",
+   "a": "core",
+   "b": "extract",
+   "worlds": 9,
+   "cur": -1.4,
+   "cur_ci": [
+    -5.6,
+    3.1
+   ],
+   "bal": 0.0,
+   "bal_ci": [
+    -5.6,
+    4.9
+   ],
+   "bal_nc": 0.0,
+   "bal_nc_ci": [
+    -5.6,
+    4.9
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "MiniMax",
+   "a": "core",
+   "b": "facts",
+   "worlds": 9,
+   "cur": 1.3,
+   "cur_ci": [
+    -3.9,
+    7.8
+   ],
+   "bal": 7.8,
+   "bal_ci": [
+    -0.7,
+    18.9
+   ],
+   "bal_nc": 7.1,
+   "bal_nc_ci": [
+    -0.7,
+    16.8
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "MiniMax",
+   "a": "core",
+   "b": "notesmd",
+   "worlds": 9,
+   "cur": -1.4,
+   "cur_ci": [
+    -4.4,
+    0.0
+   ],
+   "bal": 0.0,
+   "bal_ci": [
+    -2.1,
+    2.1
+   ],
+   "bal_nc": 0.0,
+   "bal_nc_ci": [
+    -2.1,
+    2.1
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "MiniMax",
+   "a": "core",
+   "b": "saved",
+   "worlds": 10,
+   "cur": -1.2,
+   "cur_ci": [
+    -3.8,
+    0.0
+   ],
+   "bal": 1.3,
+   "bal_ci": [
+    -1.3,
+    4.4
+   ],
+   "bal_nc": 1.3,
+   "bal_nc_ci": [
+    -1.3,
+    4.4
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "MiniMax",
+   "a": "extract",
+   "b": "facts",
+   "worlds": 9,
+   "cur": 2.7,
+   "cur_ci": [
+    -2.8,
+    8.3
+   ],
+   "bal": 2.8,
+   "bal_ci": [
+    -3.5,
+    8.3
+   ],
+   "bal_nc": 2.8,
+   "bal_nc_ci": [
+    -3.5,
+    8.3
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "MiniMax",
+   "a": "extract",
+   "b": "notesmd",
+   "worlds": 8,
+   "cur": 0.0,
+   "cur_ci": [
+    -4.8,
+    4.3
+   ],
+   "bal": 0.8,
+   "bal_ci": [
+    -5.5,
+    8.9
+   ],
+   "bal_nc": 0.8,
+   "bal_nc_ci": [
+    -5.5,
+    8.9
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "MiniMax",
+   "a": "extract",
+   "b": "saved",
+   "worlds": 10,
+   "cur": 0.0,
+   "cur_ci": [
+    -3.8,
+    3.4
+   ],
+   "bal": 1.3,
+   "bal_ci": [
+    -2.6,
+    5.0
+   ],
+   "bal_nc": 1.3,
+   "bal_nc_ci": [
+    -2.6,
+    5.0
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "MiniMax",
+   "a": "facts",
+   "b": "notesmd",
+   "worlds": 8,
+   "cur": -3.0,
+   "cur_ci": [
+    -9.2,
+    0.0
+   ],
+   "bal": -8.8,
+   "bal_ci": [
+    -23.8,
+    1.6
+   ],
+   "bal_nc": -8.0,
+   "bal_nc_ci": [
+    -21.3,
+    1.6
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "MiniMax",
+   "a": "facts",
+   "b": "saved",
+   "worlds": 10,
+   "cur": -2.4,
+   "cur_ci": [
+    -7.3,
+    0.0
+   ],
+   "bal": -5.7,
+   "bal_ci": [
+    -16.4,
+    1.9
+   ],
+   "bal_nc": -5.1,
+   "bal_nc_ci": [
+    -14.4,
+    1.9
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "MiniMax",
+   "a": "notesmd",
+   "b": "saved",
+   "worlds": 9,
+   "cur": 0.0,
+   "cur_ci": [
+    0.0,
+    0.0
+   ],
+   "bal": 1.4,
+   "bal_ci": [
+    -2.9,
+    5.6
+   ],
+   "bal_nc": 1.4,
+   "bal_nc_ci": [
+    -2.9,
+    5.6
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Super",
+   "a": "bullets",
+   "b": "core",
+   "worlds": 12,
+   "cur": 0.0,
+   "cur_ci": [
+    0.0,
+    0.0
+   ],
+   "bal": 0.0,
+   "bal_ci": [
+    0.0,
+    0.0
+   ],
+   "bal_nc": 0.0,
+   "bal_nc_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Super",
+   "a": "bullets",
+   "b": "extract",
+   "worlds": 12,
+   "cur": 2.1,
+   "cur_ci": [
+    0.0,
+    5.2
+   ],
+   "bal": 1.6,
+   "bal_ci": [
+    0.0,
+    3.9
+   ],
+   "bal_nc": 1.1,
+   "bal_nc_ci": [
+    0.0,
+    3.3
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Super",
+   "a": "bullets",
+   "b": "facts",
+   "worlds": 12,
+   "cur": 19.6,
+   "cur_ci": [
+    8.2,
+    33.7
+   ],
+   "bal": 88.8,
+   "bal_ci": [
+    71.7,
+    100.0
+   ],
+   "bal_nc": 47.3,
+   "bal_nc_ci": [
+    37.5,
+    54.9
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Super",
+   "a": "bullets",
+   "b": "notebook",
+   "worlds": 12,
+   "cur": 13.3,
+   "cur_ci": [
+    3.8,
+    27.6
+   ],
+   "bal": 23.4,
+   "bal_ci": [
+    6.4,
+    43.2
+   ],
+   "bal_nc": 14.9,
+   "bal_nc_ci": [
+    4.3,
+    27.2
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Super",
+   "a": "bullets",
+   "b": "notesmd",
+   "worlds": 12,
+   "cur": 6.2,
+   "cur_ci": [
+    2.0,
+    10.8
+   ],
+   "bal": 6.4,
+   "bal_ci": [
+    2.1,
+    11.5
+   ],
+   "bal_nc": 5.3,
+   "bal_nc_ci": [
+    1.1,
+    10.4
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Super",
+   "a": "bullets",
+   "b": "saved",
+   "worlds": 12,
+   "cur": 0.0,
+   "cur_ci": [
+    0.0,
+    0.0
+   ],
+   "bal": 0.0,
+   "bal_ci": [
+    0.0,
+    0.0
+   ],
+   "bal_nc": 0.0,
+   "bal_nc_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Super",
+   "a": "bullets",
+   "b": "summary",
+   "worlds": 12,
+   "cur": 27.0,
+   "cur_ci": [
+    11.1,
+    46.4
+   ],
+   "bal": 25.5,
+   "bal_ci": [
+    9.9,
+    44.1
+   ],
+   "bal_nc": 17.6,
+   "bal_nc_ci": [
+    7.2,
+    29.2
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Super",
+   "a": "core",
+   "b": "extract",
+   "worlds": 12,
+   "cur": 2.1,
+   "cur_ci": [
+    0.0,
+    5.3
+   ],
+   "bal": 1.6,
+   "bal_ci": [
+    0.0,
+    4.2
+   ],
+   "bal_nc": 1.1,
+   "bal_nc_ci": [
+    0.0,
+    3.2
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Super",
+   "a": "core",
+   "b": "facts",
+   "worlds": 12,
+   "cur": 19.6,
+   "cur_ci": [
+    8.6,
+    33.3
+   ],
+   "bal": 88.8,
+   "bal_ci": [
+    71.4,
+    100.0
+   ],
+   "bal_nc": 47.3,
+   "bal_nc_ci": [
+    37.8,
+    54.9
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Super",
+   "a": "core",
+   "b": "notebook",
+   "worlds": 12,
+   "cur": 13.3,
+   "cur_ci": [
+    3.7,
+    29.2
+   ],
+   "bal": 23.4,
+   "bal_ci": [
+    6.2,
+    44.7
+   ],
+   "bal_nc": 14.9,
+   "bal_nc_ci": [
+    4.2,
+    27.7
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Super",
+   "a": "core",
+   "b": "notesmd",
+   "worlds": 12,
+   "cur": 6.2,
+   "cur_ci": [
+    2.1,
+    10.6
+   ],
+   "bal": 6.4,
+   "bal_ci": [
+    1.6,
+    11.4
+   ],
+   "bal_nc": 5.3,
+   "bal_nc_ci": [
+    1.1,
+    10.4
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Super",
+   "a": "core",
+   "b": "saved",
+   "worlds": 12,
+   "cur": 0.0,
+   "cur_ci": [
+    0.0,
+    0.0
+   ],
+   "bal": 0.0,
+   "bal_ci": [
+    0.0,
+    0.0
+   ],
+   "bal_nc": 0.0,
+   "bal_nc_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Super",
+   "a": "core",
+   "b": "summary",
+   "worlds": 12,
+   "cur": 27.0,
+   "cur_ci": [
+    10.7,
+    47.0
+   ],
+   "bal": 25.5,
+   "bal_ci": [
+    9.9,
+    45.2
+   ],
+   "bal_nc": 17.6,
+   "bal_nc_ci": [
+    6.9,
+    29.2
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Super",
+   "a": "extract",
+   "b": "facts",
+   "worlds": 12,
+   "cur": 17.5,
+   "cur_ci": [
+    7.5,
+    29.9
+   ],
+   "bal": 87.2,
+   "bal_ci": [
+    69.3,
+    98.9
+   ],
+   "bal_nc": 46.3,
+   "bal_nc_ci": [
+    37.0,
+    52.7
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Super",
+   "a": "extract",
+   "b": "notebook",
+   "worlds": 12,
+   "cur": 11.2,
+   "cur_ci": [
+    0.6,
+    25.6
+   ],
+   "bal": 21.8,
+   "bal_ci": [
+    3.1,
+    42.7
+   ],
+   "bal_nc": 13.8,
+   "bal_nc_ci": [
+    2.1,
+    27.1
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Super",
+   "a": "extract",
+   "b": "notesmd",
+   "worlds": 12,
+   "cur": 4.1,
+   "cur_ci": [
+    -2.1,
+    9.8
+   ],
+   "bal": 4.8,
+   "bal_ci": [
+    -1.1,
+    10.9
+   ],
+   "bal_nc": 4.3,
+   "bal_nc_ci": [
+    -1.1,
+    9.9
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Super",
+   "a": "extract",
+   "b": "saved",
+   "worlds": 12,
+   "cur": -2.1,
+   "cur_ci": [
+    -5.3,
+    0.0
+   ],
+   "bal": -1.6,
+   "bal_ci": [
+    -3.8,
+    0.0
+   ],
+   "bal_nc": -1.1,
+   "bal_nc_ci": [
+    -3.2,
+    0.0
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Super",
+   "a": "extract",
+   "b": "summary",
+   "worlds": 12,
+   "cur": 24.9,
+   "cur_ci": [
+    7.7,
+    44.0
+   ],
+   "bal": 23.9,
+   "bal_ci": [
+    7.4,
+    42.2
+   ],
+   "bal_nc": 16.5,
+   "bal_nc_ci": [
+    5.9,
+    27.7
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Super",
+   "a": "facts",
+   "b": "notebook",
+   "worlds": 12,
+   "cur": -6.3,
+   "cur_ci": [
+    -23.2,
+    13.3
+   ],
+   "bal": -65.4,
+   "bal_ci": [
+    -92.0,
+    -32.8
+   ],
+   "bal_nc": -32.4,
+   "bal_nc_ci": [
+    -50.0,
+    -11.5
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Super",
+   "a": "facts",
+   "b": "notesmd",
+   "worlds": 12,
+   "cur": -13.4,
+   "cur_ci": [
+    -28.5,
+    -0.7
+   ],
+   "bal": -82.4,
+   "bal_ci": [
+    -94.0,
+    -66.3
+   ],
+   "bal_nc": -42.0,
+   "bal_nc_ci": [
+    -51.1,
+    -32.3
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Super",
+   "a": "facts",
+   "b": "saved",
+   "worlds": 12,
+   "cur": -19.6,
+   "cur_ci": [
+    -33.7,
+    -7.9
+   ],
+   "bal": -88.8,
+   "bal_ci": [
+    -100.0,
+    -70.7
+   ],
+   "bal_nc": -47.3,
+   "bal_nc_ci": [
+    -54.3,
+    -37.0
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Super",
+   "a": "facts",
+   "b": "summary",
+   "worlds": 12,
+   "cur": 7.4,
+   "cur_ci": [
+    -12.5,
+    27.7
+   ],
+   "bal": -63.3,
+   "bal_ci": [
+    -85.9,
+    -38.0
+   ],
+   "bal_nc": -29.8,
+   "bal_nc_ci": [
+    -43.8,
+    -13.3
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Super",
+   "a": "notebook",
+   "b": "notesmd",
+   "worlds": 12,
+   "cur": -7.1,
+   "cur_ci": [
+    -21.9,
+    3.5
+   ],
+   "bal": -17.0,
+   "bal_ci": [
+    -37.2,
+    0.5
+   ],
+   "bal_nc": -9.6,
+   "bal_nc_ci": [
+    -22.3,
+    0.5
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Super",
+   "a": "notebook",
+   "b": "saved",
+   "worlds": 12,
+   "cur": -13.3,
+   "cur_ci": [
+    -27.6,
+    -3.8
+   ],
+   "bal": -23.4,
+   "bal_ci": [
+    -43.6,
+    -6.4
+   ],
+   "bal_nc": -14.9,
+   "bal_nc_ci": [
+    -27.2,
+    -4.3
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Super",
+   "a": "notebook",
+   "b": "summary",
+   "worlds": 12,
+   "cur": 13.7,
+   "cur_ci": [
+    -10.5,
+    37.9
+   ],
+   "bal": 2.1,
+   "bal_ci": [
+    -24.5,
+    30.9
+   ],
+   "bal_nc": 2.7,
+   "bal_nc_ci": [
+    -12.2,
+    18.2
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Super",
+   "a": "notesmd",
+   "b": "saved",
+   "worlds": 12,
+   "cur": -6.2,
+   "cur_ci": [
+    -10.8,
+    -2.1
+   ],
+   "bal": -6.4,
+   "bal_ci": [
+    -11.5,
+    -1.6
+   ],
+   "bal_nc": -5.3,
+   "bal_nc_ci": [
+    -10.1,
+    -0.6
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Super",
+   "a": "notesmd",
+   "b": "summary",
+   "worlds": 12,
+   "cur": 20.8,
+   "cur_ci": [
+    4.9,
+    40.3
+   ],
+   "bal": 19.1,
+   "bal_ci": [
+    2.6,
+    38.8
+   ],
+   "bal_nc": 12.2,
+   "bal_nc_ci": [
+    0.0,
+    24.5
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Super",
+   "a": "saved",
+   "b": "summary",
+   "worlds": 12,
+   "cur": 27.0,
+   "cur_ci": [
+    10.1,
+    45.9
+   ],
+   "bal": 25.5,
+   "bal_ci": [
+    9.8,
+    43.8
+   ],
+   "bal_nc": 17.6,
+   "bal_nc_ci": [
+    6.8,
+    29.4
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Ultra",
+   "a": "bullets",
+   "b": "core",
+   "worlds": 12,
+   "cur": -0.5,
+   "cur_ci": [
+    -4.4,
+    3.9
+   ],
+   "bal": -1.1,
+   "bal_ci": [
+    -4.3,
+    1.6
+   ],
+   "bal_nc": -0.5,
+   "bal_nc_ci": [
+    -3.6,
+    2.1
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Ultra",
+   "a": "bullets",
+   "b": "extract",
+   "worlds": 12,
+   "cur": 1.0,
+   "cur_ci": [
+    -2.2,
+    4.4
+   ],
+   "bal": 2.1,
+   "bal_ci": [
+    -1.6,
+    6.2
+   ],
+   "bal_nc": 2.7,
+   "bal_nc_ci": [
+    -0.5,
+    6.5
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Ultra",
+   "a": "bullets",
+   "b": "facts",
+   "worlds": 12,
+   "cur": 12.8,
+   "cur_ci": [
+    2.4,
+    25.0
+   ],
+   "bal": 50.0,
+   "bal_ci": [
+    23.9,
+    76.1
+   ],
+   "bal_nc": 24.5,
+   "bal_nc_ci": [
+    11.4,
+    37.5
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Ultra",
+   "a": "bullets",
+   "b": "notebook",
+   "worlds": 12,
+   "cur": 3.3,
+   "cur_ci": [
+    -3.0,
+    9.7
+   ],
+   "bal": 21.3,
+   "bal_ci": [
+    4.3,
+    40.4
+   ],
+   "bal_nc": 10.1,
+   "bal_nc_ci": [
+    0.5,
+    21.0
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Ultra",
+   "a": "bullets",
+   "b": "notesmd",
+   "worlds": 12,
+   "cur": 54.6,
+   "cur_ci": [
+    28.7,
+    81.3
+   ],
+   "bal": 59.0,
+   "bal_ci": [
+    35.1,
+    83.3
+   ],
+   "bal_nc": 43.6,
+   "bal_nc_ci": [
+    25.5,
+    62.5
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Ultra",
+   "a": "bullets",
+   "b": "saved",
+   "worlds": 12,
+   "cur": -1.0,
+   "cur_ci": [
+    -4.3,
+    2.2
+   ],
+   "bal": -1.1,
+   "bal_ci": [
+    -4.3,
+    2.6
+   ],
+   "bal_nc": -0.5,
+   "bal_nc_ci": [
+    -3.7,
+    2.7
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Ultra",
+   "a": "bullets",
+   "b": "summary",
+   "worlds": 12,
+   "cur": -1.1,
+   "cur_ci": [
+    -3.2,
+    0.0
+   ],
+   "bal": -0.5,
+   "bal_ci": [
+    -2.2,
+    1.1
+   ],
+   "bal_nc": 0.0,
+   "bal_nc_ci": [
+    -1.6,
+    1.6
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Ultra",
+   "a": "core",
+   "b": "extract",
+   "worlds": 12,
+   "cur": 1.5,
+   "cur_ci": [
+    -3.4,
+    6.0
+   ],
+   "bal": 3.2,
+   "bal_ci": [
+    -0.5,
+    7.4
+   ],
+   "bal_nc": 3.2,
+   "bal_nc_ci": [
+    -0.5,
+    7.4
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Ultra",
+   "a": "core",
+   "b": "facts",
+   "worlds": 12,
+   "cur": 13.2,
+   "cur_ci": [
+    2.2,
+    24.8
+   ],
+   "bal": 51.1,
+   "bal_ci": [
+    24.5,
+    76.6
+   ],
+   "bal_nc": 25.0,
+   "bal_nc_ci": [
+    11.7,
+    37.5
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Ultra",
+   "a": "core",
+   "b": "notebook",
+   "worlds": 12,
+   "cur": 3.7,
+   "cur_ci": [
+    -3.1,
+    10.4
+   ],
+   "bal": 22.3,
+   "bal_ci": [
+    4.9,
+    40.6
+   ],
+   "bal_nc": 10.6,
+   "bal_nc_ci": [
+    1.6,
+    20.8
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Ultra",
+   "a": "core",
+   "b": "notesmd",
+   "worlds": 12,
+   "cur": 55.1,
+   "cur_ci": [
+    31.1,
+    78.0
+   ],
+   "bal": 60.1,
+   "bal_ci": [
+    36.7,
+    81.4
+   ],
+   "bal_nc": 44.1,
+   "bal_nc_ci": [
+    26.6,
+    60.1
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Ultra",
+   "a": "core",
+   "b": "saved",
+   "worlds": 12,
+   "cur": -0.6,
+   "cur_ci": [
+    -4.8,
+    3.0
+   ],
+   "bal": 0.0,
+   "bal_ci": [
+    -2.2,
+    2.7
+   ],
+   "bal_nc": 0.0,
+   "bal_nc_ci": [
+    -2.2,
+    2.7
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Ultra",
+   "a": "core",
+   "b": "summary",
+   "worlds": 12,
+   "cur": -0.7,
+   "cur_ci": [
+    -4.8,
+    2.8
+   ],
+   "bal": 0.5,
+   "bal_ci": [
+    -1.6,
+    3.2
+   ],
+   "bal_nc": 0.5,
+   "bal_nc_ci": [
+    -1.6,
+    3.2
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Ultra",
+   "a": "extract",
+   "b": "facts",
+   "worlds": 12,
+   "cur": 11.7,
+   "cur_ci": [
+    1.7,
+    24.2
+   ],
+   "bal": 47.9,
+   "bal_ci": [
+    21.8,
+    73.4
+   ],
+   "bal_nc": 21.8,
+   "bal_nc_ci": [
+    8.5,
+    34.2
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Ultra",
+   "a": "extract",
+   "b": "notebook",
+   "worlds": 12,
+   "cur": 2.2,
+   "cur_ci": [
+    -4.0,
+    9.3
+   ],
+   "bal": 19.1,
+   "bal_ci": [
+    3.3,
+    36.5
+   ],
+   "bal_nc": 7.4,
+   "bal_nc_ci": [
+    -0.5,
+    16.0
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Ultra",
+   "a": "extract",
+   "b": "notesmd",
+   "worlds": 12,
+   "cur": 53.6,
+   "cur_ci": [
+    29.9,
+    79.6
+   ],
+   "bal": 56.9,
+   "bal_ci": [
+    34.8,
+    80.7
+   ],
+   "bal_nc": 41.0,
+   "bal_nc_ci": [
+    24.5,
+    59.6
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Ultra",
+   "a": "extract",
+   "b": "saved",
+   "worlds": 12,
+   "cur": -2.1,
+   "cur_ci": [
+    -5.2,
+    0.0
+   ],
+   "bal": -3.2,
+   "bal_ci": [
+    -6.9,
+    -0.5
+   ],
+   "bal_nc": -3.2,
+   "bal_nc_ci": [
+    -6.9,
+    -0.5
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Ultra",
+   "a": "extract",
+   "b": "summary",
+   "worlds": 12,
+   "cur": -2.2,
+   "cur_ci": [
+    -5.2,
+    0.0
+   ],
+   "bal": -2.7,
+   "bal_ci": [
+    -6.8,
+    0.0
+   ],
+   "bal_nc": -2.7,
+   "bal_nc_ci": [
+    -6.8,
+    0.0
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Ultra",
+   "a": "facts",
+   "b": "notebook",
+   "worlds": 12,
+   "cur": -9.5,
+   "cur_ci": [
+    -22.6,
+    1.2
+   ],
+   "bal": -28.7,
+   "bal_ci": [
+    -62.8,
+    5.9
+   ],
+   "bal_nc": -14.4,
+   "bal_nc_ci": [
+    -32.4,
+    4.8
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Ultra",
+   "a": "facts",
+   "b": "notesmd",
+   "worlds": 12,
+   "cur": 41.9,
+   "cur_ci": [
+    19.2,
+    66.0
+   ],
+   "bal": 9.0,
+   "bal_ci": [
+    -26.0,
+    43.1
+   ],
+   "bal_nc": 19.1,
+   "bal_nc_ci": [
+    -2.1,
+    38.1
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Ultra",
+   "a": "facts",
+   "b": "saved",
+   "worlds": 12,
+   "cur": -13.8,
+   "cur_ci": [
+    -26.3,
+    -3.9
+   ],
+   "bal": -51.1,
+   "bal_ci": [
+    -75.6,
+    -25.0
+   ],
+   "bal_nc": -25.0,
+   "bal_nc_ci": [
+    -37.0,
+    -12.8
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Ultra",
+   "a": "facts",
+   "b": "summary",
+   "worlds": 12,
+   "cur": -13.9,
+   "cur_ci": [
+    -25.5,
+    -4.0
+   ],
+   "bal": -50.5,
+   "bal_ci": [
+    -75.5,
+    -24.5
+   ],
+   "bal_nc": -24.5,
+   "bal_nc_ci": [
+    -36.5,
+    -12.0
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Ultra",
+   "a": "notebook",
+   "b": "notesmd",
+   "worlds": 12,
+   "cur": 51.4,
+   "cur_ci": [
+    29.8,
+    73.7
+   ],
+   "bal": 37.8,
+   "bal_ci": [
+    12.5,
+    63.6
+   ],
+   "bal_nc": 33.5,
+   "bal_nc_ci": [
+    16.1,
+    51.7
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Ultra",
+   "a": "notebook",
+   "b": "saved",
+   "worlds": 12,
+   "cur": -4.3,
+   "cur_ci": [
+    -10.6,
+    1.1
+   ],
+   "bal": -22.3,
+   "bal_ci": [
+    -40.8,
+    -6.9
+   ],
+   "bal_nc": -10.6,
+   "bal_nc_ci": [
+    -20.7,
+    -2.3
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Ultra",
+   "a": "notebook",
+   "b": "summary",
+   "worlds": 12,
+   "cur": -4.4,
+   "cur_ci": [
+    -10.6,
+    1.2
+   ],
+   "bal": -21.8,
+   "bal_ci": [
+    -41.5,
+    -3.8
+   ],
+   "bal_nc": -10.1,
+   "bal_nc_ci": [
+    -21.2,
+    -0.5
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Ultra",
+   "a": "notesmd",
+   "b": "saved",
+   "worlds": 12,
+   "cur": -55.7,
+   "cur_ci": [
+    -80.6,
+    -30.9
+   ],
+   "bal": -60.1,
+   "bal_ci": [
+    -83.9,
+    -35.4
+   ],
+   "bal_nc": -44.1,
+   "bal_nc_ci": [
+    -63.0,
+    -26.0
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Ultra",
+   "a": "notesmd",
+   "b": "summary",
+   "worlds": 12,
+   "cur": -55.8,
+   "cur_ci": [
+    -80.1,
+    -30.8
+   ],
+   "bal": -59.6,
+   "bal_ci": [
+    -81.8,
+    -35.6
+   ],
+   "bal_nc": -43.6,
+   "bal_nc_ci": [
+    -60.6,
+    -26.1
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Ultra",
+   "a": "saved",
+   "b": "summary",
+   "worlds": 12,
+   "cur": -0.1,
+   "cur_ci": [
+    -3.1,
+    2.9
+   ],
+   "bal": 0.5,
+   "bal_ci": [
+    -2.7,
+    3.6
+   ],
+   "bal_nc": 0.5,
+   "bal_nc_ci": [
+    -2.7,
+    3.6
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "MiniMax",
+   "a": "bullets",
+   "b": "core",
+   "worlds": 12,
+   "cur": 0.0,
+   "cur_ci": [
+    -2.7,
+    2.2
+   ],
+   "bal": 0.0,
+   "bal_ci": [
+    0.0,
+    0.0
+   ],
+   "bal_nc": 0.0,
+   "bal_nc_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "MiniMax",
+   "a": "bullets",
+   "b": "extract",
+   "worlds": 12,
+   "cur": -1.0,
+   "cur_ci": [
+    -3.2,
+    0.0
+   ],
+   "bal": 1.1,
+   "bal_ci": [
+    0.0,
+    3.3
+   ],
+   "bal_nc": 1.1,
+   "bal_nc_ci": [
+    0.0,
+    3.3
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "MiniMax",
+   "a": "bullets",
+   "b": "facts",
+   "worlds": 12,
+   "cur": 22.7,
+   "cur_ci": [
+    6.0,
+    41.1
+   ],
+   "bal": 16.0,
+   "bal_ci": [
+    5.2,
+    28.8
+   ],
+   "bal_nc": 14.9,
+   "bal_nc_ci": [
+    4.9,
+    26.0
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "MiniMax",
+   "a": "bullets",
+   "b": "notebook",
+   "worlds": 12,
+   "cur": -1.0,
+   "cur_ci": [
+    -3.2,
+    0.0
+   ],
+   "bal": 0.5,
+   "bal_ci": [
+    0.0,
+    1.6
+   ],
+   "bal_nc": 0.5,
+   "bal_nc_ci": [
+    0.0,
+    1.6
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "MiniMax",
+   "a": "bullets",
+   "b": "notesmd",
+   "worlds": 11,
+   "cur": 0.0,
+   "cur_ci": [
+    -3.2,
+    3.3
+   ],
+   "bal": 0.6,
+   "bal_ci": [
+    0.0,
+    1.7
+   ],
+   "bal_nc": 0.6,
+   "bal_nc_ci": [
+    0.0,
+    1.7
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "MiniMax",
+   "a": "bullets",
+   "b": "saved",
+   "worlds": 12,
+   "cur": 0.0,
+   "cur_ci": [
+    -3.1,
+    3.0
+   ],
+   "bal": 0.0,
+   "bal_ci": [
+    0.0,
+    0.0
+   ],
+   "bal_nc": 0.0,
+   "bal_nc_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "MiniMax",
+   "a": "bullets",
+   "b": "summary",
+   "worlds": 12,
+   "cur": 16.3,
+   "cur_ci": [
+    0.5,
+    36.3
+   ],
+   "bal": 10.1,
+   "bal_ci": [
+    1.1,
+    22.3
+   ],
+   "bal_nc": 10.1,
+   "bal_nc_ci": [
+    1.1,
+    22.3
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "MiniMax",
+   "a": "core",
+   "b": "extract",
+   "worlds": 12,
+   "cur": -1.1,
+   "cur_ci": [
+    -2.6,
+    0.0
+   ],
+   "bal": 1.1,
+   "bal_ci": [
+    0.0,
+    3.3
+   ],
+   "bal_nc": 1.1,
+   "bal_nc_ci": [
+    0.0,
+    3.3
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "MiniMax",
+   "a": "core",
+   "b": "facts",
+   "worlds": 12,
+   "cur": 22.7,
+   "cur_ci": [
+    6.2,
+    41.1
+   ],
+   "bal": 16.0,
+   "bal_ci": [
+    5.1,
+    28.3
+   ],
+   "bal_nc": 14.9,
+   "bal_nc_ci": [
+    5.0,
+    26.0
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "MiniMax",
+   "a": "core",
+   "b": "notebook",
+   "worlds": 12,
+   "cur": -1.1,
+   "cur_ci": [
+    -2.6,
+    0.0
+   ],
+   "bal": 0.5,
+   "bal_ci": [
+    0.0,
+    1.6
+   ],
+   "bal_nc": 0.5,
+   "bal_nc_ci": [
+    0.0,
+    1.6
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "MiniMax",
+   "a": "core",
+   "b": "notesmd",
+   "worlds": 11,
+   "cur": -0.1,
+   "cur_ci": [
+    -1.7,
+    1.6
+   ],
+   "bal": 0.6,
+   "bal_ci": [
+    0.0,
+    1.7
+   ],
+   "bal_nc": 0.6,
+   "bal_nc_ci": [
+    0.0,
+    1.7
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "MiniMax",
+   "a": "core",
+   "b": "saved",
+   "worlds": 12,
+   "cur": -0.0,
+   "cur_ci": [
+    -2.2,
+    2.6
+   ],
+   "bal": 0.0,
+   "bal_ci": [
+    0.0,
+    0.0
+   ],
+   "bal_nc": 0.0,
+   "bal_nc_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "MiniMax",
+   "a": "core",
+   "b": "summary",
+   "worlds": 12,
+   "cur": 16.3,
+   "cur_ci": [
+    0.2,
+    37.0
+   ],
+   "bal": 10.1,
+   "bal_ci": [
+    0.6,
+    22.9
+   ],
+   "bal_nc": 10.1,
+   "bal_nc_ci": [
+    0.6,
+    22.9
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "MiniMax",
+   "a": "extract",
+   "b": "facts",
+   "worlds": 12,
+   "cur": 23.7,
+   "cur_ci": [
+    8.7,
+    42.3
+   ],
+   "bal": 14.9,
+   "bal_ci": [
+    3.7,
+    27.6
+   ],
+   "bal_nc": 13.8,
+   "bal_nc_ci": [
+    3.7,
+    25.0
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "MiniMax",
+   "a": "extract",
+   "b": "notebook",
+   "worlds": 12,
+   "cur": 0.0,
+   "cur_ci": [
+    0.0,
+    0.0
+   ],
+   "bal": -0.5,
+   "bal_ci": [
+    -3.2,
+    1.6
+   ],
+   "bal_nc": -0.5,
+   "bal_nc_ci": [
+    -3.2,
+    1.6
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "MiniMax",
+   "a": "extract",
+   "b": "notesmd",
+   "worlds": 11,
+   "cur": 1.1,
+   "cur_ci": [
+    0.0,
+    3.5
+   ],
+   "bal": -0.6,
+   "bal_ci": [
+    -3.5,
+    1.7
+   ],
+   "bal_nc": -0.6,
+   "bal_nc_ci": [
+    -3.5,
+    1.7
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "MiniMax",
+   "a": "extract",
+   "b": "saved",
+   "worlds": 12,
+   "cur": 1.0,
+   "cur_ci": [
+    0.0,
+    3.2
+   ],
+   "bal": -1.1,
+   "bal_ci": [
+    -3.3,
+    0.0
+   ],
+   "bal_nc": -1.1,
+   "bal_nc_ci": [
+    -3.3,
+    0.0
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "MiniMax",
+   "a": "extract",
+   "b": "summary",
+   "worlds": 12,
+   "cur": 17.4,
+   "cur_ci": [
+    1.7,
+    37.3
+   ],
+   "bal": 9.0,
+   "bal_ci": [
+    1.0,
+    19.6
+   ],
+   "bal_nc": 9.0,
+   "bal_nc_ci": [
+    1.0,
+    19.6
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "MiniMax",
+   "a": "facts",
+   "b": "notebook",
+   "worlds": 12,
+   "cur": -23.7,
+   "cur_ci": [
+    -42.0,
+    -7.3
+   ],
+   "bal": -15.4,
+   "bal_ci": [
+    -27.6,
+    -4.4
+   ],
+   "bal_nc": -14.4,
+   "bal_nc_ci": [
+    -25.0,
+    -4.4
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "MiniMax",
+   "a": "facts",
+   "b": "notesmd",
+   "worlds": 11,
+   "cur": -21.1,
+   "cur_ci": [
+    -40.2,
+    -2.8
+   ],
+   "bal": -15.1,
+   "bal_ci": [
+    -28.4,
+    -2.9
+   ],
+   "bal_nc": -14.0,
+   "bal_nc_ci": [
+    -25.0,
+    -2.9
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "MiniMax",
+   "a": "facts",
+   "b": "saved",
+   "worlds": 12,
+   "cur": -22.7,
+   "cur_ci": [
+    -41.2,
+    -6.7
+   ],
+   "bal": -16.0,
+   "bal_ci": [
+    -28.7,
+    -5.0
+   ],
+   "bal_nc": -14.9,
+   "bal_nc_ci": [
+    -26.0,
+    -5.0
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "MiniMax",
+   "a": "facts",
+   "b": "summary",
+   "worlds": 12,
+   "cur": -6.4,
+   "cur_ci": [
+    -32.8,
+    19.5
+   ],
+   "bal": -5.9,
+   "bal_ci": [
+    -22.9,
+    11.7
+   ],
+   "bal_nc": -4.8,
+   "bal_nc_ci": [
+    -20.3,
+    11.7
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "MiniMax",
+   "a": "notebook",
+   "b": "notesmd",
+   "worlds": 11,
+   "cur": 1.1,
+   "cur_ci": [
+    0.0,
+    3.5
+   ],
+   "bal": 0.0,
+   "bal_ci": [
+    -1.7,
+    1.7
+   ],
+   "bal_nc": 0.0,
+   "bal_nc_ci": [
+    -1.7,
+    1.7
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "MiniMax",
+   "a": "notebook",
+   "b": "saved",
+   "worlds": 12,
+   "cur": 1.0,
+   "cur_ci": [
+    0.0,
+    3.2
+   ],
+   "bal": -0.5,
+   "bal_ci": [
+    -1.6,
+    0.0
+   ],
+   "bal_nc": -0.5,
+   "bal_nc_ci": [
+    -1.6,
+    0.0
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "MiniMax",
+   "a": "notebook",
+   "b": "summary",
+   "worlds": 12,
+   "cur": 17.4,
+   "cur_ci": [
+    1.7,
+    37.2
+   ],
+   "bal": 9.6,
+   "bal_ci": [
+    0.0,
+    22.3
+   ],
+   "bal_nc": 9.6,
+   "bal_nc_ci": [
+    0.0,
+    22.3
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "MiniMax",
+   "a": "notesmd",
+   "b": "saved",
+   "worlds": 11,
+   "cur": 0.0,
+   "cur_ci": [
+    -3.4,
+    3.4
+   ],
+   "bal": -0.6,
+   "bal_ci": [
+    -1.7,
+    0.0
+   ],
+   "bal_nc": -0.6,
+   "bal_nc_ci": [
+    -1.7,
+    0.0
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "MiniMax",
+   "a": "notesmd",
+   "b": "summary",
+   "worlds": 11,
+   "cur": 12.4,
+   "cur_ci": [
+    -1.5,
+    34.2
+   ],
+   "bal": 7.0,
+   "bal_ci": [
+    -0.6,
+    19.9
+   ],
+   "bal_nc": 7.0,
+   "bal_nc_ci": [
+    -0.6,
+    19.9
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "MiniMax",
+   "a": "saved",
+   "b": "summary",
+   "worlds": 12,
+   "cur": 16.3,
+   "cur_ci": [
+    1.5,
+    36.3
+   ],
+   "bal": 10.1,
+   "bal_ci": [
+    1.1,
+    22.4
+   ],
+   "bal_nc": 10.1,
+   "bal_nc_ci": [
+    1.1,
+    22.4
+   ]
+  }
+ ],
+ "real": {
+  "4000|full|Super": {
+   "worlds": 6,
+   "cur": 100.0,
+   "bal": 100.0,
+   "bal_nc": 100.0,
+   "und": 0.0,
+   "wrong": 0.0,
+   "n": 60
+  },
+  "4000|rag|Super": {
+   "worlds": 6,
+   "cur": 80.8,
+   "bal": 68.3,
+   "bal_nc": 68.3,
+   "und": 0.0,
+   "wrong": 31.7,
+   "n": 60
+  },
+  "4000|summary|Super": {
+   "worlds": 6,
+   "cur": 100.0,
+   "bal": 100.0,
+   "bal_nc": 100.0,
+   "und": 0.0,
+   "wrong": 0.0,
+   "n": 60
+  },
+  "4000|facts|Super": {
+   "worlds": 6,
+   "cur": 90.4,
+   "bal": 53.3,
+   "bal_nc": 78.3,
+   "und": 43.3,
+   "wrong": 3.3,
+   "n": 60
+  },
+  "4000|verdict|Super": {
+   "worlds": 6,
+   "cur": 84.6,
+   "bal": 16.7,
+   "bal_nc": 60.0,
+   "und": 76.7,
+   "wrong": 6.7,
+   "n": 60
+  },
+  "4000|ledger|Super": {
+   "worlds": 6,
+   "cur": 100.0,
+   "bal": 100.0,
+   "bal_nc": 100.0,
+   "und": 0.0,
+   "wrong": 0.0,
+   "n": 60
+  },
+  "4000|oracle|Super": {
+   "worlds": 6,
+   "cur": 100.0,
+   "bal": 100.0,
+   "bal_nc": 100.0,
+   "und": 0.0,
+   "wrong": 0.0,
+   "n": 60
+  },
+  "4000|none|Super": {
+   "worlds": 6,
+   "cur": 0.0,
+   "bal": 33.3,
+   "bal_nc": 60.0,
+   "und": 35.0,
+   "wrong": 31.7,
+   "n": 60
+  },
+  "4000|full|Ultra": {
+   "worlds": 6,
+   "cur": 100.0,
+   "bal": 100.0,
+   "bal_nc": 100.0,
+   "und": 0.0,
+   "wrong": 0.0,
+   "n": 60
+  },
+  "4000|rag|Ultra": {
+   "worlds": 6,
+   "cur": 82.7,
+   "bal": 70.0,
+   "bal_nc": 70.0,
+   "und": 0.0,
+   "wrong": 30.0,
+   "n": 60
+  },
+  "4000|summary|Ultra": {
+   "worlds": 6,
+   "cur": 94.2,
+   "bal": 95.0,
+   "bal_nc": 95.0,
+   "und": 1.7,
+   "wrong": 3.3,
+   "n": 60
+  },
+  "4000|facts|Ultra": {
+   "worlds": 6,
+   "cur": 59.6,
+   "bal": 66.7,
+   "bal_nc": 78.3,
+   "und": 26.7,
+   "wrong": 6.7,
+   "n": 60
+  },
+  "4000|verdict|Ultra": {
+   "worlds": 6,
+   "cur": 86.5,
+   "bal": 1.7,
+   "bal_nc": 50.0,
+   "und": 96.7,
+   "wrong": 1.7,
+   "n": 60
+  },
+  "4000|ledger|Ultra": {
+   "worlds": 6,
+   "cur": 100.0,
+   "bal": 100.0,
+   "bal_nc": 100.0,
+   "und": 0.0,
+   "wrong": 0.0,
+   "n": 60
+  },
+  "4000|oracle|Ultra": {
+   "worlds": 6,
+   "cur": 100.0,
+   "bal": 100.0,
+   "bal_nc": 100.0,
+   "und": 0.0,
+   "wrong": 0.0,
+   "n": 60
+  },
+  "4000|none|Ultra": {
+   "worlds": 6,
+   "cur": 0.0,
+   "bal": 16.7,
+   "bal_nc": 50.0,
+   "und": 61.7,
+   "wrong": 21.7,
+   "n": 60
+  },
+  "4000|full|MiniMax": {
+   "worlds": 6,
+   "cur": 100.0,
+   "bal": 100.0,
+   "bal_nc": 100.0,
+   "und": 0.0,
+   "wrong": 0.0,
+   "n": 60
+  },
+  "4000|rag|MiniMax": {
+   "worlds": 6,
+   "cur": 82.7,
+   "bal": 68.3,
+   "bal_nc": 68.3,
+   "und": 0.0,
+   "wrong": 31.7,
+   "n": 60
+  },
+  "4000|summary|MiniMax": {
+   "worlds": 6,
+   "cur": 86.5,
+   "bal": 90.0,
+   "bal_nc": 90.0,
+   "und": 0.0,
+   "wrong": 10.0,
+   "n": 60
+  },
+  "4000|facts|MiniMax": {
+   "worlds": 6,
+   "cur": 100.0,
+   "bal": 98.3,
+   "bal_nc": 98.3,
+   "und": 0.0,
+   "wrong": 1.7,
+   "n": 60
+  },
+  "4000|verdict|MiniMax": {
+   "worlds": 6,
+   "cur": 82.7,
+   "bal": 40.0,
+   "bal_nc": 58.3,
+   "und": 25.0,
+   "wrong": 35.0,
+   "n": 60
+  },
+  "4000|ledger|MiniMax": {
+   "worlds": 6,
+   "cur": 100.0,
+   "bal": 90.0,
+   "bal_nc": 90.0,
+   "und": 0.0,
+   "wrong": 10.0,
+   "n": 60
+  },
+  "4000|oracle|MiniMax": {
+   "worlds": 6,
+   "cur": 100.0,
+   "bal": 100.0,
+   "bal_nc": 100.0,
+   "und": 0.0,
+   "wrong": 0.0,
+   "n": 60
+  },
+  "4000|none|MiniMax": {
+   "worlds": 6,
+   "cur": 11.5,
+   "bal": 36.7,
+   "bal_nc": 36.7,
+   "und": 1.7,
+   "wrong": 61.7,
+   "n": 60
+  },
+  "1000|full|Super": {
+   "worlds": 4,
+   "cur": 100.0,
+   "bal": 100.0,
+   "bal_nc": 100.0,
+   "und": 0.0,
+   "wrong": 0.0,
+   "n": 40
+  },
+  "1000|rag|Super": {
+   "worlds": 4,
+   "cur": 91.7,
+   "bal": 77.5,
+   "bal_nc": 77.5,
+   "und": 0.0,
+   "wrong": 22.5,
+   "n": 40
+  },
+  "1000|summary|Super": {
+   "worlds": 4,
+   "cur": 94.4,
+   "bal": 100.0,
+   "bal_nc": 100.0,
+   "und": 0.0,
+   "wrong": 0.0,
+   "n": 40
+  },
+  "1000|facts|Super": {
+   "worlds": 4,
+   "cur": 100.0,
+   "bal": 85.0,
+   "bal_nc": 95.0,
+   "und": 15.0,
+   "wrong": 0.0,
+   "n": 40
+  },
+  "1000|verdict|Super": {
+   "worlds": 4,
+   "cur": 94.4,
+   "bal": 30.0,
+   "bal_nc": 75.0,
+   "und": 65.0,
+   "wrong": 5.0,
+   "n": 40
+  },
+  "1000|ledger|Super": {
+   "worlds": 4,
+   "cur": 100.0,
+   "bal": 100.0,
+   "bal_nc": 100.0,
+   "und": 0.0,
+   "wrong": 0.0,
+   "n": 40
+  },
+  "1000|oracle|Super": {
+   "worlds": 4,
+   "cur": 100.0,
+   "bal": 100.0,
+   "bal_nc": 100.0,
+   "und": 0.0,
+   "wrong": 0.0,
+   "n": 40
+  },
+  "1000|none|Super": {
+   "worlds": 4,
+   "cur": 0.0,
+   "bal": 37.5,
+   "bal_nc": 50.0,
+   "und": 20.0,
+   "wrong": 42.5,
+   "n": 40
+  },
+  "1000|full|Ultra": {
+   "worlds": 4,
+   "cur": 100.0,
+   "bal": 100.0,
+   "bal_nc": 100.0,
+   "und": 0.0,
+   "wrong": 0.0,
+   "n": 40
+  },
+  "1000|rag|Ultra": {
+   "worlds": 4,
+   "cur": 91.7,
+   "bal": 77.5,
+   "bal_nc": 77.5,
+   "und": 0.0,
+   "wrong": 22.5,
+   "n": 40
+  },
+  "1000|summary|Ultra": {
+   "worlds": 4,
+   "cur": 61.1,
+   "bal": 62.5,
+   "bal_nc": 85.0,
+   "und": 30.0,
+   "wrong": 7.5,
+   "n": 40
+  },
+  "1000|facts|Ultra": {
+   "worlds": 4,
+   "cur": 27.8,
+   "bal": 30.0,
+   "bal_nc": 52.5,
+   "und": 47.5,
+   "wrong": 22.5,
+   "n": 40
+  },
+  "1000|verdict|Ultra": {
+   "worlds": 4,
+   "cur": 80.6,
+   "bal": 7.5,
+   "bal_nc": 57.5,
+   "und": 92.5,
+   "wrong": 0.0,
+   "n": 40
+  },
+  "1000|ledger|Ultra": {
+   "worlds": 4,
+   "cur": 100.0,
+   "bal": 100.0,
+   "bal_nc": 100.0,
+   "und": 0.0,
+   "wrong": 0.0,
+   "n": 40
+  },
+  "1000|oracle|Ultra": {
+   "worlds": 4,
+   "cur": 100.0,
+   "bal": 100.0,
+   "bal_nc": 100.0,
+   "und": 0.0,
+   "wrong": 0.0,
+   "n": 40
+  },
+  "1000|none|Ultra": {
+   "worlds": 4,
+   "cur": 0.0,
+   "bal": 15.0,
+   "bal_nc": 52.5,
+   "und": 67.5,
+   "wrong": 17.5,
+   "n": 40
+  },
+  "1000|full|MiniMax": {
+   "worlds": 4,
+   "cur": 100.0,
+   "bal": 100.0,
+   "bal_nc": 100.0,
+   "und": 0.0,
+   "wrong": 0.0,
+   "n": 40
+  },
+  "1000|rag|MiniMax": {
+   "worlds": 4,
+   "cur": 91.7,
+   "bal": 80.0,
+   "bal_nc": 80.0,
+   "und": 0.0,
+   "wrong": 20.0,
+   "n": 40
+  },
+  "1000|summary|MiniMax": {
+   "worlds": 4,
+   "cur": 91.7,
+   "bal": 97.5,
+   "bal_nc": 97.5,
+   "und": 0.0,
+   "wrong": 2.5,
+   "n": 40
+  },
+  "1000|facts|MiniMax": {
+   "worlds": 4,
+   "cur": 100.0,
+   "bal": 90.0,
+   "bal_nc": 90.0,
+   "und": 0.0,
+   "wrong": 10.0,
+   "n": 40
+  },
+  "1000|verdict|MiniMax": {
+   "worlds": 4,
+   "cur": 88.9,
+   "bal": 47.5,
+   "bal_nc": 50.0,
+   "und": 2.5,
+   "wrong": 50.0,
+   "n": 40
+  },
+  "1000|ledger|MiniMax": {
+   "worlds": 4,
+   "cur": 75.0,
+   "bal": 72.5,
+   "bal_nc": 72.5,
+   "und": 0.0,
+   "wrong": 27.5,
+   "n": 40
+  },
+  "1000|oracle|MiniMax": {
+   "worlds": 4,
+   "cur": 100.0,
+   "bal": 100.0,
+   "bal_nc": 100.0,
+   "und": 0.0,
+   "wrong": 0.0,
+   "n": 40
+  },
+  "1000|none|MiniMax": {
+   "worlds": 4,
+   "cur": 2.8,
+   "bal": 42.5,
+   "bal_nc": 42.5,
+   "und": 0.0,
+   "wrong": 57.5,
+   "n": 40
+  }
+ },
+ "real_pairs": [
+  {
+   "cap": 4000,
+   "model": "Super",
+   "a": "full",
+   "b": "rag",
+   "worlds": 6,
+   "cur": 19.2,
+   "cur_ci": [
+    1.7,
+    46.7
+   ],
+   "bal": 31.7,
+   "bal_ci": [
+    19.2,
+    47.9
+   ],
+   "bal_nc": 31.7,
+   "bal_nc_ci": [
+    19.2,
+    47.9
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Super",
+   "a": "full",
+   "b": "summary",
+   "worlds": 6,
+   "cur": 0.0,
+   "cur_ci": [
+    0.0,
+    0.0
+   ],
+   "bal": 0.0,
+   "bal_ci": [
+    0.0,
+    0.0
+   ],
+   "bal_nc": 0.0,
+   "bal_nc_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Super",
+   "a": "full",
+   "b": "facts",
+   "worlds": 6,
+   "cur": 9.6,
+   "cur_ci": [
+    0.0,
+    23.4
+   ],
+   "bal": 46.7,
+   "bal_ci": [
+    14.3,
+    77.8
+   ],
+   "bal_nc": 21.7,
+   "bal_nc_ci": [
+    5.4,
+    37.5
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Super",
+   "a": "full",
+   "b": "verdict",
+   "worlds": 6,
+   "cur": 15.4,
+   "cur_ci": [
+    3.3,
+    31.8
+   ],
+   "bal": 83.3,
+   "bal_ci": [
+    65.0,
+    100.0
+   ],
+   "bal_nc": 40.0,
+   "bal_nc_ci": [
+    28.9,
+    50.0
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Super",
+   "a": "full",
+   "b": "ledger",
+   "worlds": 6,
+   "cur": 0.0,
+   "cur_ci": [
+    0.0,
+    0.0
+   ],
+   "bal": 0.0,
+   "bal_ci": [
+    0.0,
+    0.0
+   ],
+   "bal_nc": 0.0,
+   "bal_nc_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Super",
+   "a": "rag",
+   "b": "summary",
+   "worlds": 6,
+   "cur": -19.2,
+   "cur_ci": [
+    -45.7,
+    -1.7
+   ],
+   "bal": -31.7,
+   "bal_ci": [
+    -48.1,
+    -19.2
+   ],
+   "bal_nc": -31.7,
+   "bal_nc_ci": [
+    -48.1,
+    -19.2
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Super",
+   "a": "rag",
+   "b": "facts",
+   "worlds": 6,
+   "cur": -9.6,
+   "cur_ci": [
+    -33.3,
+    11.5
+   ],
+   "bal": 15.0,
+   "bal_ci": [
+    -18.8,
+    39.3
+   ],
+   "bal_nc": -10.0,
+   "bal_nc_ci": [
+    -25.0,
+    1.2
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Super",
+   "a": "rag",
+   "b": "verdict",
+   "worlds": 6,
+   "cur": -3.8,
+   "cur_ci": [
+    -23.1,
+    13.6
+   ],
+   "bal": 51.7,
+   "bal_ci": [
+    40.8,
+    67.9
+   ],
+   "bal_nc": 8.3,
+   "bal_nc_ci": [
+    -0.0,
+    19.7
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Super",
+   "a": "rag",
+   "b": "ledger",
+   "worlds": 6,
+   "cur": -19.2,
+   "cur_ci": [
+    -46.8,
+    -1.7
+   ],
+   "bal": -31.7,
+   "bal_ci": [
+    -48.1,
+    -19.2
+   ],
+   "bal_nc": -31.7,
+   "bal_nc_ci": [
+    -48.1,
+    -19.2
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Super",
+   "a": "summary",
+   "b": "facts",
+   "worlds": 6,
+   "cur": 9.6,
+   "cur_ci": [
+    0.0,
+    23.4
+   ],
+   "bal": 46.7,
+   "bal_ci": [
+    14.3,
+    77.8
+   ],
+   "bal_nc": 21.7,
+   "bal_nc_ci": [
+    5.4,
+    37.5
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Super",
+   "a": "summary",
+   "b": "verdict",
+   "worlds": 6,
+   "cur": 15.4,
+   "cur_ci": [
+    3.4,
+    32.6
+   ],
+   "bal": 83.3,
+   "bal_ci": [
+    66.7,
+    100.0
+   ],
+   "bal_nc": 40.0,
+   "bal_nc_ci": [
+    30.6,
+    50.0
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Super",
+   "a": "summary",
+   "b": "ledger",
+   "worlds": 6,
+   "cur": 0.0,
+   "cur_ci": [
+    0.0,
+    0.0
+   ],
+   "bal": 0.0,
+   "bal_ci": [
+    0.0,
+    0.0
+   ],
+   "bal_nc": 0.0,
+   "bal_nc_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Super",
+   "a": "facts",
+   "b": "verdict",
+   "worlds": 6,
+   "cur": 5.8,
+   "cur_ci": [
+    0.0,
+    20.5
+   ],
+   "bal": 36.7,
+   "bal_ci": [
+    9.4,
+    77.1
+   ],
+   "bal_nc": 18.3,
+   "bal_nc_ci": [
+    5.0,
+    37.5
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Super",
+   "a": "facts",
+   "b": "ledger",
+   "worlds": 6,
+   "cur": -9.6,
+   "cur_ci": [
+    -23.4,
+    0.0
+   ],
+   "bal": -46.7,
+   "bal_ci": [
+    -77.8,
+    -14.3
+   ],
+   "bal_nc": -21.7,
+   "bal_nc_ci": [
+    -37.5,
+    -5.4
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Super",
+   "a": "verdict",
+   "b": "ledger",
+   "worlds": 6,
+   "cur": -15.4,
+   "cur_ci": [
+    -31.1,
+    -3.8
+   ],
+   "bal": -83.3,
+   "bal_ci": [
+    -100.0,
+    -66.7
+   ],
+   "bal_nc": -40.0,
+   "bal_nc_ci": [
+    -50.0,
+    -30.6
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Ultra",
+   "a": "full",
+   "b": "rag",
+   "worlds": 6,
+   "cur": 17.3,
+   "cur_ci": [
+    0.0,
+    44.7
+   ],
+   "bal": 30.0,
+   "bal_ci": [
+    15.6,
+    46.7
+   ],
+   "bal_nc": 30.0,
+   "bal_nc_ci": [
+    15.6,
+    46.7
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Ultra",
+   "a": "full",
+   "b": "summary",
+   "worlds": 6,
+   "cur": 5.8,
+   "cur_ci": [
+    0.0,
+    20.0
+   ],
+   "bal": 5.0,
+   "bal_ci": [
+    0.0,
+    17.3
+   ],
+   "bal_nc": 5.0,
+   "bal_nc_ci": [
+    0.0,
+    17.3
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Ultra",
+   "a": "full",
+   "b": "facts",
+   "worlds": 6,
+   "cur": 40.4,
+   "cur_ci": [
+    6.5,
+    75.0
+   ],
+   "bal": 33.3,
+   "bal_ci": [
+    5.0,
+    63.2
+   ],
+   "bal_nc": 21.7,
+   "bal_nc_ci": [
+    3.6,
+    39.1
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Ultra",
+   "a": "full",
+   "b": "verdict",
+   "worlds": 6,
+   "cur": 13.5,
+   "cur_ci": [
+    3.1,
+    27.7
+   ],
+   "bal": 98.3,
+   "bal_ci": [
+    94.2,
+    100.0
+   ],
+   "bal_nc": 50.0,
+   "bal_nc_ci": [
+    45.0,
+    55.0
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Ultra",
+   "a": "full",
+   "b": "ledger",
+   "worlds": 6,
+   "cur": 0.0,
+   "cur_ci": [
+    0.0,
+    0.0
+   ],
+   "bal": 0.0,
+   "bal_ci": [
+    0.0,
+    0.0
+   ],
+   "bal_nc": 0.0,
+   "bal_nc_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Ultra",
+   "a": "rag",
+   "b": "summary",
+   "worlds": 6,
+   "cur": -11.5,
+   "cur_ci": [
+    -38.3,
+    0.0
+   ],
+   "bal": -25.0,
+   "bal_ci": [
+    -42.3,
+    -10.7
+   ],
+   "bal_nc": -25.0,
+   "bal_nc_ci": [
+    -42.3,
+    -10.7
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Ultra",
+   "a": "rag",
+   "b": "facts",
+   "worlds": 6,
+   "cur": 23.1,
+   "cur_ci": [
+    -29.8,
+    70.4
+   ],
+   "bal": 3.3,
+   "bal_ci": [
+    -37.5,
+    41.7
+   ],
+   "bal_nc": -8.3,
+   "bal_nc_ci": [
+    -37.5,
+    18.4
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Ultra",
+   "a": "rag",
+   "b": "verdict",
+   "worlds": 6,
+   "cur": -3.8,
+   "cur_ci": [
+    -26.7,
+    18.8
+   ],
+   "bal": 68.3,
+   "bal_ci": [
+    53.3,
+    80.4
+   ],
+   "bal_nc": 20.0,
+   "bal_nc_ci": [
+    7.7,
+    30.4
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Ultra",
+   "a": "rag",
+   "b": "ledger",
+   "worlds": 6,
+   "cur": -17.3,
+   "cur_ci": [
+    -44.7,
+    0.0
+   ],
+   "bal": -30.0,
+   "bal_ci": [
+    -46.4,
+    -14.3
+   ],
+   "bal_nc": -30.0,
+   "bal_nc_ci": [
+    -46.4,
+    -14.3
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Ultra",
+   "a": "summary",
+   "b": "facts",
+   "worlds": 6,
+   "cur": 34.6,
+   "cur_ci": [
+    0.0,
+    69.7
+   ],
+   "bal": 28.3,
+   "bal_ci": [
+    0.0,
+    59.2
+   ],
+   "bal_nc": 16.7,
+   "bal_nc_ci": [
+    0.0,
+    34.4
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Ultra",
+   "a": "summary",
+   "b": "verdict",
+   "worlds": 6,
+   "cur": 7.7,
+   "cur_ci": [
+    -14.0,
+    26.0
+   ],
+   "bal": 93.3,
+   "bal_ci": [
+    81.2,
+    100.0
+   ],
+   "bal_nc": 45.0,
+   "bal_nc_ci": [
+    32.1,
+    53.6
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Ultra",
+   "a": "summary",
+   "b": "ledger",
+   "worlds": 6,
+   "cur": -5.8,
+   "cur_ci": [
+    -20.0,
+    0.0
+   ],
+   "bal": -5.0,
+   "bal_ci": [
+    -17.3,
+    0.0
+   ],
+   "bal_nc": -5.0,
+   "bal_nc_ci": [
+    -17.3,
+    0.0
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Ultra",
+   "a": "facts",
+   "b": "verdict",
+   "worlds": 6,
+   "cur": -26.9,
+   "cur_ci": [
+    -66.7,
+    17.8
+   ],
+   "bal": 65.0,
+   "bal_ci": [
+    35.5,
+    94.7
+   ],
+   "bal_nc": 28.3,
+   "bal_nc_ci": [
+    10.5,
+    50.0
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Ultra",
+   "a": "facts",
+   "b": "ledger",
+   "worlds": 6,
+   "cur": -40.4,
+   "cur_ci": [
+    -72.4,
+    -6.5
+   ],
+   "bal": -33.3,
+   "bal_ci": [
+    -62.5,
+    -5.0
+   ],
+   "bal_nc": -21.7,
+   "bal_nc_ci": [
+    -39.1,
+    -3.6
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "Ultra",
+   "a": "verdict",
+   "b": "ledger",
+   "worlds": 6,
+   "cur": -13.5,
+   "cur_ci": [
+    -27.1,
+    -3.5
+   ],
+   "bal": -98.3,
+   "bal_ci": [
+    -100.0,
+    -94.2
+   ],
+   "bal_nc": -50.0,
+   "bal_nc_ci": [
+    -55.0,
+    -44.6
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "MiniMax",
+   "a": "full",
+   "b": "rag",
+   "worlds": 6,
+   "cur": 17.3,
+   "cur_ci": [
+    0.0,
+    44.7
+   ],
+   "bal": 31.7,
+   "bal_ci": [
+    19.6,
+    47.9
+   ],
+   "bal_nc": 31.7,
+   "bal_nc_ci": [
+    19.6,
+    47.9
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "MiniMax",
+   "a": "full",
+   "b": "summary",
+   "worlds": 6,
+   "cur": 13.5,
+   "cur_ci": [
+    0.0,
+    32.3
+   ],
+   "bal": 10.0,
+   "bal_ci": [
+    0.0,
+    25.0
+   ],
+   "bal_nc": 10.0,
+   "bal_nc_ci": [
+    0.0,
+    25.0
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "MiniMax",
+   "a": "full",
+   "b": "facts",
+   "worlds": 6,
+   "cur": 0.0,
+   "cur_ci": [
+    0.0,
+    0.0
+   ],
+   "bal": 1.7,
+   "bal_ci": [
+    0.0,
+    5.8
+   ],
+   "bal_nc": 1.7,
+   "bal_nc_ci": [
+    0.0,
+    5.8
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "MiniMax",
+   "a": "full",
+   "b": "verdict",
+   "worlds": 6,
+   "cur": 17.3,
+   "cur_ci": [
+    0.0,
+    35.4
+   ],
+   "bal": 60.0,
+   "bal_ci": [
+    48.1,
+    67.9
+   ],
+   "bal_nc": 41.7,
+   "bal_nc_ci": [
+    32.1,
+    55.4
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "MiniMax",
+   "a": "full",
+   "b": "ledger",
+   "worlds": 6,
+   "cur": 0.0,
+   "cur_ci": [
+    0.0,
+    0.0
+   ],
+   "bal": 10.0,
+   "bal_ci": [
+    0.0,
+    19.4
+   ],
+   "bal_nc": 10.0,
+   "bal_nc_ci": [
+    0.0,
+    19.4
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "MiniMax",
+   "a": "rag",
+   "b": "summary",
+   "worlds": 6,
+   "cur": -3.8,
+   "cur_ci": [
+    -40.0,
+    27.7
+   ],
+   "bal": -21.7,
+   "bal_ci": [
+    -46.4,
+    2.6
+   ],
+   "bal_nc": -21.7,
+   "bal_nc_ci": [
+    -46.4,
+    2.6
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "MiniMax",
+   "a": "rag",
+   "b": "facts",
+   "worlds": 6,
+   "cur": -17.3,
+   "cur_ci": [
+    -44.7,
+    0.0
+   ],
+   "bal": -30.0,
+   "bal_ci": [
+    -46.4,
+    -15.0
+   ],
+   "bal_nc": -30.0,
+   "bal_nc_ci": [
+    -46.4,
+    -15.0
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "MiniMax",
+   "a": "rag",
+   "b": "verdict",
+   "worlds": 6,
+   "cur": 0.0,
+   "cur_ci": [
+    -41.3,
+    31.3
+   ],
+   "bal": 28.3,
+   "bal_ci": [
+    9.6,
+    41.7
+   ],
+   "bal_nc": 10.0,
+   "bal_nc_ci": [
+    -7.1,
+    26.8
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "MiniMax",
+   "a": "rag",
+   "b": "ledger",
+   "worlds": 6,
+   "cur": -17.3,
+   "cur_ci": [
+    -45.7,
+    0.0
+   ],
+   "bal": -21.7,
+   "bal_ci": [
+    -40.4,
+    -3.8
+   ],
+   "bal_nc": -21.7,
+   "bal_nc_ci": [
+    -40.4,
+    -3.8
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "MiniMax",
+   "a": "summary",
+   "b": "facts",
+   "worlds": 6,
+   "cur": -13.5,
+   "cur_ci": [
+    -32.8,
+    0.0
+   ],
+   "bal": -8.3,
+   "bal_ci": [
+    -23.7,
+    5.4
+   ],
+   "bal_nc": -8.3,
+   "bal_nc_ci": [
+    -23.7,
+    5.4
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "MiniMax",
+   "a": "summary",
+   "b": "verdict",
+   "worlds": 6,
+   "cur": 3.8,
+   "cur_ci": [
+    0.0,
+    13.0
+   ],
+   "bal": 50.0,
+   "bal_ci": [
+    37.5,
+    64.3
+   ],
+   "bal_nc": 31.7,
+   "bal_nc_ci": [
+    13.2,
+    56.2
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "MiniMax",
+   "a": "summary",
+   "b": "ledger",
+   "worlds": 6,
+   "cur": -13.5,
+   "cur_ci": [
+    -32.3,
+    0.0
+   ],
+   "bal": 0.0,
+   "bal_ci": [
+    -7.9,
+    10.7
+   ],
+   "bal_nc": 0.0,
+   "bal_nc_ci": [
+    -7.9,
+    10.7
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "MiniMax",
+   "a": "facts",
+   "b": "verdict",
+   "worlds": 6,
+   "cur": 17.3,
+   "cur_ci": [
+    0.0,
+    35.4
+   ],
+   "bal": 58.3,
+   "bal_ci": [
+    45.8,
+    67.9
+   ],
+   "bal_nc": 40.0,
+   "bal_nc_ci": [
+    30.9,
+    53.6
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "MiniMax",
+   "a": "facts",
+   "b": "ledger",
+   "worlds": 6,
+   "cur": 0.0,
+   "cur_ci": [
+    0.0,
+    0.0
+   ],
+   "bal": 8.3,
+   "bal_ci": [
+    -3.8,
+    19.4
+   ],
+   "bal_nc": 8.3,
+   "bal_nc_ci": [
+    -3.8,
+    19.4
+   ]
+  },
+  {
+   "cap": 4000,
+   "model": "MiniMax",
+   "a": "verdict",
+   "b": "ledger",
+   "worlds": 6,
+   "cur": -17.3,
+   "cur_ci": [
+    -35.9,
+    0.0
+   ],
+   "bal": -50.0,
+   "bal_ci": [
+    -63.2,
+    -37.5
+   ],
+   "bal_nc": -31.7,
+   "bal_nc_ci": [
+    -51.9,
+    -17.6
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Super",
+   "a": "full",
+   "b": "rag",
+   "worlds": 4,
+   "cur": 8.3,
+   "cur_ci": [
+    0.0,
+    31.0
+   ],
+   "bal": 22.5,
+   "bal_ci": [
+    12.5,
+    40.6
+   ],
+   "bal_nc": 22.5,
+   "bal_nc_ci": [
+    12.5,
+    40.6
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Super",
+   "a": "full",
+   "b": "summary",
+   "worlds": 4,
+   "cur": 5.6,
+   "cur_ci": [
+    0.0,
+    20.7
+   ],
+   "bal": 0.0,
+   "bal_ci": [
+    0.0,
+    0.0
+   ],
+   "bal_nc": 0.0,
+   "bal_nc_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Super",
+   "a": "full",
+   "b": "facts",
+   "worlds": 4,
+   "cur": 0.0,
+   "cur_ci": [
+    0.0,
+    0.0
+   ],
+   "bal": 15.0,
+   "bal_ci": [
+    0.0,
+    56.2
+   ],
+   "bal_nc": 5.0,
+   "bal_nc_ci": [
+    0.0,
+    18.8
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Super",
+   "a": "full",
+   "b": "verdict",
+   "worlds": 4,
+   "cur": 5.6,
+   "cur_ci": [
+    0.0,
+    19.4
+   ],
+   "bal": 70.0,
+   "bal_ci": [
+    54.2,
+    93.8
+   ],
+   "bal_nc": 25.0,
+   "bal_nc_ci": [
+    10.7,
+    43.8
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Super",
+   "a": "full",
+   "b": "ledger",
+   "worlds": 4,
+   "cur": 0.0,
+   "cur_ci": [
+    0.0,
+    0.0
+   ],
+   "bal": 0.0,
+   "bal_ci": [
+    0.0,
+    0.0
+   ],
+   "bal_nc": 0.0,
+   "bal_nc_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Super",
+   "a": "rag",
+   "b": "summary",
+   "worlds": 4,
+   "cur": -2.8,
+   "cur_ci": [
+    -25.7,
+    17.1
+   ],
+   "bal": -22.5,
+   "bal_ci": [
+    -40.6,
+    -12.5
+   ],
+   "bal_nc": -22.5,
+   "bal_nc_ci": [
+    -40.6,
+    -12.5
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Super",
+   "a": "rag",
+   "b": "facts",
+   "worlds": 4,
+   "cur": -8.3,
+   "cur_ci": [
+    -31.0,
+    0.0
+   ],
+   "bal": -7.5,
+   "bal_ci": [
+    -37.5,
+    34.4
+   ],
+   "bal_nc": -17.5,
+   "bal_nc_ci": [
+    -37.5,
+    0.0
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Super",
+   "a": "rag",
+   "b": "verdict",
+   "worlds": 4,
+   "cur": -2.8,
+   "cur_ci": [
+    -25.7,
+    15.8
+   ],
+   "bal": 47.5,
+   "bal_ci": [
+    33.9,
+    68.8
+   ],
+   "bal_nc": 2.5,
+   "bal_nc_ci": [
+    -8.9,
+    18.8
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Super",
+   "a": "rag",
+   "b": "ledger",
+   "worlds": 4,
+   "cur": -8.3,
+   "cur_ci": [
+    -31.0,
+    0.0
+   ],
+   "bal": -22.5,
+   "bal_ci": [
+    -40.6,
+    -12.5
+   ],
+   "bal_nc": -22.5,
+   "bal_nc_ci": [
+    -40.6,
+    -12.5
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Super",
+   "a": "summary",
+   "b": "facts",
+   "worlds": 4,
+   "cur": -5.6,
+   "cur_ci": [
+    -21.4,
+    0.0
+   ],
+   "bal": 15.0,
+   "bal_ci": [
+    0.0,
+    56.2
+   ],
+   "bal_nc": 5.0,
+   "bal_nc_ci": [
+    0.0,
+    18.8
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Super",
+   "a": "summary",
+   "b": "verdict",
+   "worlds": 4,
+   "cur": 0.0,
+   "cur_ci": [
+    -17.1,
+    19.4
+   ],
+   "bal": 70.0,
+   "bal_ci": [
+    54.2,
+    93.8
+   ],
+   "bal_nc": 25.0,
+   "bal_nc_ci": [
+    10.7,
+    43.8
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Super",
+   "a": "summary",
+   "b": "ledger",
+   "worlds": 4,
+   "cur": -5.6,
+   "cur_ci": [
+    -20.7,
+    0.0
+   ],
+   "bal": 0.0,
+   "bal_ci": [
+    0.0,
+    0.0
+   ],
+   "bal_nc": 0.0,
+   "bal_nc_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Super",
+   "a": "facts",
+   "b": "verdict",
+   "worlds": 4,
+   "cur": 5.6,
+   "cur_ci": [
+    0.0,
+    19.4
+   ],
+   "bal": 55.0,
+   "bal_ci": [
+    27.5,
+    81.2
+   ],
+   "bal_nc": 20.0,
+   "bal_nc_ci": [
+    8.3,
+    40.6
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Super",
+   "a": "facts",
+   "b": "ledger",
+   "worlds": 4,
+   "cur": 0.0,
+   "cur_ci": [
+    0.0,
+    0.0
+   ],
+   "bal": -15.0,
+   "bal_ci": [
+    -56.2,
+    0.0
+   ],
+   "bal_nc": -5.0,
+   "bal_nc_ci": [
+    -18.8,
+    0.0
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Super",
+   "a": "verdict",
+   "b": "ledger",
+   "worlds": 4,
+   "cur": -5.6,
+   "cur_ci": [
+    -19.4,
+    0.0
+   ],
+   "bal": -70.0,
+   "bal_ci": [
+    -93.8,
+    -54.2
+   ],
+   "bal_nc": -25.0,
+   "bal_nc_ci": [
+    -43.8,
+    -10.7
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Ultra",
+   "a": "full",
+   "b": "rag",
+   "worlds": 4,
+   "cur": 8.3,
+   "cur_ci": [
+    0.0,
+    31.1
+   ],
+   "bal": 22.5,
+   "bal_ci": [
+    12.5,
+    40.6
+   ],
+   "bal_nc": 22.5,
+   "bal_nc_ci": [
+    12.5,
+    40.6
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Ultra",
+   "a": "full",
+   "b": "summary",
+   "worlds": 4,
+   "cur": 38.9,
+   "cur_ci": [
+    0.0,
+    85.7
+   ],
+   "bal": 37.5,
+   "bal_ci": [
+    0.0,
+    62.5
+   ],
+   "bal_nc": 15.0,
+   "bal_nc_ci": [
+    0.0,
+    25.0
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Ultra",
+   "a": "full",
+   "b": "facts",
+   "worlds": 4,
+   "cur": 72.2,
+   "cur_ci": [
+    52.4,
+    100.0
+   ],
+   "bal": 70.0,
+   "bal_ci": [
+    54.2,
+    93.8
+   ],
+   "bal_nc": 47.5,
+   "bal_nc_ci": [
+    40.6,
+    50.0
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Ultra",
+   "a": "full",
+   "b": "verdict",
+   "worlds": 4,
+   "cur": 19.4,
+   "cur_ci": [
+    4.1,
+    37.9
+   ],
+   "bal": 92.5,
+   "bal_ci": [
+    87.5,
+    96.9
+   ],
+   "bal_nc": 42.5,
+   "bal_nc_ci": [
+    37.5,
+    46.9
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Ultra",
+   "a": "full",
+   "b": "ledger",
+   "worlds": 4,
+   "cur": 0.0,
+   "cur_ci": [
+    0.0,
+    0.0
+   ],
+   "bal": 0.0,
+   "bal_ci": [
+    0.0,
+    0.0
+   ],
+   "bal_nc": 0.0,
+   "bal_nc_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Ultra",
+   "a": "rag",
+   "b": "summary",
+   "worlds": 4,
+   "cur": 30.6,
+   "cur_ci": [
+    -31.0,
+    84.0
+   ],
+   "bal": 15.0,
+   "bal_ci": [
+    -31.2,
+    45.8
+   ],
+   "bal_nc": -7.5,
+   "bal_nc_ci": [
+    -34.4,
+    8.3
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Ultra",
+   "a": "rag",
+   "b": "facts",
+   "worlds": 4,
+   "cur": 63.9,
+   "cur_ci": [
+    35.7,
+    100.0
+   ],
+   "bal": 47.5,
+   "bal_ci": [
+    18.8,
+    81.2
+   ],
+   "bal_nc": 25.0,
+   "bal_nc_ci": [
+    9.4,
+    34.4
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Ultra",
+   "a": "rag",
+   "b": "verdict",
+   "worlds": 4,
+   "cur": 11.1,
+   "cur_ci": [
+    0.0,
+    26.7
+   ],
+   "bal": 70.0,
+   "bal_ci": [
+    56.2,
+    75.0
+   ],
+   "bal_nc": 20.0,
+   "bal_nc_ci": [
+    6.2,
+    25.0
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Ultra",
+   "a": "rag",
+   "b": "ledger",
+   "worlds": 4,
+   "cur": -8.3,
+   "cur_ci": [
+    -31.0,
+    0.0
+   ],
+   "bal": -22.5,
+   "bal_ci": [
+    -40.6,
+    -12.5
+   ],
+   "bal_nc": -22.5,
+   "bal_nc_ci": [
+    -40.6,
+    -12.5
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Ultra",
+   "a": "summary",
+   "b": "facts",
+   "worlds": 4,
+   "cur": 33.3,
+   "cur_ci": [
+    -34.7,
+    100.0
+   ],
+   "bal": 32.5,
+   "bal_ci": [
+    -3.6,
+    84.4
+   ],
+   "bal_nc": 32.5,
+   "bal_nc_ci": [
+    20.8,
+    50.0
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Ultra",
+   "a": "summary",
+   "b": "verdict",
+   "worlds": 4,
+   "cur": -19.4,
+   "cur_ci": [
+    -80.0,
+    37.9
+   ],
+   "bal": 55.0,
+   "bal_ci": [
+    29.2,
+    93.8
+   ],
+   "bal_nc": 27.5,
+   "bal_nc_ci": [
+    16.7,
+    43.8
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Ultra",
+   "a": "summary",
+   "b": "ledger",
+   "worlds": 4,
+   "cur": -38.9,
+   "cur_ci": [
+    -85.7,
+    0.0
+   ],
+   "bal": -37.5,
+   "bal_ci": [
+    -62.5,
+    0.0
+   ],
+   "bal_nc": -15.0,
+   "bal_nc_ci": [
+    -25.0,
+    0.0
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Ultra",
+   "a": "facts",
+   "b": "verdict",
+   "worlds": 4,
+   "cur": -52.8,
+   "cur_ci": [
+    -73.3,
+    -28.6
+   ],
+   "bal": 22.5,
+   "bal_ci": [
+    -6.2,
+    41.7
+   ],
+   "bal_nc": -5.0,
+   "bal_nc_ci": [
+    -9.4,
+    0.0
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Ultra",
+   "a": "facts",
+   "b": "ledger",
+   "worlds": 4,
+   "cur": -72.2,
+   "cur_ci": [
+    -100.0,
+    -52.4
+   ],
+   "bal": -70.0,
+   "bal_ci": [
+    -93.8,
+    -54.2
+   ],
+   "bal_nc": -47.5,
+   "bal_nc_ci": [
+    -50.0,
+    -40.6
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "Ultra",
+   "a": "verdict",
+   "b": "ledger",
+   "worlds": 4,
+   "cur": -19.4,
+   "cur_ci": [
+    -37.9,
+    -4.1
+   ],
+   "bal": -92.5,
+   "bal_ci": [
+    -96.9,
+    -87.5
+   ],
+   "bal_nc": -42.5,
+   "bal_nc_ci": [
+    -46.9,
+    -37.5
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "MiniMax",
+   "a": "full",
+   "b": "rag",
+   "worlds": 4,
+   "cur": 8.3,
+   "cur_ci": [
+    0.0,
+    31.0
+   ],
+   "bal": 20.0,
+   "bal_ci": [
+    6.2,
+    37.5
+   ],
+   "bal_nc": 20.0,
+   "bal_nc_ci": [
+    6.2,
+    37.5
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "MiniMax",
+   "a": "full",
+   "b": "summary",
+   "worlds": 4,
+   "cur": 8.3,
+   "cur_ci": [
+    0.0,
+    20.0
+   ],
+   "bal": 2.5,
+   "bal_ci": [
+    0.0,
+    9.4
+   ],
+   "bal_nc": 2.5,
+   "bal_nc_ci": [
+    0.0,
+    9.4
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "MiniMax",
+   "a": "full",
+   "b": "facts",
+   "worlds": 4,
+   "cur": 0.0,
+   "cur_ci": [
+    0.0,
+    0.0
+   ],
+   "bal": 10.0,
+   "bal_ci": [
+    0.0,
+    18.8
+   ],
+   "bal_nc": 10.0,
+   "bal_nc_ci": [
+    0.0,
+    18.8
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "MiniMax",
+   "a": "full",
+   "b": "verdict",
+   "worlds": 4,
+   "cur": 11.1,
+   "cur_ci": [
+    0.0,
+    26.7
+   ],
+   "bal": 52.5,
+   "bal_ci": [
+    43.8,
+    59.4
+   ],
+   "bal_nc": 50.0,
+   "bal_nc_ci": [
+    42.5,
+    57.5
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "MiniMax",
+   "a": "full",
+   "b": "ledger",
+   "worlds": 4,
+   "cur": 25.0,
+   "cur_ci": [
+    8.6,
+    40.0
+   ],
+   "bal": 27.5,
+   "bal_ci": [
+    10.0,
+    43.8
+   ],
+   "bal_nc": 27.5,
+   "bal_nc_ci": [
+    10.0,
+    43.8
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "MiniMax",
+   "a": "rag",
+   "b": "summary",
+   "worlds": 4,
+   "cur": 0.0,
+   "cur_ci": [
+    -17.1,
+    15.8
+   ],
+   "bal": -17.5,
+   "bal_ci": [
+    -37.5,
+    0.0
+   ],
+   "bal_nc": -17.5,
+   "bal_nc_ci": [
+    -37.5,
+    0.0
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "MiniMax",
+   "a": "rag",
+   "b": "facts",
+   "worlds": 4,
+   "cur": -8.3,
+   "cur_ci": [
+    -31.0,
+    0.0
+   ],
+   "bal": -10.0,
+   "bal_ci": [
+    -18.8,
+    -3.1
+   ],
+   "bal_nc": -10.0,
+   "bal_nc_ci": [
+    -18.8,
+    -3.1
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "MiniMax",
+   "a": "rag",
+   "b": "verdict",
+   "worlds": 4,
+   "cur": 2.8,
+   "cur_ci": [
+    -25.0,
+    26.7
+   ],
+   "bal": 32.5,
+   "bal_ci": [
+    18.8,
+    43.8
+   ],
+   "bal_nc": 30.0,
+   "bal_nc_ci": [
+    18.8,
+    42.5
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "MiniMax",
+   "a": "rag",
+   "b": "ledger",
+   "worlds": 4,
+   "cur": 16.7,
+   "cur_ci": [
+    -17.2,
+    40.0
+   ],
+   "bal": 7.5,
+   "bal_ci": [
+    -12.5,
+    34.4
+   ],
+   "bal_nc": 7.5,
+   "bal_nc_ci": [
+    -12.5,
+    34.4
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "MiniMax",
+   "a": "summary",
+   "b": "facts",
+   "worlds": 4,
+   "cur": -8.3,
+   "cur_ci": [
+    -20.0,
+    0.0
+   ],
+   "bal": 7.5,
+   "bal_ci": [
+    -6.2,
+    18.8
+   ],
+   "bal_nc": 7.5,
+   "bal_nc_ci": [
+    -6.2,
+    18.8
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "MiniMax",
+   "a": "summary",
+   "b": "verdict",
+   "worlds": 4,
+   "cur": 2.8,
+   "cur_ci": [
+    -8.6,
+    17.9
+   ],
+   "bal": 50.0,
+   "bal_ci": [
+    37.5,
+    58.3
+   ],
+   "bal_nc": 47.5,
+   "bal_nc_ci": [
+    37.5,
+    56.2
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "MiniMax",
+   "a": "summary",
+   "b": "ledger",
+   "worlds": 4,
+   "cur": 16.7,
+   "cur_ci": [
+    -3.4,
+    26.7
+   ],
+   "bal": 25.0,
+   "bal_ci": [
+    9.4,
+    37.5
+   ],
+   "bal_nc": 25.0,
+   "bal_nc_ci": [
+    9.4,
+    37.5
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "MiniMax",
+   "a": "facts",
+   "b": "verdict",
+   "worlds": 4,
+   "cur": 11.1,
+   "cur_ci": [
+    0.0,
+    26.7
+   ],
+   "bal": 42.5,
+   "bal_ci": [
+    37.5,
+    46.9
+   ],
+   "bal_nc": 40.0,
+   "bal_nc_ci": [
+    37.5,
+    46.9
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "MiniMax",
+   "a": "facts",
+   "b": "ledger",
+   "worlds": 4,
+   "cur": 25.0,
+   "cur_ci": [
+    8.6,
+    40.0
+   ],
+   "bal": 17.5,
+   "bal_ci": [
+    5.0,
+    37.5
+   ],
+   "bal_nc": 17.5,
+   "bal_nc_ci": [
+    5.0,
+    37.5
+   ]
+  },
+  {
+   "cap": 1000,
+   "model": "MiniMax",
+   "a": "verdict",
+   "b": "ledger",
+   "worlds": 4,
+   "cur": 13.9,
+   "cur_ci": [
+    0.0,
+    22.7
+   ],
+   "bal": -25.0,
+   "bal_ci": [
+    -34.4,
+    -9.4
+   ],
+   "bal_nc": -22.5,
+   "bal_nc_ci": [
+    -32.5,
+    -9.4
+   ]
+  }
+ ],
+ "fmtoracle": {
+  "prose|Super": {
+   "cur": 100.0,
+   "bal": 100.0,
+   "bal_nc": 100.0,
+   "und": 0.0,
+   "wrong": 0.0,
+   "n": 188
+  },
+  "prose|Ultra": {
+   "cur": 100.0,
+   "bal": 100.0,
+   "bal_nc": 100.0,
+   "und": 0.0,
+   "wrong": 0.0,
+   "n": 188
+  },
+  "prose|MiniMax": {
+   "cur": 100.0,
+   "bal": 100.0,
+   "bal_nc": 100.0,
+   "und": 0.0,
+   "wrong": 0.0,
+   "n": 188
+  },
+  "facts|Super": {
+   "cur": 100.0,
+   "bal": 99.5,
+   "bal_nc": 99.5,
+   "und": 0.0,
+   "wrong": 0.5,
+   "n": 188
+  },
+  "facts|Ultra": {
+   "cur": 100.0,
+   "bal": 100.0,
+   "bal_nc": 100.0,
+   "und": 0.0,
+   "wrong": 0.0,
+   "n": 188
+  },
+  "facts|MiniMax": {
+   "cur": 100.0,
+   "bal": 99.5,
+   "bal_nc": 99.5,
+   "und": 0.0,
+   "wrong": 0.5,
+   "n": 188
+  },
+  "ledger|Super": {
+   "cur": 100.0,
+   "bal": 98.4,
+   "bal_nc": 98.4,
+   "und": 0.0,
+   "wrong": 1.6,
+   "n": 188
+  },
+  "ledger|Ultra": {
+   "cur": 100.0,
+   "bal": 100.0,
+   "bal_nc": 100.0,
+   "und": 0.0,
+   "wrong": 0.0,
+   "n": 188
+  },
+  "ledger|MiniMax": {
+   "cur": 100.0,
+   "bal": 100.0,
+   "bal_nc": 100.0,
+   "und": 0.0,
+   "wrong": 0.0,
+   "n": 188
+  }
+ },
+ "mem0": {
+  "Super": {
+   "worlds": 12,
+   "cur": 5.2,
+   "bal": 14.9,
+   "bal_nc": 16.0,
+   "und": 2.1,
+   "wrong": 83.0,
+   "n": 188
+  },
+  "Ultra": {
+   "worlds": 12,
+   "cur": 73.2,
+   "bal": 59.0,
+   "bal_nc": 59.6,
+   "und": 2.7,
+   "wrong": 38.3,
+   "n": 188
+  },
+  "MiniMax": {
+   "worlds": 12,
+   "cur": 58.3,
+   "bal": 66.5,
+   "bal_nc": 66.5,
+   "und": 0.0,
+   "wrong": 33.5,
+   "n": 188
+  }
+ },
+ "mem0_pairs": [
+  {
+   "model": "Super",
+   "a": "mem0",
+   "b": "full",
+   "worlds": 12,
+   "cur": -94.3,
+   "cur_ci": [
+    -97.9,
+    -90.5
+   ],
+   "bal": -84.0,
+   "bal_ci": [
+    -90.4,
+    -78.1
+   ],
+   "bal_nc": -83.0,
+   "bal_nc_ci": [
+    -88.6,
+    -77.6
+   ]
+  },
+  {
+   "model": "Super",
+   "a": "mem0",
+   "b": "ledger",
+   "worlds": 12,
+   "cur": -93.7,
+   "cur_ci": [
+    -97.1,
+    -90.3
+   ],
+   "bal": -85.1,
+   "bal_ci": [
+    -91.7,
+    -78.6
+   ],
+   "bal_nc": -84.0,
+   "bal_nc_ci": [
+    -90.2,
+    -78.1
+   ]
+  },
+  {
+   "model": "Super",
+   "a": "mem0",
+   "b": "facts",
+   "worlds": 12,
+   "cur": -75.3,
+   "cur_ci": [
+    -86.8,
+    -62.5
+   ],
+   "bal": 3.7,
+   "bal_ci": [
+    -14.6,
+    15.8
+   ],
+   "bal_nc": -36.7,
+   "bal_nc_ci": [
+    -47.9,
+    -27.1
+   ]
+  },
+  {
+   "model": "Super",
+   "a": "mem0",
+   "b": "summary",
+   "worlds": 12,
+   "cur": -67.9,
+   "cur_ci": [
+    -85.2,
+    -47.5
+   ],
+   "bal": -59.6,
+   "bal_ci": [
+    -78.1,
+    -37.8
+   ],
+   "bal_nc": -66.5,
+   "bal_nc_ci": [
+    -81.4,
+    -51.6
+   ]
+  },
+  {
+   "model": "Ultra",
+   "a": "mem0",
+   "b": "full",
+   "worlds": 12,
+   "cur": -25.9,
+   "cur_ci": [
+    -35.7,
+    -16.7
+   ],
+   "bal": -40.4,
+   "bal_ci": [
+    -50.5,
+    -29.9
+   ],
+   "bal_nc": -39.9,
+   "bal_nc_ci": [
+    -49.5,
+    -29.8
+   ]
+  },
+  {
+   "model": "Ultra",
+   "a": "mem0",
+   "b": "ledger",
+   "worlds": 12,
+   "cur": -19.0,
+   "cur_ci": [
+    -28.5,
+    -9.5
+   ],
+   "bal": -27.7,
+   "bal_ci": [
+    -35.9,
+    -20.1
+   ],
+   "bal_nc": -27.7,
+   "bal_nc_ci": [
+    -36.2,
+    -19.3
+   ]
+  },
+  {
+   "model": "Ultra",
+   "a": "mem0",
+   "b": "facts",
+   "worlds": 12,
+   "cur": -12.0,
+   "cur_ci": [
+    -28.8,
+    6.0
+   ],
+   "bal": 11.2,
+   "bal_ci": [
+    -19.7,
+    41.1
+   ],
+   "bal_nc": -14.4,
+   "bal_nc_ci": [
+    -33.0,
+    2.7
+   ]
+  },
+  {
+   "model": "Ultra",
+   "a": "mem0",
+   "b": "summary",
+   "worlds": 12,
+   "cur": -25.9,
+   "cur_ci": [
+    -37.6,
+    -15.3
+   ],
+   "bal": -39.4,
+   "bal_ci": [
+    -51.6,
+    -28.8
+   ],
+   "bal_nc": -38.8,
+   "bal_nc_ci": [
+    -51.1,
+    -28.3
+   ]
+  },
+  {
+   "model": "MiniMax",
+   "a": "mem0",
+   "b": "full",
+   "worlds": 12,
+   "cur": -41.7,
+   "cur_ci": [
+    -55.0,
+    -27.4
+   ],
+   "bal": -33.5,
+   "bal_ci": [
+    -42.2,
+    -24.5
+   ],
+   "bal_nc": -33.5,
+   "bal_nc_ci": [
+    -42.2,
+    -24.5
+   ]
+  },
+  {
+   "model": "MiniMax",
+   "a": "mem0",
+   "b": "ledger",
+   "worlds": 12,
+   "cur": -13.2,
+   "cur_ci": [
+    -33.7,
+    9.0
+   ],
+   "bal": -7.4,
+   "bal_ci": [
+    -26.0,
+    12.2
+   ],
+   "bal_nc": -10.1,
+   "bal_nc_ci": [
+    -28.6,
+    9.9
+   ]
+  },
+  {
+   "model": "MiniMax",
+   "a": "mem0",
+   "b": "facts",
+   "worlds": 12,
+   "cur": -17.9,
+   "cur_ci": [
+    -41.0,
+    5.7
+   ],
+   "bal": -17.6,
+   "bal_ci": [
+    -35.1,
+    2.2
+   ],
+   "bal_nc": -18.6,
+   "bal_nc_ci": [
+    -35.3,
+    0.0
+   ]
+  },
+  {
+   "model": "MiniMax",
+   "a": "mem0",
+   "b": "summary",
+   "worlds": 12,
+   "cur": -24.3,
+   "cur_ci": [
+    -47.4,
+    2.5
+   ],
+   "bal": -23.4,
+   "bal_ci": [
+    -35.1,
+    -12.5
+   ],
+   "bal_nc": -23.4,
+   "bal_nc_ci": [
+    -35.1,
+    -12.5
+   ]
+  }
+ ]
+}

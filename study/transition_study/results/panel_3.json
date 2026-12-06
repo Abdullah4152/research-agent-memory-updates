@@ -1,0 +1,446 @@
+{
+ "full": {
+  "worlds": 12,
+  "nvidia/nemotron-3.5-super-vl-120b-a12b": {
+   "bal": 98.9,
+   "bal_nc": 98.9,
+   "cur": 100.0,
+   "abst": 0.0,
+   "change": 97.9,
+   "same": 100.0,
+   "n": 188,
+   "bal_ci": [
+    97.3,
+    100.0
+   ],
+   "bal_nc_ci": [
+    97.3,
+    100.0
+   ]
+  },
+  "nvidia/nemotron-3-ultra-550b-a55b": {
+   "bal": 99.5,
+   "bal_nc": 99.5,
+   "cur": 100.0,
+   "abst": 0.0,
+   "change": 100.0,
+   "same": 98.9,
+   "n": 188,
+   "bal_ci": [
+    98.4,
+    100.0
+   ],
+   "bal_nc_ci": [
+    98.4,
+    100.0
+   ]
+  },
+  "minimaxai/minimax-m3.1-flash": {
+   "bal": 100.0,
+   "bal_nc": 100.0,
+   "cur": 100.0,
+   "abst": 0.0,
+   "change": 100.0,
+   "same": 100.0,
+   "n": 188,
+   "bal_ci": [
+    100.0,
+    100.0
+   ],
+   "bal_nc_ci": [
+    100.0,
+    100.0
+   ]
+  }
+ },
+ "rag": {
+  "worlds": 9,
+  "nvidia/nemotron-3.5-super-vl-120b-a12b": {
+   "bal": 47.9,
+   "bal_nc": 47.9,
+   "cur": 74.3,
+   "abst": 0.0,
+   "change": 69.4,
+   "same": 26.4,
+   "n": 144,
+   "bal_ci": [
+    34.0,
+    59.7
+   ],
+   "bal_nc_ci": [
+    34.0,
+    59.7
+   ]
+  },
+  "nvidia/nemotron-3-ultra-550b-a55b": {
+   "bal": 46.5,
+   "bal_nc": 47.9,
+   "cur": 74.3,
+   "abst": 2.1,
+   "change": 66.7,
+   "same": 26.4,
+   "n": 144,
+   "bal_ci": [
+    34.7,
+    56.9
+   ],
+   "bal_nc_ci": [
+    35.4,
+    58.3
+   ]
+  },
+  "minimaxai/minimax-m3.1-flash": {
+   "bal": 47.9,
+   "bal_nc": 47.9,
+   "cur": 76.4,
+   "abst": 0.0,
+   "change": 69.4,
+   "same": 26.4,
+   "n": 144,
+   "bal_ci": [
+    34.7,
+    58.4
+   ],
+   "bal_nc_ci": [
+    34.7,
+    58.4
+   ]
+  }
+ },
+ "summary": {
+  "worlds": 12,
+  "nvidia/nemotron-3.5-super-vl-120b-a12b": {
+   "bal": 74.5,
+   "bal_nc": 82.4,
+   "cur": 72.9,
+   "abst": 13.3,
+   "change": 75.5,
+   "same": 73.4,
+   "n": 188,
+   "bal_ci": [
+    56.2,
+    90.4
+   ],
+   "bal_nc_ci": [
+    71.3,
+    93.1
+   ]
+  },
+  "nvidia/nemotron-3-ultra-550b-a55b": {
+   "bal": 98.4,
+   "bal_nc": 98.4,
+   "cur": 98.9,
+   "abst": 0.0,
+   "change": 96.8,
+   "same": 100.0,
+   "n": 188,
+   "bal_ci": [
+    96.2,
+    100.0
+   ],
+   "bal_nc_ci": [
+    96.2,
+    100.0
+   ]
+  },
+  "minimaxai/minimax-m3.1-flash": {
+   "bal": 89.9,
+   "bal_nc": 89.9,
+   "cur": 83.5,
+   "abst": 0.0,
+   "change": 93.6,
+   "same": 86.2,
+   "n": 188,
+   "bal_ci": [
+    77.7,
+    98.9
+   ],
+   "bal_nc_ci": [
+    77.7,
+    98.9
+   ]
+  }
+ },
+ "facts": {
+  "worlds": 12,
+  "nvidia/nemotron-3.5-super-vl-120b-a12b": {
+   "bal": 11.2,
+   "bal_nc": 52.7,
+   "cur": 79.8,
+   "abst": 82.4,
+   "change": 13.8,
+   "same": 8.5,
+   "n": 188,
+   "bal_ci": [
+    0.0,
+    28.7
+   ],
+   "bal_nc_ci": [
+    45.2,
+    62.8
+   ]
+  },
+  "nvidia/nemotron-3-ultra-550b-a55b": {
+   "bal": 47.9,
+   "bal_nc": 73.9,
+   "cur": 86.7,
+   "abst": 50.0,
+   "change": 50.0,
+   "same": 45.7,
+   "n": 188,
+   "bal_ci": [
+    21.6,
+    74.0
+   ],
+   "bal_nc_ci": [
+    61.4,
+    87.2
+   ]
+  },
+  "minimaxai/minimax-m3.1-flash": {
+   "bal": 84.0,
+   "bal_nc": 85.1,
+   "cur": 76.6,
+   "abst": 1.6,
+   "change": 89.4,
+   "same": 78.7,
+   "n": 188,
+   "bal_ci": [
+    70.7,
+    94.8
+   ],
+   "bal_nc_ci": [
+    73.4,
+    94.8
+   ]
+  }
+ },
+ "verdict": {
+  "worlds": 11,
+  "nvidia/nemotron-3.5-super-vl-120b-a12b": {
+   "bal": 1.2,
+   "bal_nc": 50.6,
+   "cur": 86.0,
+   "abst": 97.1,
+   "change": 2.3,
+   "same": 0.0,
+   "n": 172,
+   "bal_ci": [
+    0.0,
+    3.6
+   ],
+   "bal_nc_ci": [
+    48.8,
+    53.5
+   ]
+  },
+  "nvidia/nemotron-3-ultra-550b-a55b": {
+   "bal": 1.7,
+   "bal_nc": 51.2,
+   "cur": 72.1,
+   "abst": 97.1,
+   "change": 3.5,
+   "same": 0.0,
+   "n": 172,
+   "bal_ci": [
+    0.0,
+    4.5
+   ],
+   "bal_nc_ci": [
+    50.0,
+    52.9
+   ]
+  },
+  "minimaxai/minimax-m3.1-flash": {
+   "bal": 8.7,
+   "bal_nc": 47.7,
+   "cur": 65.1,
+   "abst": 67.4,
+   "change": 17.4,
+   "same": 0.0,
+   "n": 172,
+   "bal_ci": [
+    3.5,
+    15.3
+   ],
+   "bal_nc_ci": [
+    41.5,
+    54.5
+   ]
+  }
+ },
+ "ledger": {
+  "worlds": 11,
+  "nvidia/nemotron-3.5-super-vl-120b-a12b": {
+   "bal": 100.0,
+   "bal_nc": 100.0,
+   "cur": 98.9,
+   "abst": 0.0,
+   "change": 100.0,
+   "same": 100.0,
+   "n": 176,
+   "bal_ci": [
+    100.0,
+    100.0
+   ],
+   "bal_nc_ci": [
+    100.0,
+    100.0
+   ]
+  },
+  "nvidia/nemotron-3-ultra-550b-a55b": {
+   "bal": 87.5,
+   "bal_nc": 88.1,
+   "cur": 92.0,
+   "abst": 1.7,
+   "change": 84.1,
+   "same": 90.9,
+   "n": 176,
+   "bal_ci": [
+    80.1,
+    93.8
+   ],
+   "bal_nc_ci": [
+    80.7,
+    94.3
+   ]
+  },
+  "minimaxai/minimax-m3.1-flash": {
+   "bal": 74.4,
+   "bal_nc": 76.1,
+   "cur": 68.8,
+   "abst": 1.7,
+   "change": 81.8,
+   "same": 67.0,
+   "n": 176,
+   "bal_ci": [
+    58.5,
+    89.8
+   ],
+   "bal_nc_ci": [
+    60.2,
+    91.5
+   ]
+  }
+ },
+ "mem0": {
+  "worlds": 0
+ },
+ "zep": {
+  "worlds": 0
+ },
+ "letta": {
+  "worlds": 0
+ },
+ "notes": {
+  "worlds": 0
+ },
+ "oracle": {
+  "worlds": 12,
+  "nvidia/nemotron-3.5-super-vl-120b-a12b": {
+   "bal": 100.0,
+   "bal_nc": 100.0,
+   "cur": 100.0,
+   "abst": 0.0,
+   "change": 100.0,
+   "same": 100.0,
+   "n": 188,
+   "bal_ci": [
+    100.0,
+    100.0
+   ],
+   "bal_nc_ci": [
+    100.0,
+    100.0
+   ]
+  },
+  "nvidia/nemotron-3-ultra-550b-a55b": {
+   "bal": 100.0,
+   "bal_nc": 100.0,
+   "cur": 100.0,
+   "abst": 0.0,
+   "change": 100.0,
+   "same": 100.0,
+   "n": 188,
+   "bal_ci": [
+    100.0,
+    100.0
+   ],
+   "bal_nc_ci": [
+    100.0,
+    100.0
+   ]
+  },
+  "minimaxai/minimax-m3.1-flash": {
+   "bal": 100.0,
+   "bal_nc": 100.0,
+   "cur": 100.0,
+   "abst": 0.0,
+   "change": 100.0,
+   "same": 100.0,
+   "n": 188,
+   "bal_ci": [
+    100.0,
+    100.0
+   ],
+   "bal_nc_ci": [
+    100.0,
+    100.0
+   ]
+  }
+ },
+ "none": {
+  "worlds": 12,
+  "nvidia/nemotron-3.5-super-vl-120b-a12b": {
+   "bal": 9.6,
+   "bal_nc": 16.0,
+   "cur": 0.0,
+   "abst": 11.2,
+   "change": 19.1,
+   "same": 0.0,
+   "n": 188,
+   "bal_ci": [
+    3.8,
+    15.6
+   ],
+   "bal_nc_ci": [
+    9.0,
+    23.4
+   ]
+  },
+  "nvidia/nemotron-3-ultra-550b-a55b": {
+   "bal": 1.6,
+   "bal_nc": 45.2,
+   "cur": 0.0,
+   "abst": 88.3,
+   "change": 3.2,
+   "same": 0.0,
+   "n": 188,
+   "bal_ci": [
+    0.0,
+    3.8
+   ],
+   "bal_nc_ci": [
+    42.0,
+    48.4
+   ]
+  },
+  "minimaxai/minimax-m3.1-flash": {
+   "bal": 9.6,
+   "bal_nc": 10.1,
+   "cur": 0.0,
+   "abst": 0.5,
+   "change": 19.1,
+   "same": 0.0,
+   "n": 188,
+   "bal_ci": [
+    4.2,
+    16.7
+   ],
+   "bal_nc_ci": [
+    4.8,
+    17.0
+   ]
+  }
+ }
+}

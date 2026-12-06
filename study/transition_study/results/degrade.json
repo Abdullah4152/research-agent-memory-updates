@@ -1,0 +1,68 @@
+{
+ "exact": {
+  "n": 92,
+  "bal": 100.0,
+  "ci": [
+   100.0,
+   100.0
+  ],
+  "ideal_bal": 100.0,
+  "agree_ideal": 100.0,
+  "abst": 0.0
+ },
+ "dups_counted": {
+  "n": 92,
+  "bal": 89.1,
+  "ci": [
+   80.2,
+   96.4
+  ],
+  "ideal_bal": 89.1,
+  "agree_ideal": 100.0,
+  "abst": 0.0
+ },
+ "retracted_kept": {
+  "n": 92,
+  "bal": 76.1,
+  "ci": [
+   66.3,
+   85.9
+  ],
+  "ideal_bal": 76.1,
+  "agree_ideal": 100.0,
+  "abst": 0.0
+ },
+ "conditions_merged": {
+  "n": 92,
+  "bal": 0.0,
+  "ci": [
+   0.0,
+   0.0
+  ],
+  "ideal_bal": 41.3,
+  "agree_ideal": 0.0,
+  "abst": 100.0
+ },
+ "one_source_per_side": {
+  "n": 92,
+  "bal": 85.9,
+  "ci": [
+   79.2,
+   92.9
+  ],
+  "ideal_bal": 50.0,
+  "agree_ideal": 64.1,
+  "abst": 0.0
+ },
+ "status_only": {
+  "n": 92,
+  "bal": 0.0,
+  "ci": [
+   0.0,
+   0.0
+  ],
+  "ideal_bal": 0.0,
+  "agree_ideal": 100.0,
+  "abst": 100.0
+ }
+}

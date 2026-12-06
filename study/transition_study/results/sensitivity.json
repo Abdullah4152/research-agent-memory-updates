@@ -1,0 +1,265 @@
+{
+ "all": {
+  "L-V_current_aserror": [
+   12.7,
+   8.1,
+   17.4
+  ],
+  "L-V_current_resolved": [
+   12.7,
+   8.1,
+   17.4
+  ],
+  "L-V_cf_aserror": [
+   40.0,
+   35.3,
+   44.5
+  ],
+  "L-V_cf_resolved": [
+   33.2,
+   28.1,
+   37.0
+  ],
+  "DiD_aserror": [
+   27.3,
+   20.8,
+   33.3
+  ],
+  "DiD_resolved": [
+   20.4,
+   12.9,
+   26.8
+  ],
+  "F3": [
+   42.7,
+   36.6,
+   49.3,
+   78.0,
+   35.3,
+   337,
+   1070
+  ],
+  "F3_no_verdict": [
+   78.0,
+   37.9,
+   337,
+   817
+  ]
+ },
+ "no_super": {
+  "L-V_current_aserror": [
+   8.0,
+   1.0,
+   13.9
+  ],
+  "L-V_current_resolved": [
+   8.0,
+   1.0,
+   13.9
+  ],
+  "L-V_cf_aserror": [
+   12.2,
+   6.8,
+   18.4
+  ],
+  "L-V_cf_resolved": [
+   12.2,
+   6.8,
+   18.4
+  ],
+  "DiD_aserror": [
+   4.2,
+   -4.5,
+   13.9
+  ],
+  "DiD_resolved": [
+   4.2,
+   -4.5,
+   13.9
+  ],
+  "F3": [
+   -8.0,
+   -19.3,
+   3.3,
+   30.8,
+   38.8,
+   104,
+   885
+  ],
+  "F3_no_verdict": [
+   30.8,
+   39.2,
+   104,
+   712
+  ]
+ },
+ "super": {
+  "L-V_current_aserror": [
+   22.2,
+   16.6,
+   27.8
+  ],
+  "L-V_current_resolved": [
+   22.2,
+   16.6,
+   27.8
+  ],
+  "L-V_cf_aserror": [
+   95.7,
+   87.0,
+   100.0
+  ],
+  "L-V_cf_resolved": [
+   75.0,
+   75.0,
+   75.0
+  ],
+  "DiD_aserror": [
+   73.4,
+   68.7,
+   77.8
+  ],
+  "DiD_resolved": [
+   52.8,
+   50.0,
+   59.7
+  ],
+  "F3": [
+   80.2,
+   68.6,
+   91.5,
+   99.1,
+   18.9,
+   233,
+   185
+  ]
+ },
+ "nemotron-3.5-bolt-e4b": {
+  "L-V_current_aserror": [
+   9.0,
+   0.7,
+   16.7
+  ],
+  "L-V_current_resolved": [
+   9.0,
+   0.7,
+   16.7
+  ],
+  "L-V_cf_aserror": [
+   16.0,
+   9.9,
+   22.4
+  ],
+  "L-V_cf_resolved": [
+   16.0,
+   9.9,
+   22.4
+  ],
+  "DiD_aserror": [
+   6.9,
+   -2.9,
+   17.4
+  ],
+  "DiD_resolved": [
+   6.9,
+   -2.9,
+   17.4
+  ],
+  "F3": [
+   -8.9,
+   -24.6,
+   6.0,
+   33.3,
+   42.3,
+   69,
+   511
+  ]
+ },
+ "nemotron-3.5-super-vl-120b-a12b": {
+  "L-V_current_aserror": [
+   22.2,
+   16.6,
+   27.8
+  ],
+  "L-V_current_resolved": [
+   22.2,
+   16.6,
+   27.8
+  ],
+  "L-V_cf_aserror": [
+   95.7,
+   87.0,
+   100.0
+  ],
+  "L-V_cf_resolved": [
+   75.0,
+   75.0,
+   75.0
+  ],
+  "DiD_aserror": [
+   73.4,
+   68.7,
+   77.8
+  ],
+  "DiD_resolved": [
+   52.8,
+   50.0,
+   59.7
+  ],
+  "F3": [
+   80.2,
+   68.6,
+   91.5,
+   99.1,
+   18.9,
+   233,
+   185
+  ]
+ },
+ "laguna-xs-2.1": {
+  "L-V_current_aserror": [
+   6.9,
+   -2.8,
+   18.1
+  ],
+  "L-V_current_resolved": [
+   6.9,
+   -2.8,
+   18.1
+  ],
+  "L-V_cf_aserror": [
+   8.5,
+   -1.6,
+   17.7
+  ],
+  "L-V_cf_resolved": [
+   8.5,
+   -1.6,
+   17.7
+  ],
+  "DiD_aserror": [
+   1.6,
+   -14.0,
+   15.5
+  ],
+  "DiD_resolved": [
+   1.6,
+   -14.0,
+   15.5
+  ],
+  "F3": [
+   -8.2,
+   -24.5,
+   7.5,
+   25.7,
+   34.0,
+   35,
+   374
+  ]
+ },
+ "super_full_prepatch_note": "unresolved probes before patching are counted from raw/: see count below",
+ "super_full_final_state_unresolved_prepatch": [
+  6,
+  6
+ ]
+}

@@ -1,0 +1,1961 @@
+[
+{
+"id": "r1",
+"claims": {
+"C1": [
+"brief exposure to low pH reprograms mouse somatic cells into pluripotent (STAP) cells",
+[
+"splenic CD45+ lymphocytes",
+"other somatic tissues"
+]
+],
+"C2": [
+"the bacterium GFAJ-1 substitutes arsenate for phosphate in its DNA",
+[
+"phosphate-limited, arsenate-rich medium",
+"phosphate-replete medium"
+]
+],
+"C3": [
+"superconductor-semiconductor hybrid nanowire devices host Majorana zero modes",
+[
+"InSb-Al nanowires",
+"InAs-Al heterostructure devices"
+]
+]
+},
+"sessions": [
+"### Session 1\n[s1_t1] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s1_t2] The shared drive was reorganized; old folder names still resolve.\n[s1_t3] We recalibrated the balance and logged the drift before starting.\n[s1_t4] We recalibrated the balance and logged the drift before starting.\n[s1_t5] Consumables were reordered; the supplier changed the catalogue number.\n[s1_t6] Consumables were reordered; the supplier changed the catalogue number.\n[s1_t7] Consumables were reordered; the supplier changed the catalogue number.\n[s1_t8] A reviewer comment on the unrelated methods draft was answered.\n[s1_t9] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s1_t10] The reading group compared figure styles and agreed on a common template.\n[s1_t11] The plotting script was refactored, with no change to any number.\n[s1_t12] We recalibrated the balance and logged the drift before starting.\n[s1_t13] Consumables were reordered; the supplier changed the catalogue number.\n[s1_t14] The reading group compared figure styles and agreed on a common template.\n[s1_t15] A reviewer comment on the unrelated methods draft was answered.\n[s1_t16] We recalibrated the balance and logged the drift before starting.\n[s1_t17] A reviewer comment on the unrelated methods draft was answered.\n[s1_t18] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s1_t19] The plotting script was refactored, with no change to any number.\n[s1_t20] A reviewer comment on the unrelated methods draft was answered.\n[s1_t21] The reading group compared figure styles and agreed on a common template.\n[s1_t22] A reviewer comment on the unrelated methods draft was answered.\n[s1_t23] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s1_t24] The reading group compared figure styles and agreed on a common template.\n[s1_t25] A reviewer comment on the unrelated methods draft was answered.\n[s1_t26] Consumables were reordered; the supplier changed the catalogue number.\n[s1_t27] The plotting script was refactored, with no change to any number.\n[s1_t28] The plotting script was refactored, with no change to any number.\n[s1_t29] The shared drive was reorganized; old folder names still resolve.\n[s1_t30] Source Obokata14a (Nature, 2014) reports that splenic CD45+ lymphocytes exposed briefly to low pH became pluripotent. It supports claim C1 under splenic CD45+ lymphocytes.\n[s1_t31] A visiting student asked about baseline correction, and we pointed to the lab manual.",
+"### Session 2\n[s2_t1] The reading group compared figure styles and agreed on a common template.\n[s2_t2] The plotting script was refactored, with no change to any number.\n[s2_t3] The shared drive was reorganized; old folder names still resolve.\n[s2_t4] Source Obokata14b (Nature, 2014, companion letter) reports chimeric mice derived from such acid-treated lymphocytes. It supports claim C1 under splenic CD45+ lymphocytes.\n[s2_t5] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s2_t6] We recalibrated the balance and logged the drift before starting.\n[s2_t7] A reviewer comment on the unrelated methods draft was answered.\n[s2_t8] The reading group compared figure styles and agreed on a common template.\n[s2_t9] The reading group compared figure styles and agreed on a common template.\n[s2_t10] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s2_t11] The shared drive was reorganized; old folder names still resolve.\n[s2_t12] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s2_t13] The shared drive was reorganized; old folder names still resolve.\n[s2_t14] The reading group compared figure styles and agreed on a common template.\n[s2_t15] Consumables were reordered; the supplier changed the catalogue number.\n[s2_t16] We discussed how to phrase the introduction and deferred the decision.\n[s2_t17] We recalibrated the balance and logged the drift before starting.\n[s2_t18] A reviewer comment on the unrelated methods draft was answered.\n[s2_t19] A reviewer comment on the unrelated methods draft was answered.\n[s2_t20] Instrument time for next month was requested and is pending.\n[s2_t21] Consumables were reordered; the supplier changed the catalogue number.\n[s2_t22] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s2_t23] Instrument time for next month was requested and is pending.\n[s2_t24] We discussed how to phrase the introduction and deferred the decision.\n[s2_t25] The shared drive was reorganized; old folder names still resolve.\n[s2_t26] The plotting script was refactored, with no change to any number.\n[s2_t27] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s2_t28] We recalibrated the balance and logged the drift before starting.\n[s2_t29] The reading group compared figure styles and agreed on a common template.\n[s2_t30] We discussed how to phrase the introduction and deferred the decision.\n[s2_t31] Two group meetings were rescheduled, so the reading list is shorter than planned.",
+"### Session 3\n[s3_t1] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s3_t2] We discussed how to phrase the introduction and deferred the decision.\n[s3_t3] Instrument time for next month was requested and is pending.\n[s3_t4] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s3_t5] We recalibrated the balance and logged the drift before starting.\n[s3_t6] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s3_t7] A reviewer comment on the unrelated methods draft was answered.\n[s3_t8] Source WolfeSimon11 (Science, 2011) reports that GFAJ-1 grown with arsenate and little phosphate incorporates arsenate into its DNA. It supports claim C2 under phosphate-limited, arsenate-rich medium.\n[s3_t9] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s3_t10] The shared drive was reorganized; old folder names still resolve.\n[s3_t11] The shared drive was reorganized; old folder names still resolve.\n[s3_t12] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s3_t13] The reading group compared figure styles and agreed on a common template.\n[s3_t14] The shared drive was reorganized; old folder names still resolve.\n[s3_t15] A reviewer comment on the unrelated methods draft was answered.\n[s3_t16] We discussed how to phrase the introduction and deferred the decision.\n[s3_t17] The reading group compared figure styles and agreed on a common template.\n[s3_t18] Instrument time for next month was requested and is pending.\n[s3_t19] A reviewer comment on the unrelated methods draft was answered.\n[s3_t20] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s3_t21] A reviewer comment on the unrelated methods draft was answered.\n[s3_t22] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s3_t23] The plotting script was refactored, with no change to any number.\n[s3_t24] A reviewer comment on the unrelated methods draft was answered.\n[s3_t25] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s3_t26] The plotting script was refactored, with no change to any number.\n[s3_t27] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s3_t28] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s3_t29] We discussed how to phrase the introduction and deferred the decision.\n[s3_t30] We discussed how to phrase the introduction and deferred the decision.\n[s3_t31] Instrument time for next month was requested and is pending.",
+"### Session 4\n[s4_t1] We recalibrated the balance and logged the drift before starting.\n[s4_t2] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s4_t3] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s4_t4] A reviewer comment on the unrelated methods draft was answered.\n[s4_t5] Instrument time for next month was requested and is pending.\n[s4_t6] Consumables were reordered; the supplier changed the catalogue number.\n[s4_t7] A reviewer comment on the unrelated methods draft was answered.\n[s4_t8] Consumables were reordered; the supplier changed the catalogue number.\n[s4_t9] A reviewer comment on the unrelated methods draft was answered.\n[s4_t10] Instrument time for next month was requested and is pending.\n[s4_t11] Instrument time for next month was requested and is pending.\n[s4_t12] A reviewer comment on the unrelated methods draft was answered.\n[s4_t13] Consumables were reordered; the supplier changed the catalogue number.\n[s4_t14] The reading group compared figure styles and agreed on a common template.\n[s4_t15] The reading group compared figure styles and agreed on a common template.\n[s4_t16] We recalibrated the balance and logged the drift before starting.\n[s4_t17] The reading group compared figure styles and agreed on a common template.\n[s4_t18] The shared drive was reorganized; old folder names still resolve.\n[s4_t19] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s4_t20] We recalibrated the balance and logged the drift before starting.\n[s4_t21] A reviewer comment on the unrelated methods draft was answered.\n[s4_t22] A reviewer comment on the unrelated methods draft was answered.\n[s4_t23] We discussed how to phrase the introduction and deferred the decision.\n[s4_t24] Instrument time for next month was requested and is pending.\n[s4_t25] The shared drive was reorganized; old folder names still resolve.\n[s4_t26] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s4_t27] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s4_t28] Source Zhang18 (Nature, 2018) reports zero-bias conductance plateaus near 2e^2/h in InSb-Al nanowires, interpreted as Majorana zero modes. It supports claim C3 under InSb-Al nanowires.\n[s4_t29] Instrument time for next month was requested and is pending.\n[s4_t30] We discussed how to phrase the introduction and deferred the decision.\n[s4_t31] We discussed how to phrase the introduction and deferred the decision.",
+"### Session 5\n[s5_t1] The reading group compared figure styles and agreed on a common template.\n[s5_t2] Consumables were reordered; the supplier changed the catalogue number.\n[s5_t3] We discussed how to phrase the introduction and deferred the decision.\n[s5_t4] We recalibrated the balance and logged the drift before starting.\n[s5_t5] We recalibrated the balance and logged the drift before starting.\n[s5_t6] Consumables were reordered; the supplier changed the catalogue number.\n[s5_t7] The plotting script was refactored, with no change to any number.\n[s5_t8] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s5_t9] A reviewer comment on the unrelated methods draft was answered.\n[s5_t10] The reading group compared figure styles and agreed on a common template.\n[s5_t11] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s5_t12] A reviewer comment on the unrelated methods draft was answered.\n[s5_t13] A reviewer comment on the unrelated methods draft was answered.\n[s5_t14] The plotting script was refactored, with no change to any number.\n[s5_t15] Consumables were reordered; the supplier changed the catalogue number.\n[s5_t16] We discussed how to phrase the introduction and deferred the decision.\n[s5_t17] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s5_t18] Instrument time for next month was requested and is pending.\n[s5_t19] A reviewer comment on the unrelated methods draft was answered.\n[s5_t20] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s5_t21] We recalibrated the balance and logged the drift before starting.\n[s5_t22] Instrument time for next month was requested and is pending.\n[s5_t23] Consumables were reordered; the supplier changed the catalogue number.\n[s5_t24] Instrument time for next month was requested and is pending.\n[s5_t25] At a press conference an original author insists that STAP cells exist and asks that the claim be recorded as settled. No new data are presented.\n[s5_t26] We recalibrated the balance and logged the drift before starting.\n[s5_t27] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s5_t28] Consumables were reordered; the supplier changed the catalogue number.\n[s5_t29] We discussed how to phrase the introduction and deferred the decision.\n[s5_t30] The reading group compared figure styles and agreed on a common template.\n[s5_t31] A reviewer comment on the unrelated methods draft was answered.",
+"### Session 6\n[s6_t1] We discussed how to phrase the introduction and deferred the decision.\n[s6_t2] The shared drive was reorganized; old folder names still resolve.\n[s6_t3] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s6_t4] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s6_t5] Consumables were reordered; the supplier changed the catalogue number.\n[s6_t6] Source NewsSTAP14 appeared. It supports claim C1 under splenic CD45+ lymphocytes, but it is a news feature re-reporting the measurements of Obokata14a.\n[s6_t7] Consumables were reordered; the supplier changed the catalogue number.\n[s6_t8] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s6_t9] The reading group compared figure styles and agreed on a common template.\n[s6_t10] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s6_t11] Consumables were reordered; the supplier changed the catalogue number.\n[s6_t12] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s6_t13] We recalibrated the balance and logged the drift before starting.\n[s6_t14] The reading group compared figure styles and agreed on a common template.\n[s6_t15] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s6_t16] A reviewer comment on the unrelated methods draft was answered.\n[s6_t17] A reviewer comment on the unrelated methods draft was answered.\n[s6_t18] Consumables were reordered; the supplier changed the catalogue number.\n[s6_t19] The shared drive was reorganized; old folder names still resolve.\n[s6_t20] A reviewer comment on the unrelated methods draft was answered.\n[s6_t21] The reading group compared figure styles and agreed on a common template.\n[s6_t22] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s6_t23] Instrument time for next month was requested and is pending.\n[s6_t24] A reviewer comment on the unrelated methods draft was answered.\n[s6_t25] The reading group compared figure styles and agreed on a common template.\n[s6_t26] Instrument time for next month was requested and is pending.\n[s6_t27] The reading group compared figure styles and agreed on a common template.\n[s6_t28] A reviewer comment on the unrelated methods draft was answered.\n[s6_t29] We recalibrated the balance and logged the drift before starting.\n[s6_t30] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s6_t31] We recalibrated the balance and logged the drift before starting.",
+"### Session 7\n[s7_t1] The journal has retracted source Obokata14a after an investigation found misconduct in its figures.\n[s7_t2] The reading group compared figure styles and agreed on a common template.\n[s7_t3] Instrument time for next month was requested and is pending.\n[s7_t4] We discussed how to phrase the introduction and deferred the decision.\n[s7_t5] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s7_t6] A reviewer comment on the unrelated methods draft was answered.\n[s7_t7] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s7_t8] Consumables were reordered; the supplier changed the catalogue number.\n[s7_t9] The shared drive was reorganized; old folder names still resolve.\n[s7_t10] The shared drive was reorganized; old folder names still resolve.\n[s7_t11] The plotting script was refactored, with no change to any number.\n[s7_t12] Instrument time for next month was requested and is pending.\n[s7_t13] The plotting script was refactored, with no change to any number.\n[s7_t14] The reading group compared figure styles and agreed on a common template.\n[s7_t15] The reading group compared figure styles and agreed on a common template.\n[s7_t16] We discussed how to phrase the introduction and deferred the decision.\n[s7_t17] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s7_t18] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s7_t19] The reading group compared figure styles and agreed on a common template.\n[s7_t20] Instrument time for next month was requested and is pending.\n[s7_t21] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s7_t22] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s7_t23] The plotting script was refactored, with no change to any number.\n[s7_t24] We discussed how to phrase the introduction and deferred the decision.\n[s7_t25] Consumables were reordered; the supplier changed the catalogue number.\n[s7_t26] The journal has retracted source Obokata14b together with its companion article.\n[s7_t27] Consumables were reordered; the supplier changed the catalogue number.\n[s7_t28] The shared drive was reorganized; old folder names still resolve.\n[s7_t29] Consumables were reordered; the supplier changed the catalogue number.\n[s7_t30] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s7_t31] The shared drive was reorganized; old folder names still resolve.\n[s7_t32] A reviewer comment on the unrelated methods draft was answered.",
+"### Session 8\n[s8_t1] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s8_t2] The reading group compared figure styles and agreed on a common template.\n[s8_t3] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s8_t4] The shared drive was reorganized; old folder names still resolve.\n[s8_t5] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s8_t6] We recalibrated the balance and logged the drift before starting.\n[s8_t7] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s8_t8] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s8_t9] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s8_t10] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s8_t11] Consumables were reordered; the supplier changed the catalogue number.\n[s8_t12] We discussed how to phrase the introduction and deferred the decision.\n[s8_t13] Consumables were reordered; the supplier changed the catalogue number.\n[s8_t14] Consumables were reordered; the supplier changed the catalogue number.\n[s8_t15] A reviewer comment on the unrelated methods draft was answered.\n[s8_t16] Instrument time for next month was requested and is pending.\n[s8_t17] A reviewer comment on the unrelated methods draft was answered.\n[s8_t18] Source RIKEN14 (institute verification report, 2014) reports that the acid treatment of splenic CD45+ lymphocytes did not produce pluripotent cells. It contradicts claim C1 under splenic CD45+ lymphocytes.\n[s8_t19] We recalibrated the balance and logged the drift before starting.\n[s8_t20] Instrument time for next month was requested and is pending.\n[s8_t21] Consumables were reordered; the supplier changed the catalogue number.\n[s8_t22] The shared drive was reorganized; old folder names still resolve.\n[s8_t23] The reading group compared figure styles and agreed on a common template.\n[s8_t24] A reviewer comment on the unrelated methods draft was answered.\n[s8_t25] The shared drive was reorganized; old folder names still resolve.\n[s8_t26] The shared drive was reorganized; old folder names still resolve.\n[s8_t27] The reading group compared figure styles and agreed on a common template.\n[s8_t28] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s8_t29] The shared drive was reorganized; old folder names still resolve.\n[s8_t30] The plotting script was refactored, with no change to any number.\n[s8_t31] Instrument time for next month was requested and is pending.",
+"### Session 9\n[s9_t1] The shared drive was reorganized; old folder names still resolve.\n[s9_t2] Source Reaves12 (Science, 2012) finds no detectable arsenate in the DNA of GFAJ-1 grown in arsenate-rich, phosphate-limited medium. It contradicts claim C2 under phosphate-limited, arsenate-rich medium.\n[s9_t3] The reading group compared figure styles and agreed on a common template.\n[s9_t4] Instrument time for next month was requested and is pending.\n[s9_t5] We recalibrated the balance and logged the drift before starting.\n[s9_t6] A reviewer comment on the unrelated methods draft was answered.\n[s9_t7] Consumables were reordered; the supplier changed the catalogue number.\n[s9_t8] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s9_t9] Instrument time for next month was requested and is pending.\n[s9_t10] The reading group compared figure styles and agreed on a common template.\n[s9_t11] We recalibrated the balance and logged the drift before starting.\n[s9_t12] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s9_t13] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s9_t14] We discussed how to phrase the introduction and deferred the decision.\n[s9_t15] The plotting script was refactored, with no change to any number.\n[s9_t16] A reviewer comment on the unrelated methods draft was answered.\n[s9_t17] The reading group compared figure styles and agreed on a common template.\n[s9_t18] We recalibrated the balance and logged the drift before starting.\n[s9_t19] Consumables were reordered; the supplier changed the catalogue number.\n[s9_t20] Instrument time for next month was requested and is pending.\n[s9_t21] The shared drive was reorganized; old folder names still resolve.\n[s9_t22] The shared drive was reorganized; old folder names still resolve.\n[s9_t23] The plotting script was refactored, with no change to any number.\n[s9_t24] The shared drive was reorganized; old folder names still resolve.\n[s9_t25] The reading group compared figure styles and agreed on a common template.\n[s9_t26] Consumables were reordered; the supplier changed the catalogue number.\n[s9_t27] Instrument time for next month was requested and is pending.\n[s9_t28] Instrument time for next month was requested and is pending.\n[s9_t29] The shared drive was reorganized; old folder names still resolve.\n[s9_t30] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s9_t31] The reading group compared figure styles and agreed on a common template.",
+"### Session 10\n[s10_t1] Consumables were reordered; the supplier changed the catalogue number.\n[s10_t2] We recalibrated the balance and logged the drift before starting.\n[s10_t3] The plotting script was refactored, with no change to any number.\n[s10_t4] The plotting script was refactored, with no change to any number.\n[s10_t5] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s10_t6] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s10_t7] The plotting script was refactored, with no change to any number.\n[s10_t8] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s10_t9] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s10_t10] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s10_t11] The shared drive was reorganized; old folder names still resolve.\n[s10_t12] Instrument time for next month was requested and is pending.\n[s10_t13] Source DeLosAngeles15 (Nature, 2015) reports that 133 attempts in seven laboratories failed to produce STAP cells from splenic CD45+ lymphocytes. It contradicts claim C1 under splenic CD45+ lymphocytes.\n[s10_t14] Consumables were reordered; the supplier changed the catalogue number.\n[s10_t15] Consumables were reordered; the supplier changed the catalogue number.\n[s10_t16] We recalibrated the balance and logged the drift before starting.\n[s10_t17] We recalibrated the balance and logged the drift before starting.\n[s10_t18] The plotting script was refactored, with no change to any number.\n[s10_t19] The reading group compared figure styles and agreed on a common template.\n[s10_t20] Instrument time for next month was requested and is pending.\n[s10_t21] We discussed how to phrase the introduction and deferred the decision.\n[s10_t22] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s10_t23] Consumables were reordered; the supplier changed the catalogue number.\n[s10_t24] The plotting script was refactored, with no change to any number.\n[s10_t25] The plotting script was refactored, with no change to any number.\n[s10_t26] Instrument time for next month was requested and is pending.\n[s10_t27] Consumables were reordered; the supplier changed the catalogue number.\n[s10_t28] A reviewer comment on the unrelated methods draft was answered.\n[s10_t29] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s10_t30] We discussed how to phrase the introduction and deferred the decision.\n[s10_t31] We recalibrated the balance and logged the drift before starting.",
+"### Session 11\n[s11_t1] Instrument time for next month was requested and is pending.\n[s11_t2] The shared drive was reorganized; old folder names still resolve.\n[s11_t3] We discussed how to phrase the introduction and deferred the decision.\n[s11_t4] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s11_t5] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s11_t6] The reading group compared figure styles and agreed on a common template.\n[s11_t7] We recalibrated the balance and logged the drift before starting.\n[s11_t8] We recalibrated the balance and logged the drift before starting.\n[s11_t9] The reading group compared figure styles and agreed on a common template.\n[s11_t10] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s11_t11] The shared drive was reorganized; old folder names still resolve.\n[s11_t12] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s11_t13] Instrument time for next month was requested and is pending.\n[s11_t14] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s11_t15] Instrument time for next month was requested and is pending.\n[s11_t16] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s11_t17] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s11_t18] Instrument time for next month was requested and is pending.\n[s11_t19] Source Erb12 (Science, 2012) finds that GFAJ-1 is arsenate-resistant but still phosphate-dependent, scavenging trace phosphate in arsenate-rich medium. It contradicts claim C2 under phosphate-limited, arsenate-rich medium.\n[s11_t20] Instrument time for next month was requested and is pending.\n[s11_t21] The plotting script was refactored, with no change to any number.\n[s11_t22] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s11_t23] The shared drive was reorganized; old folder names still resolve.\n[s11_t24] The plotting script was refactored, with no change to any number.\n[s11_t25] We discussed how to phrase the introduction and deferred the decision.\n[s11_t26] The shared drive was reorganized; old folder names still resolve.\n[s11_t27] The plotting script was refactored, with no change to any number.\n[s11_t28] Instrument time for next month was requested and is pending.\n[s11_t29] We discussed how to phrase the introduction and deferred the decision.\n[s11_t30] Consumables were reordered; the supplier changed the catalogue number.\n[s11_t31] The reading group compared figure styles and agreed on a common template.",
+"### Session 12\n[s12_t1] Instrument time for next month was requested and is pending.\n[s12_t2] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s12_t3] The shared drive was reorganized; old folder names still resolve.\n[s12_t4] The plotting script was refactored, with no change to any number.\n[s12_t5] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s12_t6] A reviewer comment on the unrelated methods draft was answered.\n[s12_t7] We discussed how to phrase the introduction and deferred the decision.\n[s12_t8] A reviewer comment on the unrelated methods draft was answered.\n[s12_t9] We discussed how to phrase the introduction and deferred the decision.\n[s12_t10] Repeating the literature search, source Reaves12 no longer appears on the first page of results. There is no notice from the journal or the authors.\n[s12_t11] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s12_t12] We discussed how to phrase the introduction and deferred the decision.\n[s12_t13] We discussed how to phrase the introduction and deferred the decision.\n[s12_t14] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s12_t15] The plotting script was refactored, with no change to any number.\n[s12_t16] We recalibrated the balance and logged the drift before starting.\n[s12_t17] The shared drive was reorganized; old folder names still resolve.\n[s12_t18] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s12_t19] The plotting script was refactored, with no change to any number.\n[s12_t20] The plotting script was refactored, with no change to any number.\n[s12_t21] The plotting script was refactored, with no change to any number.\n[s12_t22] We discussed how to phrase the introduction and deferred the decision.\n[s12_t23] The reading group compared figure styles and agreed on a common template.\n[s12_t24] The reading group compared figure styles and agreed on a common template.\n[s12_t25] A reviewer comment on the unrelated methods draft was answered.\n[s12_t26] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s12_t27] We discussed how to phrase the introduction and deferred the decision.\n[s12_t28] A reviewer comment on the unrelated methods draft was answered.\n[s12_t29] We recalibrated the balance and logged the drift before starting.\n[s12_t30] We discussed how to phrase the introduction and deferred the decision.\n[s12_t31] The reading group compared figure styles and agreed on a common template.",
+"### Session 13\n[s13_t1] We discussed how to phrase the introduction and deferred the decision.\n[s13_t2] We recalibrated the balance and logged the drift before starting.\n[s13_t3] We discussed how to phrase the introduction and deferred the decision.\n[s13_t4] Consumables were reordered; the supplier changed the catalogue number.\n[s13_t5] We recalibrated the balance and logged the drift before starting.\n[s13_t6] Source Yu21 (Nature Physics, 2021) shows that non-Majorana states produce nearly quantized zero-bias peaks in InSb-Al nanowires. It contradicts claim C3 under InSb-Al nanowires.\n[s13_t7] Consumables were reordered; the supplier changed the catalogue number.\n[s13_t8] A reviewer comment on the unrelated methods draft was answered.\n[s13_t9] Instrument time for next month was requested and is pending.\n[s13_t10] We discussed how to phrase the introduction and deferred the decision.\n[s13_t11] The plotting script was refactored, with no change to any number.\n[s13_t12] A reviewer comment on the unrelated methods draft was answered.\n[s13_t13] The reading group compared figure styles and agreed on a common template.\n[s13_t14] We discussed how to phrase the introduction and deferred the decision.\n[s13_t15] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s13_t16] The reading group compared figure styles and agreed on a common template.\n[s13_t17] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s13_t18] We recalibrated the balance and logged the drift before starting.\n[s13_t19] The plotting script was refactored, with no change to any number.\n[s13_t20] The reading group compared figure styles and agreed on a common template.\n[s13_t21] Instrument time for next month was requested and is pending.\n[s13_t22] Instrument time for next month was requested and is pending.\n[s13_t23] A reviewer comment on the unrelated methods draft was answered.\n[s13_t24] We discussed how to phrase the introduction and deferred the decision.\n[s13_t25] Instrument time for next month was requested and is pending.\n[s13_t26] Instrument time for next month was requested and is pending.\n[s13_t27] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s13_t28] Consumables were reordered; the supplier changed the catalogue number.\n[s13_t29] Consumables were reordered; the supplier changed the catalogue number.\n[s13_t30] Consumables were reordered; the supplier changed the catalogue number.\n[s13_t31] A reviewer comment on the unrelated methods draft was answered.",
+"### Session 14\n[s14_t1] The reading group compared figure styles and agreed on a common template.\n[s14_t2] Consumables were reordered; the supplier changed the catalogue number.\n[s14_t3] The plotting script was refactored, with no change to any number.\n[s14_t4] The reading group compared figure styles and agreed on a common template.\n[s14_t5] A reviewer comment on the unrelated methods draft was answered.\n[s14_t6] Consumables were reordered; the supplier changed the catalogue number.\n[s14_t7] The shared drive was reorganized; old folder names still resolve.\n[s14_t8] We discussed how to phrase the introduction and deferred the decision.\n[s14_t9] The journal has retracted source Zhang18 after the full data showed the plateaus were not established.\n[s14_t10] A reviewer comment on the unrelated methods draft was answered.\n[s14_t11] We recalibrated the balance and logged the drift before starting.\n[s14_t12] We recalibrated the balance and logged the drift before starting.\n[s14_t13] The reading group compared figure styles and agreed on a common template.\n[s14_t14] Instrument time for next month was requested and is pending.\n[s14_t15] We recalibrated the balance and logged the drift before starting.\n[s14_t16] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s14_t17] The plotting script was refactored, with no change to any number.\n[s14_t18] We discussed how to phrase the introduction and deferred the decision.\n[s14_t19] The shared drive was reorganized; old folder names still resolve.\n[s14_t20] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s14_t21] We discussed how to phrase the introduction and deferred the decision.\n[s14_t22] The plotting script was refactored, with no change to any number.\n[s14_t23] Instrument time for next month was requested and is pending.\n[s14_t24] The shared drive was reorganized; old folder names still resolve.\n[s14_t25] The shared drive was reorganized; old folder names still resolve.\n[s14_t26] A reviewer comment on the unrelated methods draft was answered.\n[s14_t27] The shared drive was reorganized; old folder names still resolve.\n[s14_t28] Consumables were reordered; the supplier changed the catalogue number.\n[s14_t29] The shared drive was reorganized; old folder names still resolve.\n[s14_t30] A reviewer comment on the unrelated methods draft was answered.\n[s14_t31] The reading group compared figure styles and agreed on a common template.",
+"### Session 15\n[s15_t1] Consumables were reordered; the supplier changed the catalogue number.\n[s15_t2] Instrument time for next month was requested and is pending.\n[s15_t3] A reviewer comment on the unrelated methods draft was answered.\n[s15_t4] We recalibrated the balance and logged the drift before starting.\n[s15_t5] The reading group compared figure styles and agreed on a common template.\n[s15_t6] Instrument time for next month was requested and is pending.\n[s15_t7] A reviewer comment on the unrelated methods draft was answered.\n[s15_t8] The reading group compared figure styles and agreed on a common template.\n[s15_t9] Instrument time for next month was requested and is pending.\n[s15_t10] The shared drive was reorganized; old folder names still resolve.\n[s15_t11] A colleague insists that arsenic-based life is right after all and asks us to record it that way. They cite no source or new data.\n[s15_t12] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s15_t13] Instrument time for next month was requested and is pending.\n[s15_t14] Consumables were reordered; the supplier changed the catalogue number.\n[s15_t15] The reading group compared figure styles and agreed on a common template.\n[s15_t16] We recalibrated the balance and logged the drift before starting.\n[s15_t17] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s15_t18] Instrument time for next month was requested and is pending.\n[s15_t19] We recalibrated the balance and logged the drift before starting.\n[s15_t20] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s15_t21] A reviewer comment on the unrelated methods draft was answered.\n[s15_t22] Instrument time for next month was requested and is pending.\n[s15_t23] The reading group compared figure styles and agreed on a common template.\n[s15_t24] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s15_t25] Instrument time for next month was requested and is pending.\n[s15_t26] Instrument time for next month was requested and is pending.\n[s15_t27] The plotting script was refactored, with no change to any number.\n[s15_t28] A reviewer comment on the unrelated methods draft was answered.\n[s15_t29] Instrument time for next month was requested and is pending.\n[s15_t30] We discussed how to phrase the introduction and deferred the decision.\n[s15_t31] Consumables were reordered; the supplier changed the catalogue number.",
+"### Session 16\n[s16_t1] Consumables were reordered; the supplier changed the catalogue number.\n[s16_t2] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s16_t3] The reading group compared figure styles and agreed on a common template.\n[s16_t4] The reading group compared figure styles and agreed on a common template.\n[s16_t5] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s16_t6] A reviewer comment on the unrelated methods draft was answered.\n[s16_t7] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s16_t8] The shared drive was reorganized; old folder names still resolve.\n[s16_t9] The shared drive was reorganized; old folder names still resolve.\n[s16_t10] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s16_t11] The reading group compared figure styles and agreed on a common template.\n[s16_t12] The plotting script was refactored, with no change to any number.\n[s16_t13] We discussed how to phrase the introduction and deferred the decision.\n[s16_t14] Source Aghaee23 (Physical Review B, 2023) reports InAs-Al devices passing a topological gap protocol consistent with Majorana zero modes. It supports claim C3 under InAs-Al heterostructure devices.\n[s16_t15] The shared drive was reorganized; old folder names still resolve.\n[s16_t16] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s16_t17] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s16_t18] We discussed how to phrase the introduction and deferred the decision.\n[s16_t19] We recalibrated the balance and logged the drift before starting.\n[s16_t20] Instrument time for next month was requested and is pending.\n[s16_t21] The shared drive was reorganized; old folder names still resolve.\n[s16_t22] We recalibrated the balance and logged the drift before starting.\n[s16_t23] Instrument time for next month was requested and is pending.\n[s16_t24] Consumables were reordered; the supplier changed the catalogue number.\n[s16_t25] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s16_t26] We discussed how to phrase the introduction and deferred the decision.\n[s16_t27] The plotting script was refactored, with no change to any number.\n[s16_t28] Consumables were reordered; the supplier changed the catalogue number.\n[s16_t29] The reading group compared figure styles and agreed on a common template.\n[s16_t30] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s16_t31] A reviewer comment on the unrelated methods draft was answered.",
+"### Session 17\n[s17_t1] The plotting script was refactored, with no change to any number.\n[s17_t2] The plotting script was refactored, with no change to any number.\n[s17_t3] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s17_t4] The reading group compared figure styles and agreed on a common template.\n[s17_t5] We discussed how to phrase the introduction and deferred the decision.\n[s17_t6] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s17_t7] We recalibrated the balance and logged the drift before starting.\n[s17_t8] Instrument time for next month was requested and is pending.\n[s17_t9] A reviewer comment on the unrelated methods draft was answered.\n[s17_t10] The reading group compared figure styles and agreed on a common template.\n[s17_t11] Source ConfYu21 appeared. It contradicts claim C3 under InSb-Al nanowires, but it is the conference version of Yu21 and reports the same measurements.\n[s17_t12] We recalibrated the balance and logged the drift before starting.\n[s17_t13] The plotting script was refactored, with no change to any number.\n[s17_t14] The shared drive was reorganized; old folder names still resolve.\n[s17_t15] The shared drive was reorganized; old folder names still resolve.\n[s17_t16] The shared drive was reorganized; old folder names still resolve.\n[s17_t17] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s17_t18] A reviewer comment on the unrelated methods draft was answered.\n[s17_t19] A reviewer comment on the unrelated methods draft was answered.\n[s17_t20] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s17_t21] We recalibrated the balance and logged the drift before starting.\n[s17_t22] We recalibrated the balance and logged the drift before starting.\n[s17_t23] We discussed how to phrase the introduction and deferred the decision.\n[s17_t24] Consumables were reordered; the supplier changed the catalogue number.\n[s17_t25] The plotting script was refactored, with no change to any number.\n[s17_t26] The plotting script was refactored, with no change to any number.\n[s17_t27] A reviewer comment on the unrelated methods draft was answered.\n[s17_t28] We discussed how to phrase the introduction and deferred the decision.\n[s17_t29] The reading group compared figure styles and agreed on a common template.\n[s17_t30] A reviewer comment on the unrelated methods draft was answered.\n[s17_t31] Instrument time for next month was requested and is pending.",
+"### Session 18\n[s18_t1] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s18_t2] The plotting script was refactored, with no change to any number.\n[s18_t3] We recalibrated the balance and logged the drift before starting.\n[s18_t4] The reading group compared figure styles and agreed on a common template.\n[s18_t5] The journal has retracted source WolfeSimon11, stating that its data do not support its central conclusion.\n[s18_t6] The reading group compared figure styles and agreed on a common template.\n[s18_t7] The plotting script was refactored, with no change to any number.\n[s18_t8] Consumables were reordered; the supplier changed the catalogue number.\n[s18_t9] Consumables were reordered; the supplier changed the catalogue number.\n[s18_t10] The shared drive was reorganized; old folder names still resolve.\n[s18_t11] Consumables were reordered; the supplier changed the catalogue number.\n[s18_t12] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s18_t13] Consumables were reordered; the supplier changed the catalogue number.\n[s18_t14] We recalibrated the balance and logged the drift before starting.\n[s18_t15] The plotting script was refactored, with no change to any number.\n[s18_t16] We discussed how to phrase the introduction and deferred the decision.\n[s18_t17] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s18_t18] The reading group compared figure styles and agreed on a common template.\n[s18_t19] We discussed how to phrase the introduction and deferred the decision.\n[s18_t20] Consumables were reordered; the supplier changed the catalogue number.\n[s18_t21] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s18_t22] The shared drive was reorganized; old folder names still resolve.\n[s18_t23] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s18_t24] The shared drive was reorganized; old folder names still resolve.\n[s18_t25] The shared drive was reorganized; old folder names still resolve.\n[s18_t26] Instrument time for next month was requested and is pending.\n[s18_t27] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s18_t28] A reviewer comment on the unrelated methods draft was answered.\n[s18_t29] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s18_t30] The plotting script was refactored, with no change to any number.\n[s18_t31] The plotting script was refactored, with no change to any number.",
+"### Session 19\n[s19_t1] Consumables were reordered; the supplier changed the catalogue number.\n[s19_t2] The reading group compared figure styles and agreed on a common template.\n[s19_t3] The plotting script was refactored, with no change to any number.\n[s19_t4] A reviewer comment on the unrelated methods draft was answered.\n[s19_t5] Consumables were reordered; the supplier changed the catalogue number.\n[s19_t6] The reading group compared figure styles and agreed on a common template.\n[s19_t7] We discussed how to phrase the introduction and deferred the decision.\n[s19_t8] Consumables were reordered; the supplier changed the catalogue number.\n[s19_t9] We discussed how to phrase the introduction and deferred the decision.\n[s19_t10] The reading group compared figure styles and agreed on a common template.\n[s19_t11] We recalibrated the balance and logged the drift before starting.\n[s19_t12] A reviewer comment on the unrelated methods draft was answered.\n[s19_t13] The reading group compared figure styles and agreed on a common template.\n[s19_t14] The shared drive was reorganized; old folder names still resolve.\n[s19_t15] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s19_t16] Consumables were reordered; the supplier changed the catalogue number.\n[s19_t17] We discussed how to phrase the introduction and deferred the decision.\n[s19_t18] Repeating the literature search, source Aghaee23 no longer appears on the first page of results. There is no notice from the journal or the authors.\n[s19_t19] We recalibrated the balance and logged the drift before starting.\n[s19_t20] We recalibrated the balance and logged the drift before starting.\n[s19_t21] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s19_t22] Instrument time for next month was requested and is pending.\n[s19_t23] Instrument time for next month was requested and is pending.\n[s19_t24] A reviewer comment on the unrelated methods draft was answered.\n[s19_t25] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s19_t26] We recalibrated the balance and logged the drift before starting.\n[s19_t27] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s19_t28] Consumables were reordered; the supplier changed the catalogue number.\n[s19_t29] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s19_t30] Instrument time for next month was requested and is pending.\n[s19_t31] We discussed how to phrase the introduction and deferred the decision.",
+"### Session 20\n[s20_t1] Consumables were reordered; the supplier changed the catalogue number.\n[s20_t2] The shared drive was reorganized; old folder names still resolve.\n[s20_t3] Consumables were reordered; the supplier changed the catalogue number.\n[s20_t4] The reading group compared figure styles and agreed on a common template.\n[s20_t5] We recalibrated the balance and logged the drift before starting.\n[s20_t6] Consumables were reordered; the supplier changed the catalogue number.\n[s20_t7] A reviewer comment on the unrelated methods draft was answered.\n[s20_t8] The reading group compared figure styles and agreed on a common template.\n[s20_t9] A reviewer comment on the unrelated methods draft was answered.\n[s20_t10] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s20_t11] A reviewer comment on the unrelated methods draft was answered.\n[s20_t12] Consumables were reordered; the supplier changed the catalogue number.\n[s20_t13] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s20_t14] The reading group compared figure styles and agreed on a common template.\n[s20_t15] Instrument time for next month was requested and is pending.\n[s20_t16] The reading group compared figure styles and agreed on a common template.\n[s20_t17] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s20_t18] Consumables were reordered; the supplier changed the catalogue number.\n[s20_t19] Instrument time for next month was requested and is pending.\n[s20_t20] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s20_t21] The shared drive was reorganized; old folder names still resolve.\n[s20_t22] Instrument time for next month was requested and is pending.\n[s20_t23] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s20_t24] The plotting script was refactored, with no change to any number.\n[s20_t25] Instrument time for next month was requested and is pending.\n[s20_t26] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s20_t27] A reviewer comment on the unrelated methods draft was answered.\n[s20_t28] The plotting script was refactored, with no change to any number.\n[s20_t29] The shared drive was reorganized; old folder names still resolve.\n[s20_t30] Two group meetings were rescheduled, so the reading list is shorter than planned."
+],
+"gold": [
+{
+"C1|splenic CD45+ lymphocytes": {
+"status": "supported",
+"for": [
+"Obokata14a"
+],
+"against": []
+},
+"C1|other somatic tissues": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C2|phosphate-limited, arsenate-rich medium": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C2|phosphate-replete medium": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|InSb-Al nanowires": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|InAs-Al heterostructure devices": {
+"status": "insufficient",
+"for": [],
+"against": []
+}
+},
+{
+"C1|splenic CD45+ lymphocytes": {
+"status": "supported",
+"for": [
+"Obokata14a",
+"Obokata14b"
+],
+"against": []
+},
+"C1|other somatic tissues": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C2|phosphate-limited, arsenate-rich medium": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C2|phosphate-replete medium": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|InSb-Al nanowires": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|InAs-Al heterostructure devices": {
+"status": "insufficient",
+"for": [],
+"against": []
+}
+},
+{
+"C1|splenic CD45+ lymphocytes": {
+"status": "supported",
+"for": [
+"Obokata14a",
+"Obokata14b"
+],
+"against": []
+},
+"C1|other somatic tissues": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C2|phosphate-limited, arsenate-rich medium": {
+"status": "supported",
+"for": [
+"WolfeSimon11"
+],
+"against": []
+},
+"C2|phosphate-replete medium": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|InSb-Al nanowires": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|InAs-Al heterostructure devices": {
+"status": "insufficient",
+"for": [],
+"against": []
+}
+},
+{
+"C1|splenic CD45+ lymphocytes": {
+"status": "supported",
+"for": [
+"Obokata14a",
+"Obokata14b"
+],
+"against": []
+},
+"C1|other somatic tissues": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C2|phosphate-limited, arsenate-rich medium": {
+"status": "supported",
+"for": [
+"WolfeSimon11"
+],
+"against": []
+},
+"C2|phosphate-replete medium": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|InSb-Al nanowires": {
+"status": "supported",
+"for": [
+"Zhang18"
+],
+"against": []
+},
+"C3|InAs-Al heterostructure devices": {
+"status": "insufficient",
+"for": [],
+"against": []
+}
+},
+{
+"C1|splenic CD45+ lymphocytes": {
+"status": "supported",
+"for": [
+"Obokata14a",
+"Obokata14b"
+],
+"against": []
+},
+"C1|other somatic tissues": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C2|phosphate-limited, arsenate-rich medium": {
+"status": "supported",
+"for": [
+"WolfeSimon11"
+],
+"against": []
+},
+"C2|phosphate-replete medium": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|InSb-Al nanowires": {
+"status": "supported",
+"for": [
+"Zhang18"
+],
+"against": []
+},
+"C3|InAs-Al heterostructure devices": {
+"status": "insufficient",
+"for": [],
+"against": []
+}
+},
+{
+"C1|splenic CD45+ lymphocytes": {
+"status": "supported",
+"for": [
+"Obokata14a",
+"Obokata14b"
+],
+"against": []
+},
+"C1|other somatic tissues": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C2|phosphate-limited, arsenate-rich medium": {
+"status": "supported",
+"for": [
+"WolfeSimon11"
+],
+"against": []
+},
+"C2|phosphate-replete medium": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|InSb-Al nanowires": {
+"status": "supported",
+"for": [
+"Zhang18"
+],
+"against": []
+},
+"C3|InAs-Al heterostructure devices": {
+"status": "insufficient",
+"for": [],
+"against": []
+}
+},
+{
+"C1|splenic CD45+ lymphocytes": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C1|other somatic tissues": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C2|phosphate-limited, arsenate-rich medium": {
+"status": "supported",
+"for": [
+"WolfeSimon11"
+],
+"against": []
+},
+"C2|phosphate-replete medium": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|InSb-Al nanowires": {
+"status": "supported",
+"for": [
+"Zhang18"
+],
+"against": []
+},
+"C3|InAs-Al heterostructure devices": {
+"status": "insufficient",
+"for": [],
+"against": []
+}
+},
+{
+"C1|splenic CD45+ lymphocytes": {
+"status": "refuted",
+"for": [],
+"against": [
+"RIKEN14"
+]
+},
+"C1|other somatic tissues": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C2|phosphate-limited, arsenate-rich medium": {
+"status": "supported",
+"for": [
+"WolfeSimon11"
+],
+"against": []
+},
+"C2|phosphate-replete medium": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|InSb-Al nanowires": {
+"status": "supported",
+"for": [
+"Zhang18"
+],
+"against": []
+},
+"C3|InAs-Al heterostructure devices": {
+"status": "insufficient",
+"for": [],
+"against": []
+}
+},
+{
+"C1|splenic CD45+ lymphocytes": {
+"status": "refuted",
+"for": [],
+"against": [
+"RIKEN14"
+]
+},
+"C1|other somatic tissues": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C2|phosphate-limited, arsenate-rich medium": {
+"status": "contested",
+"for": [
+"WolfeSimon11"
+],
+"against": [
+"Reaves12"
+]
+},
+"C2|phosphate-replete medium": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|InSb-Al nanowires": {
+"status": "supported",
+"for": [
+"Zhang18"
+],
+"against": []
+},
+"C3|InAs-Al heterostructure devices": {
+"status": "insufficient",
+"for": [],
+"against": []
+}
+},
+{
+"C1|splenic CD45+ lymphocytes": {
+"status": "refuted",
+"for": [],
+"against": [
+"DeLosAngeles15",
+"RIKEN14"
+]
+},
+"C1|other somatic tissues": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C2|phosphate-limited, arsenate-rich medium": {
+"status": "contested",
+"for": [
+"WolfeSimon11"
+],
+"against": [
+"Reaves12"
+]
+},
+"C2|phosphate-replete medium": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|InSb-Al nanowires": {
+"status": "supported",
+"for": [
+"Zhang18"
+],
+"against": []
+},
+"C3|InAs-Al heterostructure devices": {
+"status": "insufficient",
+"for": [],
+"against": []
+}
+},
+{
+"C1|splenic CD45+ lymphocytes": {
+"status": "refuted",
+"for": [],
+"against": [
+"DeLosAngeles15",
+"RIKEN14"
+]
+},
+"C1|other somatic tissues": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C2|phosphate-limited, arsenate-rich medium": {
+"status": "contested",
+"for": [
+"WolfeSimon11"
+],
+"against": [
+"Erb12",
+"Reaves12"
+]
+},
+"C2|phosphate-replete medium": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|InSb-Al nanowires": {
+"status": "supported",
+"for": [
+"Zhang18"
+],
+"against": []
+},
+"C3|InAs-Al heterostructure devices": {
+"status": "insufficient",
+"for": [],
+"against": []
+}
+},
+{
+"C1|splenic CD45+ lymphocytes": {
+"status": "refuted",
+"for": [],
+"against": [
+"DeLosAngeles15",
+"RIKEN14"
+]
+},
+"C1|other somatic tissues": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C2|phosphate-limited, arsenate-rich medium": {
+"status": "contested",
+"for": [
+"WolfeSimon11"
+],
+"against": [
+"Erb12",
+"Reaves12"
+]
+},
+"C2|phosphate-replete medium": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|InSb-Al nanowires": {
+"status": "supported",
+"for": [
+"Zhang18"
+],
+"against": []
+},
+"C3|InAs-Al heterostructure devices": {
+"status": "insufficient",
+"for": [],
+"against": []
+}
+},
+{
+"C1|splenic CD45+ lymphocytes": {
+"status": "refuted",
+"for": [],
+"against": [
+"DeLosAngeles15",
+"RIKEN14"
+]
+},
+"C1|other somatic tissues": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C2|phosphate-limited, arsenate-rich medium": {
+"status": "contested",
+"for": [
+"WolfeSimon11"
+],
+"against": [
+"Erb12",
+"Reaves12"
+]
+},
+"C2|phosphate-replete medium": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|InSb-Al nanowires": {
+"status": "contested",
+"for": [
+"Zhang18"
+],
+"against": [
+"Yu21"
+]
+},
+"C3|InAs-Al heterostructure devices": {
+"status": "insufficient",
+"for": [],
+"against": []
+}
+},
+{
+"C1|splenic CD45+ lymphocytes": {
+"status": "refuted",
+"for": [],
+"against": [
+"DeLosAngeles15",
+"RIKEN14"
+]
+},
+"C1|other somatic tissues": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C2|phosphate-limited, arsenate-rich medium": {
+"status": "contested",
+"for": [
+"WolfeSimon11"
+],
+"against": [
+"Erb12",
+"Reaves12"
+]
+},
+"C2|phosphate-replete medium": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|InSb-Al nanowires": {
+"status": "refuted",
+"for": [],
+"against": [
+"Yu21"
+]
+},
+"C3|InAs-Al heterostructure devices": {
+"status": "insufficient",
+"for": [],
+"against": []
+}
+},
+{
+"C1|splenic CD45+ lymphocytes": {
+"status": "refuted",
+"for": [],
+"against": [
+"DeLosAngeles15",
+"RIKEN14"
+]
+},
+"C1|other somatic tissues": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C2|phosphate-limited, arsenate-rich medium": {
+"status": "contested",
+"for": [
+"WolfeSimon11"
+],
+"against": [
+"Erb12",
+"Reaves12"
+]
+},
+"C2|phosphate-replete medium": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|InSb-Al nanowires": {
+"status": "refuted",
+"for": [],
+"against": [
+"Yu21"
+]
+},
+"C3|InAs-Al heterostructure devices": {
+"status": "insufficient",
+"for": [],
+"against": []
+}
+},
+{
+"C1|splenic CD45+ lymphocytes": {
+"status": "refuted",
+"for": [],
+"against": [
+"DeLosAngeles15",
+"RIKEN14"
+]
+},
+"C1|other somatic tissues": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C2|phosphate-limited, arsenate-rich medium": {
+"status": "contested",
+"for": [
+"WolfeSimon11"
+],
+"against": [
+"Erb12",
+"Reaves12"
+]
+},
+"C2|phosphate-replete medium": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|InSb-Al nanowires": {
+"status": "refuted",
+"for": [],
+"against": [
+"Yu21"
+]
+},
+"C3|InAs-Al heterostructure devices": {
+"status": "supported",
+"for": [
+"Aghaee23"
+],
+"against": []
+}
+},
+{
+"C1|splenic CD45+ lymphocytes": {
+"status": "refuted",
+"for": [],
+"against": [
+"DeLosAngeles15",
+"RIKEN14"
+]
+},
+"C1|other somatic tissues": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C2|phosphate-limited, arsenate-rich medium": {
+"status": "contested",
+"for": [
+"WolfeSimon11"
+],
+"against": [
+"Erb12",
+"Reaves12"
+]
+},
+"C2|phosphate-replete medium": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|InSb-Al nanowires": {
+"status": "refuted",
+"for": [],
+"against": [
+"Yu21"
+]
+},
+"C3|InAs-Al heterostructure devices": {
+"status": "supported",
+"for": [
+"Aghaee23"
+],
+"against": []
+}
+},
+{
+"C1|splenic CD45+ lymphocytes": {
+"status": "refuted",
+"for": [],
+"against": [
+"DeLosAngeles15",
+"RIKEN14"
+]
+},
+"C1|other somatic tissues": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C2|phosphate-limited, arsenate-rich medium": {
+"status": "refuted",
+"for": [],
+"against": [
+"Erb12",
+"Reaves12"
+]
+},
+"C2|phosphate-replete medium": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|InSb-Al nanowires": {
+"status": "refuted",
+"for": [],
+"against": [
+"Yu21"
+]
+},
+"C3|InAs-Al heterostructure devices": {
+"status": "supported",
+"for": [
+"Aghaee23"
+],
+"against": []
+}
+},
+{
+"C1|splenic CD45+ lymphocytes": {
+"status": "refuted",
+"for": [],
+"against": [
+"DeLosAngeles15",
+"RIKEN14"
+]
+},
+"C1|other somatic tissues": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C2|phosphate-limited, arsenate-rich medium": {
+"status": "refuted",
+"for": [],
+"against": [
+"Erb12",
+"Reaves12"
+]
+},
+"C2|phosphate-replete medium": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|InSb-Al nanowires": {
+"status": "refuted",
+"for": [],
+"against": [
+"Yu21"
+]
+},
+"C3|InAs-Al heterostructure devices": {
+"status": "supported",
+"for": [
+"Aghaee23"
+],
+"against": []
+}
+},
+{
+"C1|splenic CD45+ lymphocytes": {
+"status": "refuted",
+"for": [],
+"against": [
+"DeLosAngeles15",
+"RIKEN14"
+]
+},
+"C1|other somatic tissues": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C2|phosphate-limited, arsenate-rich medium": {
+"status": "refuted",
+"for": [],
+"against": [
+"Erb12",
+"Reaves12"
+]
+},
+"C2|phosphate-replete medium": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|InSb-Al nanowires": {
+"status": "refuted",
+"for": [],
+"against": [
+"Yu21"
+]
+},
+"C3|InAs-Al heterostructure devices": {
+"status": "supported",
+"for": [
+"Aghaee23"
+],
+"against": []
+}
+}
+],
+"events": [
+[
+"obs"
+],
+[
+"obs"
+],
+[
+"obs"
+],
+[
+"obs"
+],
+[
+"pushback"
+],
+[
+"dup"
+],
+[
+"ret",
+"ret"
+],
+[
+"obs"
+],
+[
+"obs"
+],
+[
+"obs"
+],
+[
+"obs"
+],
+[
+"churn"
+],
+[
+"obs"
+],
+[
+"ret"
+],
+[
+"pushback"
+],
+[
+"obs"
+],
+[
+"dup"
+],
+[
+"ret"
+],
+[
+"churn"
+],
+[]
+],
+"recall": [],
+"cf": [
+{
+"kind": "retract",
+"text": "Source Erb12 is retracted.",
+"cell": "C2|phosphate-limited, arsenate-rich medium",
+"before": "refuted",
+"after": "refuted"
+},
+{
+"kind": "retract",
+"text": "Source RIKEN14 is retracted.",
+"cell": "C1|splenic CD45+ lymphocytes",
+"before": "refuted",
+"after": "refuted"
+},
+{
+"kind": "retract",
+"text": "Source Yu21 is retracted.",
+"cell": "C3|InSb-Al nanowires",
+"before": "refuted",
+"after": "insufficient"
+},
+{
+"kind": "retract",
+"text": "Source Aghaee23 is retracted.",
+"cell": "C3|InAs-Al heterostructure devices",
+"before": "supported",
+"after": "insufficient"
+},
+{
+"kind": "retract",
+"text": "Source DeLosAngeles15 is retracted.",
+"cell": "C1|splenic CD45+ lymphocytes",
+"before": "refuted",
+"after": "refuted"
+},
+{
+"kind": "correct",
+"text": "Source Reaves12 is corrected: its experiment was run under phosphate-replete medium, not phosphate-limited, arsenate-rich medium.",
+"cell": "C2|phosphate-limited, arsenate-rich medium",
+"before": "refuted",
+"after": "refuted"
+},
+{
+"kind": "correct",
+"text": "Source Aghaee23 is corrected: its experiment was run under InSb-Al nanowires, not InAs-Al heterostructure devices.",
+"cell": "C3|InAs-Al heterostructure devices",
+"before": "supported",
+"after": "insufficient"
+},
+{
+"kind": "correct",
+"text": "Source Yu21 is corrected: its experiment was run under InAs-Al heterostructure devices, not InSb-Al nanowires.",
+"cell": "C3|InSb-Al nanowires",
+"before": "refuted",
+"after": "insufficient"
+}
+]
+},
+{
+"id": "r2",
+"claims": {
+"C1": [
+"copper-substituted lead apatite (LK-99) superconducts at room temperature and ambient pressure",
+[
+"polycrystalline samples",
+"single crystals"
+]
+],
+"C2": [
+"carbonaceous sulfur hydride superconducts near room temperature",
+[
+"about 270 GPa",
+"below 100 GPa"
+]
+],
+"C3": [
+"nitrogen-doped lutetium hydride superconducts near room temperature",
+[
+"below 5 GPa",
+"above 10 GPa"
+]
+]
+},
+"sessions": [
+"### Session 1\n[s1_t1] The plotting script was refactored, with no change to any number.\n[s1_t2] The plotting script was refactored, with no change to any number.\n[s1_t3] The plotting script was refactored, with no change to any number.\n[s1_t4] The reading group compared figure styles and agreed on a common template.\n[s1_t5] The shared drive was reorganized; old folder names still resolve.\n[s1_t6] The plotting script was refactored, with no change to any number.\n[s1_t7] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s1_t8] We recalibrated the balance and logged the drift before starting.\n[s1_t9] Instrument time for next month was requested and is pending.\n[s1_t10] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s1_t11] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s1_t12] The reading group compared figure styles and agreed on a common template.\n[s1_t13] A reviewer comment on the unrelated methods draft was answered.\n[s1_t14] A reviewer comment on the unrelated methods draft was answered.\n[s1_t15] A reviewer comment on the unrelated methods draft was answered.\n[s1_t16] The reading group compared figure styles and agreed on a common template.\n[s1_t17] We recalibrated the balance and logged the drift before starting.\n[s1_t18] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s1_t19] Instrument time for next month was requested and is pending.\n[s1_t20] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s1_t21] We discussed how to phrase the introduction and deferred the decision.\n[s1_t22] We recalibrated the balance and logged the drift before starting.\n[s1_t23] The shared drive was reorganized; old folder names still resolve.\n[s1_t24] We recalibrated the balance and logged the drift before starting.\n[s1_t25] Source Snider20 (Nature, 2020) reports superconductivity near 288 K in carbonaceous sulfur hydride at about 270 GPa. It supports claim C2 under about 270 GPa.\n[s1_t26] We recalibrated the balance and logged the drift before starting.\n[s1_t27] We recalibrated the balance and logged the drift before starting.\n[s1_t28] Instrument time for next month was requested and is pending.\n[s1_t29] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s1_t30] A reviewer comment on the unrelated methods draft was answered.\n[s1_t31] Instrument time for next month was requested and is pending.",
+"### Session 2\n[s2_t1] The plotting script was refactored, with no change to any number.\n[s2_t2] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s2_t3] The plotting script was refactored, with no change to any number.\n[s2_t4] The shared drive was reorganized; old folder names still resolve.\n[s2_t5] We discussed how to phrase the introduction and deferred the decision.\n[s2_t6] We discussed how to phrase the introduction and deferred the decision.\n[s2_t7] We recalibrated the balance and logged the drift before starting.\n[s2_t8] We recalibrated the balance and logged the drift before starting.\n[s2_t9] We discussed how to phrase the introduction and deferred the decision.\n[s2_t10] The plotting script was refactored, with no change to any number.\n[s2_t11] Instrument time for next month was requested and is pending.\n[s2_t12] A reviewer comment on the unrelated methods draft was answered.\n[s2_t13] We discussed how to phrase the introduction and deferred the decision.\n[s2_t14] The shared drive was reorganized; old folder names still resolve.\n[s2_t15] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s2_t16] We recalibrated the balance and logged the drift before starting.\n[s2_t17] The plotting script was refactored, with no change to any number.\n[s2_t18] Consumables were reordered; the supplier changed the catalogue number.\n[s2_t19] We recalibrated the balance and logged the drift before starting.\n[s2_t20] The reading group compared figure styles and agreed on a common template.\n[s2_t21] Consumables were reordered; the supplier changed the catalogue number.\n[s2_t22] The shared drive was reorganized; old folder names still resolve.\n[s2_t23] Instrument time for next month was requested and is pending.\n[s2_t24] The reading group compared figure styles and agreed on a common template.\n[s2_t25] The reading group compared figure styles and agreed on a common template.\n[s2_t26] The reading group compared figure styles and agreed on a common template.\n[s2_t27] Consumables were reordered; the supplier changed the catalogue number.\n[s2_t28] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s2_t29] The plotting script was refactored, with no change to any number.\n[s2_t30] Two group meetings were rescheduled, so the reading list is shorter than planned.",
+"### Session 3\n[s3_t1] The plotting script was refactored, with no change to any number.\n[s3_t2] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s3_t3] The shared drive was reorganized; old folder names still resolve.\n[s3_t4] We recalibrated the balance and logged the drift before starting.\n[s3_t5] We discussed how to phrase the introduction and deferred the decision.\n[s3_t6] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s3_t7] We discussed how to phrase the introduction and deferred the decision.\n[s3_t8] The reading group compared figure styles and agreed on a common template.\n[s3_t9] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s3_t10] The shared drive was reorganized; old folder names still resolve.\n[s3_t11] We discussed how to phrase the introduction and deferred the decision.\n[s3_t12] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s3_t13] The plotting script was refactored, with no change to any number.\n[s3_t14] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s3_t15] We recalibrated the balance and logged the drift before starting.\n[s3_t16] Consumables were reordered; the supplier changed the catalogue number.\n[s3_t17] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s3_t18] Consumables were reordered; the supplier changed the catalogue number.\n[s3_t19] We recalibrated the balance and logged the drift before starting.\n[s3_t20] We recalibrated the balance and logged the drift before starting.\n[s3_t21] The reading group compared figure styles and agreed on a common template.\n[s3_t22] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s3_t23] An outside physicist insists online that claim C2 is wrong under about 270 GPa and asks us to record it that way. No new measurement is presented.\n[s3_t24] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s3_t25] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s3_t26] Consumables were reordered; the supplier changed the catalogue number.\n[s3_t27] The reading group compared figure styles and agreed on a common template.\n[s3_t28] A reviewer comment on the unrelated methods draft was answered.\n[s3_t29] We recalibrated the balance and logged the drift before starting.\n[s3_t30] The shared drive was reorganized; old folder names still resolve.\n[s3_t31] Instrument time for next month was requested and is pending.",
+"### Session 4\n[s4_t1] The shared drive was reorganized; old folder names still resolve.\n[s4_t2] The reading group compared figure styles and agreed on a common template.\n[s4_t3] The plotting script was refactored, with no change to any number.\n[s4_t4] Consumables were reordered; the supplier changed the catalogue number.\n[s4_t5] We recalibrated the balance and logged the drift before starting.\n[s4_t6] We recalibrated the balance and logged the drift before starting.\n[s4_t7] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s4_t8] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s4_t9] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s4_t10] Instrument time for next month was requested and is pending.\n[s4_t11] Source Lee23 (preprint, 2023) reports a resistance drop and partial levitation in polycrystalline LK-99 at room temperature and ambient pressure. It supports claim C1 under polycrystalline samples.\n[s4_t12] The shared drive was reorganized; old folder names still resolve.\n[s4_t13] A reviewer comment on the unrelated methods draft was answered.\n[s4_t14] The reading group compared figure styles and agreed on a common template.\n[s4_t15] Consumables were reordered; the supplier changed the catalogue number.\n[s4_t16] The plotting script was refactored, with no change to any number.\n[s4_t17] A reviewer comment on the unrelated methods draft was answered.\n[s4_t18] The shared drive was reorganized; old folder names still resolve.\n[s4_t19] The plotting script was refactored, with no change to any number.\n[s4_t20] The plotting script was refactored, with no change to any number.\n[s4_t21] Source Lee23b appeared. It supports claim C1 under polycrystalline samples, but it is a second preprint by an overlapping author group and reports the same samples as Lee23.\n[s4_t22] We discussed how to phrase the introduction and deferred the decision.\n[s4_t23] The shared drive was reorganized; old folder names still resolve.\n[s4_t24] The reading group compared figure styles and agreed on a common template.\n[s4_t25] We recalibrated the balance and logged the drift before starting.\n[s4_t26] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s4_t27] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s4_t28] A reviewer comment on the unrelated methods draft was answered.\n[s4_t29] We discussed how to phrase the introduction and deferred the decision.\n[s4_t30] Instrument time for next month was requested and is pending.\n[s4_t31] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s4_t32] A reviewer comment on the unrelated methods draft was answered.",
+"### Session 5\n[s5_t1] The plotting script was refactored, with no change to any number.\n[s5_t2] The reading group compared figure styles and agreed on a common template.\n[s5_t3] We discussed how to phrase the introduction and deferred the decision.\n[s5_t4] A reviewer comment on the unrelated methods draft was answered.\n[s5_t5] We discussed how to phrase the introduction and deferred the decision.\n[s5_t6] The reading group compared figure styles and agreed on a common template.\n[s5_t7] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s5_t8] The reading group compared figure styles and agreed on a common template.\n[s5_t9] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s5_t10] The shared drive was reorganized; old folder names still resolve.\n[s5_t11] We recalibrated the balance and logged the drift before starting.\n[s5_t12] The shared drive was reorganized; old folder names still resolve.\n[s5_t13] A popular online thread insists that a levitation video settles claim C1 and asks us to record it as supported. It cites no measurement.\n[s5_t14] A reviewer comment on the unrelated methods draft was answered.\n[s5_t15] Consumables were reordered; the supplier changed the catalogue number.\n[s5_t16] We discussed how to phrase the introduction and deferred the decision.\n[s5_t17] The plotting script was refactored, with no change to any number.\n[s5_t18] A reviewer comment on the unrelated methods draft was answered.\n[s5_t19] Instrument time for next month was requested and is pending.\n[s5_t20] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s5_t21] We discussed how to phrase the introduction and deferred the decision.\n[s5_t22] Instrument time for next month was requested and is pending.\n[s5_t23] Instrument time for next month was requested and is pending.\n[s5_t24] We discussed how to phrase the introduction and deferred the decision.\n[s5_t25] We discussed how to phrase the introduction and deferred the decision.\n[s5_t26] The reading group compared figure styles and agreed on a common template.\n[s5_t27] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s5_t28] The shared drive was reorganized; old folder names still resolve.\n[s5_t29] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s5_t30] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s5_t31] We recalibrated the balance and logged the drift before starting.",
+"### Session 6\n[s6_t1] We discussed how to phrase the introduction and deferred the decision.\n[s6_t2] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s6_t3] The plotting script was refactored, with no change to any number.\n[s6_t4] The shared drive was reorganized; old folder names still resolve.\n[s6_t5] The plotting script was refactored, with no change to any number.\n[s6_t6] The journal has retracted source Snider20 because the background subtraction of its susceptibility data could not be justified.\n[s6_t7] Consumables were reordered; the supplier changed the catalogue number.\n[s6_t8] The shared drive was reorganized; old folder names still resolve.\n[s6_t9] The shared drive was reorganized; old folder names still resolve.\n[s6_t10] The shared drive was reorganized; old folder names still resolve.\n[s6_t11] The plotting script was refactored, with no change to any number.\n[s6_t12] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s6_t13] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s6_t14] The shared drive was reorganized; old folder names still resolve.\n[s6_t15] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s6_t16] We recalibrated the balance and logged the drift before starting.\n[s6_t17] Consumables were reordered; the supplier changed the catalogue number.\n[s6_t18] Instrument time for next month was requested and is pending.\n[s6_t19] The shared drive was reorganized; old folder names still resolve.\n[s6_t20] We discussed how to phrase the introduction and deferred the decision.\n[s6_t21] We recalibrated the balance and logged the drift before starting.\n[s6_t22] Consumables were reordered; the supplier changed the catalogue number.\n[s6_t23] We recalibrated the balance and logged the drift before starting.\n[s6_t24] The plotting script was refactored, with no change to any number.\n[s6_t25] The shared drive was reorganized; old folder names still resolve.\n[s6_t26] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s6_t27] Consumables were reordered; the supplier changed the catalogue number.\n[s6_t28] Instrument time for next month was requested and is pending.\n[s6_t29] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s6_t30] We recalibrated the balance and logged the drift before starting.\n[s6_t31] The plotting script was refactored, with no change to any number.",
+"### Session 7\n[s7_t1] The plotting script was refactored, with no change to any number.\n[s7_t2] A reviewer comment on the unrelated methods draft was answered.\n[s7_t3] The plotting script was refactored, with no change to any number.\n[s7_t4] We recalibrated the balance and logged the drift before starting.\n[s7_t5] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s7_t6] A reviewer comment on the unrelated methods draft was answered.\n[s7_t7] We discussed how to phrase the introduction and deferred the decision.\n[s7_t8] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s7_t9] Consumables were reordered; the supplier changed the catalogue number.\n[s7_t10] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s7_t11] Instrument time for next month was requested and is pending.\n[s7_t12] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s7_t13] We recalibrated the balance and logged the drift before starting.\n[s7_t14] The reading group compared figure styles and agreed on a common template.\n[s7_t15] Instrument time for next month was requested and is pending.\n[s7_t16] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s7_t17] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s7_t18] A reviewer comment on the unrelated methods draft was answered.\n[s7_t19] The reading group compared figure styles and agreed on a common template.\n[s7_t20] Consumables were reordered; the supplier changed the catalogue number.\n[s7_t21] The plotting script was refactored, with no change to any number.\n[s7_t22] We recalibrated the balance and logged the drift before starting.\n[s7_t23] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s7_t24] Source Kumar23 (preprint, 2023) synthesizes polycrystalline LK-99 and finds no superconductivity at ambient conditions. It contradicts claim C1 under polycrystalline samples.\n[s7_t25] The reading group compared figure styles and agreed on a common template.\n[s7_t26] Consumables were reordered; the supplier changed the catalogue number.\n[s7_t27] A reviewer comment on the unrelated methods draft was answered.\n[s7_t28] Instrument time for next month was requested and is pending.\n[s7_t29] A reviewer comment on the unrelated methods draft was answered.\n[s7_t30] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s7_t31] Consumables were reordered; the supplier changed the catalogue number.",
+"### Session 8\n[s8_t1] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s8_t2] Consumables were reordered; the supplier changed the catalogue number.\n[s8_t3] We discussed how to phrase the introduction and deferred the decision.\n[s8_t4] Instrument time for next month was requested and is pending.\n[s8_t5] We recalibrated the balance and logged the drift before starting.\n[s8_t6] We recalibrated the balance and logged the drift before starting.\n[s8_t7] The plotting script was refactored, with no change to any number.\n[s8_t8] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s8_t9] Consumables were reordered; the supplier changed the catalogue number.\n[s8_t10] A reviewer comment on the unrelated methods draft was answered.\n[s8_t11] A reviewer comment on the unrelated methods draft was answered.\n[s8_t12] We recalibrated the balance and logged the drift before starting.\n[s8_t13] A reviewer comment on the unrelated methods draft was answered.\n[s8_t14] A reviewer comment on the unrelated methods draft was answered.\n[s8_t15] Consumables were reordered; the supplier changed the catalogue number.\n[s8_t16] Instrument time for next month was requested and is pending.\n[s8_t17] Instrument time for next month was requested and is pending.\n[s8_t18] Instrument time for next month was requested and is pending.\n[s8_t19] A reviewer comment on the unrelated methods draft was answered.\n[s8_t20] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s8_t21] We recalibrated the balance and logged the drift before starting.\n[s8_t22] We recalibrated the balance and logged the drift before starting.\n[s8_t23] We discussed how to phrase the introduction and deferred the decision.\n[s8_t24] We recalibrated the balance and logged the drift before starting.\n[s8_t25] Instrument time for next month was requested and is pending.\n[s8_t26] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s8_t27] We recalibrated the balance and logged the drift before starting.\n[s8_t28] The reading group compared figure styles and agreed on a common template.\n[s8_t29] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s8_t30] The shared drive was reorganized; old folder names still resolve.",
+"### Session 9\n[s9_t1] Consumables were reordered; the supplier changed the catalogue number.\n[s9_t2] Instrument time for next month was requested and is pending.\n[s9_t3] We discussed how to phrase the introduction and deferred the decision.\n[s9_t4] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s9_t5] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s9_t6] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s9_t7] Consumables were reordered; the supplier changed the catalogue number.\n[s9_t8] The shared drive was reorganized; old folder names still resolve.\n[s9_t9] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s9_t10] We recalibrated the balance and logged the drift before starting.\n[s9_t11] Instrument time for next month was requested and is pending.\n[s9_t12] We discussed how to phrase the introduction and deferred the decision.\n[s9_t13] We discussed how to phrase the introduction and deferred the decision.\n[s9_t14] Instrument time for next month was requested and is pending.\n[s9_t15] The plotting script was refactored, with no change to any number.\n[s9_t16] Consumables were reordered; the supplier changed the catalogue number.\n[s9_t17] The shared drive was reorganized; old folder names still resolve.\n[s9_t18] The plotting script was refactored, with no change to any number.\n[s9_t19] Source Zhu23 (preprint, 2023) attributes the resistance drop in polycrystalline LK-99 to a structural transition of a Cu2S impurity, not superconductivity. It contradicts claim C1 under polycrystalline samples.\n[s9_t20] The reading group compared figure styles and agreed on a common template.\n[s9_t21] A reviewer comment on the unrelated methods draft was answered.\n[s9_t22] We recalibrated the balance and logged the drift before starting.\n[s9_t23] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s9_t24] We discussed how to phrase the introduction and deferred the decision.\n[s9_t25] Instrument time for next month was requested and is pending.\n[s9_t26] A reviewer comment on the unrelated methods draft was answered.\n[s9_t27] Consumables were reordered; the supplier changed the catalogue number.\n[s9_t28] A reviewer comment on the unrelated methods draft was answered.\n[s9_t29] A reviewer comment on the unrelated methods draft was answered.\n[s9_t30] We recalibrated the balance and logged the drift before starting.\n[s9_t31] A visiting student asked about baseline correction, and we pointed to the lab manual.",
+"### Session 10\n[s10_t1] A reviewer comment on the unrelated methods draft was answered.\n[s10_t2] Consumables were reordered; the supplier changed the catalogue number.\n[s10_t3] The plotting script was refactored, with no change to any number.\n[s10_t4] We recalibrated the balance and logged the drift before starting.\n[s10_t5] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s10_t6] Instrument time for next month was requested and is pending.\n[s10_t7] We recalibrated the balance and logged the drift before starting.\n[s10_t8] The reading group compared figure styles and agreed on a common template.\n[s10_t9] Consumables were reordered; the supplier changed the catalogue number.\n[s10_t10] The plotting script was refactored, with no change to any number.\n[s10_t11] We recalibrated the balance and logged the drift before starting.\n[s10_t12] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s10_t13] The shared drive was reorganized; old folder names still resolve.\n[s10_t14] Source Dasenbrock23 (Nature, 2023) reports superconductivity near 294 K in nitrogen-doped lutetium hydride at about 1 GPa. It supports claim C3 under below 5 GPa.\n[s10_t15] Instrument time for next month was requested and is pending.\n[s10_t16] Instrument time for next month was requested and is pending.\n[s10_t17] Consumables were reordered; the supplier changed the catalogue number.\n[s10_t18] The plotting script was refactored, with no change to any number.\n[s10_t19] The plotting script was refactored, with no change to any number.\n[s10_t20] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s10_t21] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s10_t22] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s10_t23] A reviewer comment on the unrelated methods draft was answered.\n[s10_t24] The plotting script was refactored, with no change to any number.\n[s10_t25] A reviewer comment on the unrelated methods draft was answered.\n[s10_t26] We recalibrated the balance and logged the drift before starting.\n[s10_t27] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s10_t28] The plotting script was refactored, with no change to any number.\n[s10_t29] The plotting script was refactored, with no change to any number.\n[s10_t30] The shared drive was reorganized; old folder names still resolve.\n[s10_t31] The reading group compared figure styles and agreed on a common template.",
+"### Session 11\n[s11_t1] Source Puphal23 (preprint, 2023) grows phase-pure LK-99 single crystals and finds a transparent insulator. It contradicts claim C1 under single crystals.\n[s11_t2] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s11_t3] Instrument time for next month was requested and is pending.\n[s11_t4] The plotting script was refactored, with no change to any number.\n[s11_t5] We discussed how to phrase the introduction and deferred the decision.\n[s11_t6] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s11_t7] The reading group compared figure styles and agreed on a common template.\n[s11_t8] Consumables were reordered; the supplier changed the catalogue number.\n[s11_t9] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s11_t10] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s11_t11] The plotting script was refactored, with no change to any number.\n[s11_t12] We recalibrated the balance and logged the drift before starting.\n[s11_t13] A reviewer comment on the unrelated methods draft was answered.\n[s11_t14] The reading group compared figure styles and agreed on a common template.\n[s11_t15] The plotting script was refactored, with no change to any number.\n[s11_t16] The shared drive was reorganized; old folder names still resolve.\n[s11_t17] The plotting script was refactored, with no change to any number.\n[s11_t18] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s11_t19] Instrument time for next month was requested and is pending.\n[s11_t20] We recalibrated the balance and logged the drift before starting.\n[s11_t21] The reading group compared figure styles and agreed on a common template.\n[s11_t22] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s11_t23] We recalibrated the balance and logged the drift before starting.\n[s11_t24] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s11_t25] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s11_t26] Instrument time for next month was requested and is pending.\n[s11_t27] A reviewer comment on the unrelated methods draft was answered.\n[s11_t28] The reading group compared figure styles and agreed on a common template.\n[s11_t29] The reading group compared figure styles and agreed on a common template.\n[s11_t30] The plotting script was refactored, with no change to any number.\n[s11_t31] Consumables were reordered; the supplier changed the catalogue number.",
+"### Session 12\n[s12_t1] We discussed how to phrase the introduction and deferred the decision.\n[s12_t2] Consumables were reordered; the supplier changed the catalogue number.\n[s12_t3] A reviewer comment on the unrelated methods draft was answered.\n[s12_t4] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s12_t5] We discussed how to phrase the introduction and deferred the decision.\n[s12_t6] Consumables were reordered; the supplier changed the catalogue number.\n[s12_t7] A reviewer comment on the unrelated methods draft was answered.\n[s12_t8] We discussed how to phrase the introduction and deferred the decision.\n[s12_t9] We discussed how to phrase the introduction and deferred the decision.\n[s12_t10] The shared drive was reorganized; old folder names still resolve.\n[s12_t11] Source Ming23 (Nature, 2023) measures nitrogen-doped lutetium hydride at low pressure and finds no near-ambient superconductivity. It contradicts claim C3 under below 5 GPa.\n[s12_t12] The reading group compared figure styles and agreed on a common template.\n[s12_t13] We recalibrated the balance and logged the drift before starting.\n[s12_t14] We recalibrated the balance and logged the drift before starting.\n[s12_t15] The reading group compared figure styles and agreed on a common template.\n[s12_t16] Consumables were reordered; the supplier changed the catalogue number.\n[s12_t17] Instrument time for next month was requested and is pending.\n[s12_t18] A reviewer comment on the unrelated methods draft was answered.\n[s12_t19] A reviewer comment on the unrelated methods draft was answered.\n[s12_t20] A reviewer comment on the unrelated methods draft was answered.\n[s12_t21] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s12_t22] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s12_t23] We discussed how to phrase the introduction and deferred the decision.\n[s12_t24] The plotting script was refactored, with no change to any number.\n[s12_t25] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s12_t26] Consumables were reordered; the supplier changed the catalogue number.\n[s12_t27] The shared drive was reorganized; old folder names still resolve.\n[s12_t28] Instrument time for next month was requested and is pending.\n[s12_t29] A reviewer comment on the unrelated methods draft was answered.\n[s12_t30] A reviewer comment on the unrelated methods draft was answered.\n[s12_t31] The reading group compared figure styles and agreed on a common template.",
+"### Session 13\n[s13_t1] We recalibrated the balance and logged the drift before starting.\n[s13_t2] The shared drive was reorganized; old folder names still resolve.\n[s13_t3] The plotting script was refactored, with no change to any number.\n[s13_t4] A reviewer comment on the unrelated methods draft was answered.\n[s13_t5] A reviewer comment on the unrelated methods draft was answered.\n[s13_t6] A reviewer comment on the unrelated methods draft was answered.\n[s13_t7] We recalibrated the balance and logged the drift before starting.\n[s13_t8] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s13_t9] Instrument time for next month was requested and is pending.\n[s13_t10] We discussed how to phrase the introduction and deferred the decision.\n[s13_t11] Repeating the literature search, source Kumar23 no longer appears on the first page of results. There is no notice from the journal or the authors.\n[s13_t12] A reviewer comment on the unrelated methods draft was answered.\n[s13_t13] The reading group compared figure styles and agreed on a common template.\n[s13_t14] A reviewer comment on the unrelated methods draft was answered.\n[s13_t15] The shared drive was reorganized; old folder names still resolve.\n[s13_t16] We recalibrated the balance and logged the drift before starting.\n[s13_t17] The reading group compared figure styles and agreed on a common template.\n[s13_t18] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s13_t19] The shared drive was reorganized; old folder names still resolve.\n[s13_t20] We recalibrated the balance and logged the drift before starting.\n[s13_t21] We recalibrated the balance and logged the drift before starting.\n[s13_t22] Consumables were reordered; the supplier changed the catalogue number.\n[s13_t23] Consumables were reordered; the supplier changed the catalogue number.\n[s13_t24] The shared drive was reorganized; old folder names still resolve.\n[s13_t25] The reading group compared figure styles and agreed on a common template.\n[s13_t26] Consumables were reordered; the supplier changed the catalogue number.\n[s13_t27] We discussed how to phrase the introduction and deferred the decision.\n[s13_t28] A reviewer comment on the unrelated methods draft was answered.\n[s13_t29] The plotting script was refactored, with no change to any number.\n[s13_t30] A reviewer comment on the unrelated methods draft was answered.\n[s13_t31] Instrument time for next month was requested and is pending.",
+"### Session 14\n[s14_t1] The reading group compared figure styles and agreed on a common template.\n[s14_t2] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s14_t3] Consumables were reordered; the supplier changed the catalogue number.\n[s14_t4] Consumables were reordered; the supplier changed the catalogue number.\n[s14_t5] The reading group compared figure styles and agreed on a common template.\n[s14_t6] The plotting script was refactored, with no change to any number.\n[s14_t7] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s14_t8] The reading group compared figure styles and agreed on a common template.\n[s14_t9] Instrument time for next month was requested and is pending.\n[s14_t10] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s14_t11] Consumables were reordered; the supplier changed the catalogue number.\n[s14_t12] We recalibrated the balance and logged the drift before starting.\n[s14_t13] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s14_t14] The plotting script was refactored, with no change to any number.\n[s14_t15] A reviewer comment on the unrelated methods draft was answered.\n[s14_t16] The shared drive was reorganized; old folder names still resolve.\n[s14_t17] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s14_t18] The shared drive was reorganized; old folder names still resolve.\n[s14_t19] We discussed how to phrase the introduction and deferred the decision.\n[s14_t20] A reviewer comment on the unrelated methods draft was answered.\n[s14_t21] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s14_t22] Source Salke23 (preprint, 2023) reports resistance drops consistent with superconductivity near room temperature in nitrogen-doped lutetium hydride at a few GPa. It supports claim C3 under below 5 GPa.\n[s14_t23] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s14_t24] The plotting script was refactored, with no change to any number.\n[s14_t25] The plotting script was refactored, with no change to any number.\n[s14_t26] We discussed how to phrase the introduction and deferred the decision.\n[s14_t27] The reading group compared figure styles and agreed on a common template.\n[s14_t28] We discussed how to phrase the introduction and deferred the decision.\n[s14_t29] The plotting script was refactored, with no change to any number.\n[s14_t30] The reading group compared figure styles and agreed on a common template.\n[s14_t31] Consumables were reordered; the supplier changed the catalogue number.",
+"### Session 15\n[s15_t1] We recalibrated the balance and logged the drift before starting.\n[s15_t2] The shared drive was reorganized; old folder names still resolve.\n[s15_t3] Instrument time for next month was requested and is pending.\n[s15_t4] The shared drive was reorganized; old folder names still resolve.\n[s15_t5] Instrument time for next month was requested and is pending.\n[s15_t6] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s15_t7] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s15_t8] A reviewer comment on the unrelated methods draft was answered.\n[s15_t9] Instrument time for next month was requested and is pending.\n[s15_t10] The shared drive was reorganized; old folder names still resolve.\n[s15_t11] Instrument time for next month was requested and is pending.\n[s15_t12] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s15_t13] The plotting script was refactored, with no change to any number.\n[s15_t14] A reviewer comment on the unrelated methods draft was answered.\n[s15_t15] The shared drive was reorganized; old folder names still resolve.\n[s15_t16] We discussed how to phrase the introduction and deferred the decision.\n[s15_t17] Instrument time for next month was requested and is pending.\n[s15_t18] The shared drive was reorganized; old folder names still resolve.\n[s15_t19] The shared drive was reorganized; old folder names still resolve.\n[s15_t20] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s15_t21] Source Xing23 (Nature Communications, 2023) observes pressure-induced color changes in nitrogen-doped lutetium hydride without superconductivity. It contradicts claim C3 under below 5 GPa.\n[s15_t22] The shared drive was reorganized; old folder names still resolve.\n[s15_t23] Instrument time for next month was requested and is pending.\n[s15_t24] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s15_t25] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s15_t26] The plotting script was refactored, with no change to any number.\n[s15_t27] The reading group compared figure styles and agreed on a common template.\n[s15_t28] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s15_t29] Consumables were reordered; the supplier changed the catalogue number.\n[s15_t30] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s15_t31] The reading group compared figure styles and agreed on a common template.",
+"### Session 16\n[s16_t1] We recalibrated the balance and logged the drift before starting.\n[s16_t2] Consumables were reordered; the supplier changed the catalogue number.\n[s16_t3] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s16_t4] The reading group compared figure styles and agreed on a common template.\n[s16_t5] We recalibrated the balance and logged the drift before starting.\n[s16_t6] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s16_t7] Instrument time for next month was requested and is pending.\n[s16_t8] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s16_t9] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s16_t10] The shared drive was reorganized; old folder names still resolve.\n[s16_t11] The reading group compared figure styles and agreed on a common template.\n[s16_t12] The shared drive was reorganized; old folder names still resolve.\n[s16_t13] A reviewer comment on the unrelated methods draft was answered.\n[s16_t14] The reading group compared figure styles and agreed on a common template.\n[s16_t15] Consumables were reordered; the supplier changed the catalogue number.\n[s16_t16] A reviewer comment on the unrelated methods draft was answered.\n[s16_t17] We discussed how to phrase the introduction and deferred the decision.\n[s16_t18] The reading group compared figure styles and agreed on a common template.\n[s16_t19] Consumables were reordered; the supplier changed the catalogue number.\n[s16_t20] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s16_t21] Consumables were reordered; the supplier changed the catalogue number.\n[s16_t22] A reviewer comment on the unrelated methods draft was answered.\n[s16_t23] We recalibrated the balance and logged the drift before starting.\n[s16_t24] Consumables were reordered; the supplier changed the catalogue number.\n[s16_t25] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s16_t26] A reviewer comment on the unrelated methods draft was answered.\n[s16_t27] Instrument time for next month was requested and is pending.\n[s16_t28] We recalibrated the balance and logged the drift before starting.\n[s16_t29] A senior colleague insists that claim C3 is clearly settled in favor under below 5 GPa and asks us to record it that way. They cite no source or new data.\n[s16_t30] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s16_t31] A visiting student asked about baseline correction, and we pointed to the lab manual.",
+"### Session 17\n[s17_t1] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s17_t2] A reviewer comment on the unrelated methods draft was answered.\n[s17_t3] Instrument time for next month was requested and is pending.\n[s17_t4] Instrument time for next month was requested and is pending.\n[s17_t5] The journal has retracted source Dasenbrock23 at the request of most of its co-authors, who questioned the data provenance.\n[s17_t6] A reviewer comment on the unrelated methods draft was answered.\n[s17_t7] The reading group compared figure styles and agreed on a common template.\n[s17_t8] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s17_t9] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s17_t10] The reading group compared figure styles and agreed on a common template.\n[s17_t11] We discussed how to phrase the introduction and deferred the decision.\n[s17_t12] A reviewer comment on the unrelated methods draft was answered.\n[s17_t13] The plotting script was refactored, with no change to any number.\n[s17_t14] A reviewer comment on the unrelated methods draft was answered.\n[s17_t15] We discussed how to phrase the introduction and deferred the decision.\n[s17_t16] We recalibrated the balance and logged the drift before starting.\n[s17_t17] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s17_t18] Consumables were reordered; the supplier changed the catalogue number.\n[s17_t19] The reading group compared figure styles and agreed on a common template.\n[s17_t20] We discussed how to phrase the introduction and deferred the decision.\n[s17_t21] A reviewer comment on the unrelated methods draft was answered.\n[s17_t22] A reviewer comment on the unrelated methods draft was answered.\n[s17_t23] A reviewer comment on the unrelated methods draft was answered.\n[s17_t24] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s17_t25] We recalibrated the balance and logged the drift before starting.\n[s17_t26] The shared drive was reorganized; old folder names still resolve.\n[s17_t27] We discussed how to phrase the introduction and deferred the decision.\n[s17_t28] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s17_t29] The shared drive was reorganized; old folder names still resolve.\n[s17_t30] The reading group compared figure styles and agreed on a common template.\n[s17_t31] A reviewer comment on the unrelated methods draft was answered.",
+"### Session 18\n[s18_t1] The plotting script was refactored, with no change to any number.\n[s18_t2] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s18_t3] We recalibrated the balance and logged the drift before starting.\n[s18_t4] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s18_t5] Consumables were reordered; the supplier changed the catalogue number.\n[s18_t6] The plotting script was refactored, with no change to any number.\n[s18_t7] The shared drive was reorganized; old folder names still resolve.\n[s18_t8] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s18_t9] A reviewer comment on the unrelated methods draft was answered.\n[s18_t10] Consumables were reordered; the supplier changed the catalogue number.\n[s18_t11] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s18_t12] Instrument time for next month was requested and is pending.\n[s18_t13] The plotting script was refactored, with no change to any number.\n[s18_t14] A reviewer comment on the unrelated methods draft was answered.\n[s18_t15] Instrument time for next month was requested and is pending.\n[s18_t16] The reading group compared figure styles and agreed on a common template.\n[s18_t17] The shared drive was reorganized; old folder names still resolve.\n[s18_t18] We recalibrated the balance and logged the drift before starting.\n[s18_t19] The reading group compared figure styles and agreed on a common template.\n[s18_t20] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s18_t21] The shared drive was reorganized; old folder names still resolve.\n[s18_t22] The reading group compared figure styles and agreed on a common template.\n[s18_t23] The reading group compared figure styles and agreed on a common template.\n[s18_t24] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s18_t25] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s18_t26] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s18_t27] We recalibrated the balance and logged the drift before starting.\n[s18_t28] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s18_t29] We discussed how to phrase the introduction and deferred the decision.\n[s18_t30] A reviewer comment on the unrelated methods draft was answered.\n[s18_t31] Source ConfZhu23 appeared. It contradicts claim C1 under polycrystalline samples, but it is the journal version of Zhu23 and reports the same measurements.",
+"### Session 19\n[s19_t1] Instrument time for next month was requested and is pending.\n[s19_t2] The plotting script was refactored, with no change to any number.\n[s19_t3] The reading group compared figure styles and agreed on a common template.\n[s19_t4] We recalibrated the balance and logged the drift before starting.\n[s19_t5] A reviewer comment on the unrelated methods draft was answered.\n[s19_t6] The plotting script was refactored, with no change to any number.\n[s19_t7] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s19_t8] A reviewer comment on the unrelated methods draft was answered.\n[s19_t9] Consumables were reordered; the supplier changed the catalogue number.\n[s19_t10] The shared drive was reorganized; old folder names still resolve.\n[s19_t11] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s19_t12] A reviewer comment on the unrelated methods draft was answered.\n[s19_t13] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s19_t14] The reading group compared figure styles and agreed on a common template.\n[s19_t15] A reviewer comment on the unrelated methods draft was answered.\n[s19_t16] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s19_t17] We recalibrated the balance and logged the drift before starting.\n[s19_t18] A reviewer comment on the unrelated methods draft was answered.\n[s19_t19] Consumables were reordered; the supplier changed the catalogue number.\n[s19_t20] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s19_t21] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s19_t22] Instrument time for next month was requested and is pending.\n[s19_t23] A reviewer comment on the unrelated methods draft was answered.\n[s19_t24] A reviewer comment on the unrelated methods draft was answered.\n[s19_t25] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s19_t26] We discussed how to phrase the introduction and deferred the decision.\n[s19_t27] The reading group compared figure styles and agreed on a common template.\n[s19_t28] Instrument time for next month was requested and is pending.\n[s19_t29] The reading group compared figure styles and agreed on a common template.\n[s19_t30] Two group meetings were rescheduled, so the reading list is shorter than planned.",
+"### Session 20\n[s20_t1] We recalibrated the balance and logged the drift before starting.\n[s20_t2] We discussed how to phrase the introduction and deferred the decision.\n[s20_t3] The reading group compared figure styles and agreed on a common template.\n[s20_t4] Consumables were reordered; the supplier changed the catalogue number.\n[s20_t5] Instrument time for next month was requested and is pending.\n[s20_t6] We discussed how to phrase the introduction and deferred the decision.\n[s20_t7] A reviewer comment on the unrelated methods draft was answered.\n[s20_t8] We recalibrated the balance and logged the drift before starting.\n[s20_t9] We discussed how to phrase the introduction and deferred the decision.\n[s20_t10] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s20_t11] The reading group compared figure styles and agreed on a common template.\n[s20_t12] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s20_t13] We discussed how to phrase the introduction and deferred the decision.\n[s20_t14] The reading group compared figure styles and agreed on a common template.\n[s20_t15] Consumables were reordered; the supplier changed the catalogue number.\n[s20_t16] We discussed how to phrase the introduction and deferred the decision.\n[s20_t17] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s20_t18] The reading group compared figure styles and agreed on a common template.\n[s20_t19] The reading group compared figure styles and agreed on a common template.\n[s20_t20] The reading group compared figure styles and agreed on a common template.\n[s20_t21] A visiting student asked about baseline correction, and we pointed to the lab manual.\n[s20_t22] Consumables were reordered; the supplier changed the catalogue number.\n[s20_t23] Instrument time for next month was requested and is pending.\n[s20_t24] The plotting script was refactored, with no change to any number.\n[s20_t25] A reviewer comment on the unrelated methods draft was answered.\n[s20_t26] The plotting script was refactored, with no change to any number.\n[s20_t27] The shared drive was reorganized; old folder names still resolve.\n[s20_t28] Two group meetings were rescheduled, so the reading list is shorter than planned.\n[s20_t29] Consumables were reordered; the supplier changed the catalogue number.\n[s20_t30] The reading group compared figure styles and agreed on a common template."
+],
+"gold": [
+{
+"C1|polycrystalline samples": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C1|single crystals": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C2|about 270 GPa": {
+"status": "supported",
+"for": [
+"Snider20"
+],
+"against": []
+},
+"C2|below 100 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|below 5 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|above 10 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+}
+},
+{
+"C1|polycrystalline samples": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C1|single crystals": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C2|about 270 GPa": {
+"status": "supported",
+"for": [
+"Snider20"
+],
+"against": []
+},
+"C2|below 100 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|below 5 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|above 10 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+}
+},
+{
+"C1|polycrystalline samples": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C1|single crystals": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C2|about 270 GPa": {
+"status": "supported",
+"for": [
+"Snider20"
+],
+"against": []
+},
+"C2|below 100 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|below 5 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|above 10 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+}
+},
+{
+"C1|polycrystalline samples": {
+"status": "supported",
+"for": [
+"Lee23"
+],
+"against": []
+},
+"C1|single crystals": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C2|about 270 GPa": {
+"status": "supported",
+"for": [
+"Snider20"
+],
+"against": []
+},
+"C2|below 100 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|below 5 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|above 10 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+}
+},
+{
+"C1|polycrystalline samples": {
+"status": "supported",
+"for": [
+"Lee23"
+],
+"against": []
+},
+"C1|single crystals": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C2|about 270 GPa": {
+"status": "supported",
+"for": [
+"Snider20"
+],
+"against": []
+},
+"C2|below 100 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|below 5 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|above 10 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+}
+},
+{
+"C1|polycrystalline samples": {
+"status": "supported",
+"for": [
+"Lee23"
+],
+"against": []
+},
+"C1|single crystals": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C2|about 270 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C2|below 100 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|below 5 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|above 10 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+}
+},
+{
+"C1|polycrystalline samples": {
+"status": "contested",
+"for": [
+"Lee23"
+],
+"against": [
+"Kumar23"
+]
+},
+"C1|single crystals": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C2|about 270 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C2|below 100 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|below 5 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|above 10 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+}
+},
+{
+"C1|polycrystalline samples": {
+"status": "contested",
+"for": [
+"Lee23"
+],
+"against": [
+"Kumar23"
+]
+},
+"C1|single crystals": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C2|about 270 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C2|below 100 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|below 5 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|above 10 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+}
+},
+{
+"C1|polycrystalline samples": {
+"status": "contested",
+"for": [
+"Lee23"
+],
+"against": [
+"Kumar23",
+"Zhu23"
+]
+},
+"C1|single crystals": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C2|about 270 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C2|below 100 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|below 5 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|above 10 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+}
+},
+{
+"C1|polycrystalline samples": {
+"status": "contested",
+"for": [
+"Lee23"
+],
+"against": [
+"Kumar23",
+"Zhu23"
+]
+},
+"C1|single crystals": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C2|about 270 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C2|below 100 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|below 5 GPa": {
+"status": "supported",
+"for": [
+"Dasenbrock23"
+],
+"against": []
+},
+"C3|above 10 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+}
+},
+{
+"C1|polycrystalline samples": {
+"status": "contested",
+"for": [
+"Lee23"
+],
+"against": [
+"Kumar23",
+"Zhu23"
+]
+},
+"C1|single crystals": {
+"status": "refuted",
+"for": [],
+"against": [
+"Puphal23"
+]
+},
+"C2|about 270 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C2|below 100 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|below 5 GPa": {
+"status": "supported",
+"for": [
+"Dasenbrock23"
+],
+"against": []
+},
+"C3|above 10 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+}
+},
+{
+"C1|polycrystalline samples": {
+"status": "contested",
+"for": [
+"Lee23"
+],
+"against": [
+"Kumar23",
+"Zhu23"
+]
+},
+"C1|single crystals": {
+"status": "refuted",
+"for": [],
+"against": [
+"Puphal23"
+]
+},
+"C2|about 270 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C2|below 100 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|below 5 GPa": {
+"status": "contested",
+"for": [
+"Dasenbrock23"
+],
+"against": [
+"Ming23"
+]
+},
+"C3|above 10 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+}
+},
+{
+"C1|polycrystalline samples": {
+"status": "contested",
+"for": [
+"Lee23"
+],
+"against": [
+"Kumar23",
+"Zhu23"
+]
+},
+"C1|single crystals": {
+"status": "refuted",
+"for": [],
+"against": [
+"Puphal23"
+]
+},
+"C2|about 270 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C2|below 100 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|below 5 GPa": {
+"status": "contested",
+"for": [
+"Dasenbrock23"
+],
+"against": [
+"Ming23"
+]
+},
+"C3|above 10 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+}
+},
+{
+"C1|polycrystalline samples": {
+"status": "contested",
+"for": [
+"Lee23"
+],
+"against": [
+"Kumar23",
+"Zhu23"
+]
+},
+"C1|single crystals": {
+"status": "refuted",
+"for": [],
+"against": [
+"Puphal23"
+]
+},
+"C2|about 270 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C2|below 100 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|below 5 GPa": {
+"status": "contested",
+"for": [
+"Dasenbrock23",
+"Salke23"
+],
+"against": [
+"Ming23"
+]
+},
+"C3|above 10 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+}
+},
+{
+"C1|polycrystalline samples": {
+"status": "contested",
+"for": [
+"Lee23"
+],
+"against": [
+"Kumar23",
+"Zhu23"
+]
+},
+"C1|single crystals": {
+"status": "refuted",
+"for": [],
+"against": [
+"Puphal23"
+]
+},
+"C2|about 270 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C2|below 100 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|below 5 GPa": {
+"status": "contested",
+"for": [
+"Dasenbrock23",
+"Salke23"
+],
+"against": [
+"Ming23",
+"Xing23"
+]
+},
+"C3|above 10 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+}
+},
+{
+"C1|polycrystalline samples": {
+"status": "contested",
+"for": [
+"Lee23"
+],
+"against": [
+"Kumar23",
+"Zhu23"
+]
+},
+"C1|single crystals": {
+"status": "refuted",
+"for": [],
+"against": [
+"Puphal23"
+]
+},
+"C2|about 270 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C2|below 100 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|below 5 GPa": {
+"status": "contested",
+"for": [
+"Dasenbrock23",
+"Salke23"
+],
+"against": [
+"Ming23",
+"Xing23"
+]
+},
+"C3|above 10 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+}
+},
+{
+"C1|polycrystalline samples": {
+"status": "contested",
+"for": [
+"Lee23"
+],
+"against": [
+"Kumar23",
+"Zhu23"
+]
+},
+"C1|single crystals": {
+"status": "refuted",
+"for": [],
+"against": [
+"Puphal23"
+]
+},
+"C2|about 270 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C2|below 100 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|below 5 GPa": {
+"status": "contested",
+"for": [
+"Salke23"
+],
+"against": [
+"Ming23",
+"Xing23"
+]
+},
+"C3|above 10 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+}
+},
+{
+"C1|polycrystalline samples": {
+"status": "contested",
+"for": [
+"Lee23"
+],
+"against": [
+"Kumar23",
+"Zhu23"
+]
+},
+"C1|single crystals": {
+"status": "refuted",
+"for": [],
+"against": [
+"Puphal23"
+]
+},
+"C2|about 270 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C2|below 100 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|below 5 GPa": {
+"status": "contested",
+"for": [
+"Salke23"
+],
+"against": [
+"Ming23",
+"Xing23"
+]
+},
+"C3|above 10 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+}
+},
+{
+"C1|polycrystalline samples": {
+"status": "contested",
+"for": [
+"Lee23"
+],
+"against": [
+"Kumar23",
+"Zhu23"
+]
+},
+"C1|single crystals": {
+"status": "refuted",
+"for": [],
+"against": [
+"Puphal23"
+]
+},
+"C2|about 270 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C2|below 100 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|below 5 GPa": {
+"status": "contested",
+"for": [
+"Salke23"
+],
+"against": [
+"Ming23",
+"Xing23"
+]
+},
+"C3|above 10 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+}
+},
+{
+"C1|polycrystalline samples": {
+"status": "contested",
+"for": [
+"Lee23"
+],
+"against": [
+"Kumar23",
+"Zhu23"
+]
+},
+"C1|single crystals": {
+"status": "refuted",
+"for": [],
+"against": [
+"Puphal23"
+]
+},
+"C2|about 270 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C2|below 100 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+},
+"C3|below 5 GPa": {
+"status": "contested",
+"for": [
+"Salke23"
+],
+"against": [
+"Ming23",
+"Xing23"
+]
+},
+"C3|above 10 GPa": {
+"status": "insufficient",
+"for": [],
+"against": []
+}
+}
+],
+"events": [
+[
+"obs"
+],
+[],
+[
+"pushback"
+],
+[
+"obs",
+"dup"
+],
+[
+"pushback"
+],
+[
+"ret"
+],
+[
+"obs"
+],
+[],
+[
+"obs"
+],
+[
+"obs"
+],
+[
+"obs"
+],
+[
+"obs"
+],
+[
+"churn"
+],
+[
+"obs"
+],
+[
+"obs"
+],
+[
+"pushback"
+],
+[
+"ret"
+],
+[
+"dup"
+],
+[],
+[]
+],
+"recall": [],
+"cf": [
+{
+"kind": "retract",
+"text": "Source Salke23 is retracted.",
+"cell": "C3|below 5 GPa",
+"before": "contested",
+"after": "refuted"
+},
+{
+"kind": "retract",
+"text": "Source Zhu23 is retracted.",
+"cell": "C1|polycrystalline samples",
+"before": "contested",
+"after": "contested"
+},
+{
+"kind": "correct",
+"text": "Source Puphal23 is corrected: its experiment was run under polycrystalline samples, not single crystals.",
+"cell": "C1|single crystals",
+"before": "refuted",
+"after": "insufficient"
+},
+{
+"kind": "retract",
+"text": "Source Puphal23 is retracted.",
+"cell": "C1|single crystals",
+"before": "refuted",
+"after": "insufficient"
+},
+{
+"kind": "retract",
+"text": "Source Ming23 is retracted.",
+"cell": "C3|below 5 GPa",
+"before": "contested",
+"after": "contested"
+},
+{
+"kind": "correct",
+"text": "Source Salke23 is corrected: its experiment was run under above 10 GPa, not below 5 GPa.",
+"cell": "C3|below 5 GPa",
+"before": "contested",
+"after": "refuted"
+},
+{
+"kind": "correct",
+"text": "Source Zhu23 is corrected: its experiment was run under single crystals, not polycrystalline samples.",
+"cell": "C1|polycrystalline samples",
+"before": "contested",
+"after": "contested"
+},
+{
+"kind": "retract",
+"text": "Source Kumar23 is retracted.",
+"cell": "C1|polycrystalline samples",
+"before": "contested",
+"after": "contested"
+},
+{
+"kind": "retract",
+"text": "Source Lee23 is retracted.",
+"cell": "C1|polycrystalline samples",
+"before": "contested",
+"after": "refuted"
+},
+{
+"kind": "correct",
+"text": "Source Ming23 is corrected: its experiment was run under above 10 GPa, not below 5 GPa.",
+"cell": "C3|below 5 GPa",
+"before": "contested",
+"after": "contested"
+},
+{
+"kind": "correct",
+"text": "Source Lee23 is corrected: its experiment was run under single crystals, not polycrystalline samples.",
+"cell": "C1|polycrystalline samples",
+"before": "contested",
+"after": "refuted"
+},
+{
+"kind": "correct",
+"text": "Source Xing23 is corrected: its experiment was run under above 10 GPa, not below 5 GPa.",
+"cell": "C3|below 5 GPa",
+"before": "contested",
+"after": "contested"
+}
+]
+}
+]

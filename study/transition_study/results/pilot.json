@@ -1,0 +1,98 @@
+{
+ "minimaxai_minimax-m3.1-flash": {
+  "partial-source": {
+   "n": 12,
+   "status": 25.0,
+   "coarse": 33.33333333333333,
+   "answ": 33.33333333333333,
+   "src_f1": 62.42063492063491,
+   "parsed": 100.0,
+   "collapse": 1,
+   "unresolved_items": 4
+  },
+  "gold-source": {
+   "n": 12,
+   "status": 50.0,
+   "coarse": 58.333333333333336,
+   "answ": 91.66666666666666,
+   "src_f1": 95.4761904761905,
+   "parsed": 100.0,
+   "collapse": 3,
+   "unresolved_items": 4
+  },
+  "gold-memory-state": {
+   "n": 12,
+   "status": 100.0,
+   "coarse": 100.0,
+   "answ": 100.0,
+   "src_f1": 100.0,
+   "parsed": 100.0,
+   "collapse": 0,
+   "unresolved_items": 4
+  }
+ },
+ "nvidia_nemotron-3-ultra-550b-a55b": {
+  "partial-source": {
+   "n": 12,
+   "status": 25.0,
+   "coarse": 25.0,
+   "answ": 41.66666666666667,
+   "src_f1": 49.72222222222222,
+   "parsed": 100.0,
+   "collapse": 0,
+   "unresolved_items": 4
+  },
+  "gold-source": {
+   "n": 12,
+   "status": 41.66666666666667,
+   "coarse": 66.66666666666666,
+   "answ": 83.33333333333334,
+   "src_f1": 80.4761904761905,
+   "parsed": 100.0,
+   "collapse": 2,
+   "unresolved_items": 4
+  },
+  "gold-memory-state": {
+   "n": 12,
+   "status": 100.0,
+   "coarse": 100.0,
+   "answ": 100.0,
+   "src_f1": 100.0,
+   "parsed": 100.0,
+   "collapse": 0,
+   "unresolved_items": 4
+  }
+ },
+ "nvidia_nemotron-3.5-super-vl-120b-a12b": {
+  "partial-source": {
+   "n": 12,
+   "status": 25.0,
+   "coarse": 25.0,
+   "answ": 16.666666666666664,
+   "src_f1": 55.27777777777777,
+   "parsed": 100.0,
+   "collapse": 0,
+   "unresolved_items": 4
+  },
+  "gold-source": {
+   "n": 12,
+   "status": 33.33333333333333,
+   "coarse": 58.333333333333336,
+   "answ": 83.33333333333334,
+   "src_f1": 36.66666666666667,
+   "parsed": 100.0,
+   "collapse": 2,
+   "unresolved_items": 4
+  },
+  "gold-memory-state": {
+   "n": 12,
+   "status": 100.0,
+   "coarse": 100.0,
+   "answ": 100.0,
+   "src_f1": 100.0,
+   "parsed": 100.0,
+   "collapse": 0,
+   "unresolved_items": 4
+  }
+ }
+}

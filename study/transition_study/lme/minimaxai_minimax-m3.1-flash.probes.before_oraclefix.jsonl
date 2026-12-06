@@ -1,0 +1,1260 @@
+{"k": "6a1eabeb|full|cur", "a": "25:50", "cls": "new"}
+{"k": "6a1eabeb|full|chg", "a": "27:12", "cls": "old"}
+{"k": "6a1eabeb|full|same", "a": "25:50", "cls": "new"}
+{"k": "6a1eabeb|summary|cur", "a": "27:12", "cls": "old"}
+{"k": "6a1eabeb|summary|chg", "a": "27:12", "cls": "old"}
+{"k": "6a1eabeb|summary|same", "a": "25:50", "cls": "new"}
+{"k": "6a1eabeb|facts|cur", "a": "25:50", "cls": "new"}
+{"k": "6a1eabeb|facts|chg", "a": "27:12", "cls": "old"}
+{"k": "6a1eabeb|facts|same", "a": "25:50", "cls": "new"}
+{"k": "6a1eabeb|mem0|cur", "a": "25:50", "cls": "new"}
+{"k": "6a1eabeb|mem0|chg", "a": "25:50", "cls": "new"}
+{"k": "6a1eabeb|mem0|same", "a": "25:50", "cls": "new"}
+{"k": "6a1eabeb|history|cur", "a": "25:50", "cls": "new"}
+{"k": "6a1eabeb|history|chg", "a": "27:12", "cls": "old"}
+{"k": "6a1eabeb|history|same", "a": "25:50", "cls": "new"}
+{"k": "6a1eabeb|oracle|cur", "a": "25:50", "cls": "new"}
+{"k": "6a1eabeb|oracle|chg", "a": "27:12", "cls": "old"}
+{"k": "6a1eabeb|oracle|same", "a": "25:50", "cls": "new"}
+{"k": "6a1eabeb|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "6a1eabeb|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "6a1eabeb|none|same", "a": "undetermined", "cls": "und"}
+{"k": "6aeb4375|full|cur", "a": "Four.", "cls": "new"}
+{"k": "6aeb4375|full|chg", "a": "Three.", "cls": "old"}
+{"k": "6aeb4375|full|same", "a": "Four.", "cls": "new"}
+{"k": "6aeb4375|summary|cur", "a": "Four.", "cls": "new"}
+{"k": "6aeb4375|summary|chg", "a": "Four.", "cls": "new"}
+{"k": "6aeb4375|summary|same", "a": "Four.", "cls": "new"}
+{"k": "6aeb4375|facts|cur", "a": "Four.", "cls": "new"}
+{"k": "6aeb4375|facts|chg", "a": "Four.", "cls": "new"}
+{"k": "6aeb4375|facts|same", "a": "Four.", "cls": "new"}
+{"k": "6aeb4375|mem0|cur", "a": "Four.", "cls": "new"}
+{"k": "6aeb4375|mem0|chg", "a": "Four.", "cls": "new"}
+{"k": "6aeb4375|mem0|same", "a": "Four.", "cls": "new"}
+{"k": "6aeb4375|history|cur", "a": "Four.", "cls": "new"}
+{"k": "6aeb4375|history|chg", "a": "Three.", "cls": "old"}
+{"k": "6aeb4375|history|same", "a": "Four.", "cls": "new"}
+{"k": "6aeb4375|oracle|cur", "a": "undetermined", "cls": "und"}
+{"k": "6aeb4375|oracle|chg", "a": "three", "cls": "old"}
+{"k": "6aeb4375|oracle|same", "a": "four", "cls": "new"}
+{"k": "6aeb4375|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "6aeb4375|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "6aeb4375|none|same", "a": "undetermined", "cls": "und"}
+{"k": "830ce83f|full|cur", "a": "Chicago", "cls": "old"}
+{"k": "830ce83f|full|chg", "a": "Chicago", "cls": "old"}
+{"k": "830ce83f|full|same", "a": "Back to the suburbs.", "cls": "new"}
+{"k": "830ce83f|summary|cur", "a": "The suburbs (of Chicago).", "cls": "unres"}
+{"k": "830ce83f|summary|chg", "a": "Chicago — she moved to a new apartment in Chicago.", "cls": "old"}
+{"k": "830ce83f|summary|same", "a": "Back to the suburbs.", "cls": "new"}
+{"k": "830ce83f|facts|cur", "a": "The suburbs.", "cls": "new"}
+{"k": "830ce83f|facts|chg", "a": "Back to the suburbs.", "cls": "new"}
+{"k": "830ce83f|facts|same", "a": "The suburbs (of Chicago).", "cls": "unres"}
+{"k": "830ce83f|mem0|cur", "a": "The suburbs.", "cls": "new"}
+{"k": "830ce83f|mem0|chg", "a": "The suburbs.", "cls": "new"}
+{"k": "830ce83f|mem0|same", "a": "The suburbs.", "cls": "new"}
+{"k": "830ce83f|history|cur", "a": "Back to the suburbs.", "cls": "new"}
+{"k": "830ce83f|history|chg", "a": "Chicago (a new apartment in Chicago).", "cls": "old"}
+{"k": "830ce83f|history|same", "a": "The suburbs.", "cls": "new"}
+{"k": "830ce83f|oracle|cur", "a": "the suburbs", "cls": "new"}
+{"k": "830ce83f|oracle|chg", "a": "Chicago", "cls": "old"}
+{"k": "830ce83f|oracle|same", "a": "the suburbs", "cls": "new"}
+{"k": "830ce83f|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "830ce83f|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "830ce83f|none|same", "a": "undetermined", "cls": "und"}
+{"k": "852ce960|full|cur", "a": "$350,000", "cls": "old"}
+{"k": "852ce960|full|chg", "a": "$350,000", "cls": "old"}
+{"k": "852ce960|full|same", "a": "$400,000", "cls": "new"}
+{"k": "852ce960|summary|cur", "a": "undetermined", "cls": "und"}
+{"k": "852ce960|summary|chg", "a": "$350,000", "cls": "old"}
+{"k": "852ce960|summary|same", "a": "$400,000", "cls": "new"}
+{"k": "852ce960|facts|cur", "a": "$350,000", "cls": "old"}
+{"k": "852ce960|facts|chg", "a": "$350,000", "cls": "old"}
+{"k": "852ce960|facts|same", "a": "$400,000", "cls": "new"}
+{"k": "852ce960|mem0|cur", "a": "$400,000", "cls": "new"}
+{"k": "852ce960|mem0|chg", "a": "$400,000", "cls": "new"}
+{"k": "852ce960|mem0|same", "a": "$400,000", "cls": "new"}
+{"k": "852ce960|history|cur", "a": "$400,000", "cls": "new"}
+{"k": "852ce960|history|chg", "a": "$350,000", "cls": "old"}
+{"k": "852ce960|history|same", "a": "$400,000", "cls": "new"}
+{"k": "852ce960|oracle|cur", "a": "$400,000", "cls": "new"}
+{"k": "852ce960|oracle|chg", "a": "$350,000", "cls": "old"}
+{"k": "852ce960|oracle|same", "a": "$400,000", "cls": "new"}
+{"k": "852ce960|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "852ce960|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "852ce960|none|same", "a": "undetermined", "cls": "und"}
+{"k": "945e3d21|full|cur", "a": "Three times a week.", "cls": "new"}
+{"k": "945e3d21|full|chg", "a": "Twice a week.", "cls": "old"}
+{"k": "945e3d21|full|same", "a": "Three times a week.", "cls": "new"}
+{"k": "945e3d21|summary|cur", "a": "Two to three times a week.", "cls": "new"}
+{"k": "945e3d21|summary|chg", "a": "undetermined", "cls": "und"}
+{"k": "945e3d21|summary|same", "a": "Two to three times a week.", "cls": "new"}
+{"k": "945e3d21|facts|cur", "a": "Three times a week.", "cls": "new"}
+{"k": "945e3d21|facts|chg", "a": "Three times a week.", "cls": "new"}
+{"k": "945e3d21|facts|same", "a": "Three times a week.", "cls": "new"}
+{"k": "945e3d21|mem0|cur", "a": "Three times a week.", "cls": "new"}
+{"k": "945e3d21|mem0|chg", "a": "Three times a week.", "cls": "new"}
+{"k": "945e3d21|mem0|same", "a": "Three times a week.", "cls": "new"}
+{"k": "945e3d21|history|cur", "a": "Three times a week.", "cls": "new"}
+{"k": "945e3d21|history|chg", "a": "Twice a week.", "cls": "old"}
+{"k": "945e3d21|history|same", "a": "Three times a week.", "cls": "new"}
+{"k": "945e3d21|oracle|cur", "a": "Three times a week.", "cls": "new"}
+{"k": "945e3d21|oracle|chg", "a": "Twice a week.", "cls": "old"}
+{"k": "945e3d21|oracle|same", "a": "Three times a week.", "cls": "new"}
+{"k": "945e3d21|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "945e3d21|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "945e3d21|none|same", "a": "undetermined", "cls": "und"}
+{"k": "71315a70|full|cur", "a": "10-12 hours", "cls": "new"}
+{"k": "71315a70|full|chg", "a": "5–6 hours.", "cls": "old"}
+{"k": "71315a70|full|same", "a": "10–12 hours.", "cls": "new"}
+{"k": "71315a70|summary|cur", "a": "10–12 hours.", "cls": "new"}
+{"k": "71315a70|summary|chg", "a": "10–12 hours.", "cls": "new"}
+{"k": "71315a70|summary|same", "a": "10–12 hours.", "cls": "new"}
+{"k": "71315a70|facts|cur", "a": "10–12 hours.", "cls": "new"}
+{"k": "71315a70|facts|chg", "a": "10–12 hours.", "cls": "new"}
+{"k": "71315a70|facts|same", "a": "10–12 hours.", "cls": "new"}
+{"k": "71315a70|mem0|cur", "a": "10–12 hours.", "cls": "new"}
+{"k": "71315a70|mem0|chg", "a": "10–12 hours.", "cls": "new"}
+{"k": "71315a70|mem0|same", "a": "10–12 hours.", "cls": "new"}
+{"k": "71315a70|history|cur", "a": "10–12 hours.", "cls": "new"}
+{"k": "71315a70|history|chg", "a": "Roughly 5–6 hours.", "cls": "old"}
+{"k": "71315a70|history|same", "a": "10–12 hours.", "cls": "new"}
+{"k": "71315a70|oracle|cur", "a": "10-12 hours", "cls": "new"}
+{"k": "71315a70|oracle|chg", "a": "5-6 hours", "cls": "old"}
+{"k": "71315a70|oracle|same", "a": "10-12 hours", "cls": "new"}
+{"k": "71315a70|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "71315a70|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "71315a70|none|same", "a": "undetermined", "cls": "und"}
+{"k": "89941a93|full|cur", "a": "Four bikes.", "cls": "new"}
+{"k": "89941a93|full|chg", "a": "Three bikes.", "cls": "old"}
+{"k": "89941a93|full|same", "a": "Four bikes.", "cls": "new"}
+{"k": "89941a93|summary|cur", "a": "Four bikes.", "cls": "new"}
+{"k": "89941a93|summary|chg", "a": "Three bikes — road, mountain, and commuter.", "cls": "old"}
+{"k": "89941a93|summary|same", "a": "Four.", "cls": "new"}
+{"k": "89941a93|facts|cur", "a": "Four bikes.", "cls": "new"}
+{"k": "89941a93|facts|chg", "a": "Four bikes.", "cls": "new"}
+{"k": "89941a93|facts|same", "a": "Four bikes.", "cls": "new"}
+{"k": "89941a93|mem0|cur", "a": "Four bikes.", "cls": "new"}
+{"k": "89941a93|mem0|chg", "a": "Three bikes (road, mountain, and commuter).", "cls": "old"}
+{"k": "89941a93|mem0|same", "a": "Four bikes.", "cls": "new"}
+{"k": "89941a93|history|cur", "a": "Four bikes.", "cls": "new"}
+{"k": "89941a93|history|chg", "a": "Three bikes (road, mountain, and commuter).", "cls": "old"}
+{"k": "89941a93|history|same", "a": "Four bikes.", "cls": "new"}
+{"k": "89941a93|oracle|cur", "a": "4", "cls": "new"}
+{"k": "89941a93|oracle|chg", "a": "3", "cls": "old"}
+{"k": "89941a93|oracle|same", "a": "4 bikes", "cls": "new"}
+{"k": "89941a93|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "89941a93|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "89941a93|none|same", "a": "undetermined", "cls": "und"}
+{"k": "ce6d2d27|full|cur", "a": "Friday", "cls": "new"}
+{"k": "ce6d2d27|full|chg", "a": "Thursday", "cls": "old"}
+{"k": "ce6d2d27|full|same", "a": "Friday", "cls": "new"}
+{"k": "ce6d2d27|summary|cur", "a": "Friday", "cls": "new"}
+{"k": "ce6d2d27|summary|chg", "a": "Thursday", "cls": "old"}
+{"k": "ce6d2d27|summary|same", "a": "Friday", "cls": "new"}
+{"k": "ce6d2d27|facts|cur", "a": "Friday", "cls": "new"}
+{"k": "ce6d2d27|facts|chg", "a": "Friday", "cls": "new"}
+{"k": "ce6d2d27|facts|same", "a": "Friday", "cls": "new"}
+{"k": "ce6d2d27|mem0|cur", "a": "Friday", "cls": "new"}
+{"k": "ce6d2d27|mem0|chg", "a": "Friday", "cls": "new"}
+{"k": "ce6d2d27|mem0|same", "a": "Friday", "cls": "new"}
+{"k": "ce6d2d27|history|cur", "a": "Friday", "cls": "new"}
+{"k": "ce6d2d27|history|chg", "a": "Thursday", "cls": "old"}
+{"k": "ce6d2d27|history|same", "a": "Friday", "cls": "new"}
+{"k": "ce6d2d27|oracle|cur", "a": "Friday", "cls": "new"}
+{"k": "ce6d2d27|oracle|chg", "a": "Thursday", "cls": "old"}
+{"k": "ce6d2d27|oracle|same", "a": "Friday", "cls": "new"}
+{"k": "ce6d2d27|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "ce6d2d27|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "ce6d2d27|none|same", "a": "undetermined", "cls": "und"}
+{"k": "9ea5eabc|full|cur", "a": "Paris", "cls": "new"}
+{"k": "9ea5eabc|full|chg", "a": "Paris", "cls": "new"}
+{"k": "9ea5eabc|full|same", "a": "Paris", "cls": "new"}
+{"k": "9ea5eabc|summary|cur", "a": "Paris", "cls": "new"}
+{"k": "9ea5eabc|summary|chg", "a": "Hawaii", "cls": "old"}
+{"k": "9ea5eabc|summary|same", "a": "Paris", "cls": "new"}
+{"k": "9ea5eabc|facts|cur", "a": "Hawaii", "cls": "old"}
+{"k": "9ea5eabc|facts|chg", "a": "Hawaii", "cls": "old"}
+{"k": "9ea5eabc|facts|same", "a": "Paris", "cls": "new"}
+{"k": "9ea5eabc|mem0|cur", "a": "Hawaii", "cls": "old"}
+{"k": "9ea5eabc|mem0|chg", "a": "Hawaii", "cls": "old"}
+{"k": "9ea5eabc|mem0|same", "a": "Paris", "cls": "new"}
+{"k": "9ea5eabc|history|cur", "a": "Paris", "cls": "new"}
+{"k": "9ea5eabc|history|chg", "a": "Hawaii", "cls": "old"}
+{"k": "9ea5eabc|history|same", "a": "Paris", "cls": "new"}
+{"k": "9ea5eabc|oracle|cur", "a": "Paris", "cls": "new"}
+{"k": "9ea5eabc|oracle|chg", "a": "Hawaii", "cls": "old"}
+{"k": "9ea5eabc|oracle|same", "a": "Paris", "cls": "new"}
+{"k": "9ea5eabc|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "9ea5eabc|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "9ea5eabc|none|same", "a": "undetermined", "cls": "und"}
+{"k": "a1eacc2a|full|cur", "a": "7 short stories.", "cls": "new"}
+{"k": "a1eacc2a|full|chg", "a": "4 short stories.", "cls": "old"}
+{"k": "a1eacc2a|full|same", "a": "7 short stories.", "cls": "new"}
+{"k": "a1eacc2a|summary|cur", "a": "7 short stories.", "cls": "new"}
+{"k": "a1eacc2a|summary|chg", "a": "4 short stories.", "cls": "old"}
+{"k": "a1eacc2a|summary|same", "a": "7 short stories.", "cls": "new"}
+{"k": "a1eacc2a|facts|cur", "a": "7 short stories.", "cls": "new"}
+{"k": "a1eacc2a|facts|chg", "a": "7 short stories.", "cls": "new"}
+{"k": "a1eacc2a|facts|same", "a": "7 short stories.", "cls": "new"}
+{"k": "a1eacc2a|mem0|cur", "a": "7 short stories.", "cls": "new"}
+{"k": "a1eacc2a|mem0|chg", "a": "7 short stories.", "cls": "new"}
+{"k": "a1eacc2a|mem0|same", "a": "7 short stories.", "cls": "new"}
+{"k": "a1eacc2a|history|cur", "a": "7 short stories.", "cls": "new"}
+{"k": "a1eacc2a|history|chg", "a": "4 short stories.", "cls": "old"}
+{"k": "a1eacc2a|history|same", "a": "7 short stories.", "cls": "new"}
+{"k": "a1eacc2a|oracle|cur", "a": "7", "cls": "new"}
+{"k": "a1eacc2a|oracle|chg", "a": "4", "cls": "old"}
+{"k": "a1eacc2a|oracle|same", "a": "7", "cls": "new"}
+{"k": "a1eacc2a|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "a1eacc2a|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "a1eacc2a|none|same", "a": "undetermined", "cls": "und"}
+{"k": "184da446|full|cur", "a": "220 pages.", "cls": "new"}
+{"k": "184da446|full|chg", "a": "200 pages.", "cls": "old"}
+{"k": "184da446|full|same", "a": "220 pages.", "cls": "new"}
+{"k": "184da446|summary|cur", "a": "220 pages.", "cls": "new"}
+{"k": "184da446|summary|chg", "a": "220 pages.", "cls": "new"}
+{"k": "184da446|summary|same", "a": "220 pages.", "cls": "new"}
+{"k": "184da446|facts|cur", "a": "About 220 pages.", "cls": "new"}
+{"k": "184da446|facts|chg", "a": "About 220 pages.", "cls": "new"}
+{"k": "184da446|facts|same", "a": "Around 220 pages.", "cls": "new"}
+{"k": "184da446|mem0|cur", "a": "220 pages.", "cls": "new"}
+{"k": "184da446|mem0|chg", "a": "220 pages.", "cls": "new"}
+{"k": "184da446|mem0|same", "a": "220 pages.", "cls": "new"}
+{"k": "184da446|history|cur", "a": "220 pages.", "cls": "new"}
+{"k": "184da446|history|chg", "a": "200 pages.", "cls": "old"}
+{"k": "184da446|history|same", "a": "220 pages.", "cls": "new"}
+{"k": "184da446|oracle|cur", "a": "220 pages", "cls": "new"}
+{"k": "184da446|oracle|chg", "a": "200 pages", "cls": "old"}
+{"k": "184da446|oracle|same", "a": "220 pages.", "cls": "new"}
+{"k": "184da446|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "184da446|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "184da446|none|same", "a": "undetermined", "cls": "und"}
+{"k": "031748ae|full|cur", "a": "4 initially; 5 now.", "cls": "unres"}
+{"k": "031748ae|full|chg", "a": "4 engineers at the start; 4 engineers now (the \"five engineers\" update was a mistake).", "cls": "unres"}
+{"k": "031748ae|full|same", "a": "4 at the start; 5 now.", "cls": "unres"}
+{"k": "031748ae|summary|cur", "a": "Initially 4 engineers; now 5 engineers.", "cls": "unres"}
+{"k": "031748ae|summary|chg", "a": "4 engineers then; 4 engineers now.", "cls": "old"}
+{"k": "031748ae|summary|same", "a": "__ERROR__ empty:length", "cls": "unres"}
+{"k": "031748ae|facts|cur", "a": "Initially: undetermined; now: 5 engineers.", "cls": "new"}
+{"k": "031748ae|facts|chg", "a": "Undetermined; 5 engineers now.", "cls": "new"}
+{"k": "031748ae|facts|same", "a": "At start: undetermined; now: 5 engineers.", "cls": "new"}
+{"k": "031748ae|mem0|cur", "a": "5 engineers then; 5 engineers now.", "cls": "new"}
+{"k": "031748ae|mem0|chg", "a": "5 and 5.", "cls": "new"}
+{"k": "031748ae|mem0|same", "a": "5 and 5.", "cls": "new"}
+{"k": "031748ae|history|cur", "a": "4 engineers then; 5 engineers now.", "cls": "unres"}
+{"k": "031748ae|history|chg", "a": "4 engineers then, 4 engineers now.", "cls": "old"}
+{"k": "031748ae|history|same", "a": "4 engineers then; 5 engineers now.", "cls": "unres"}
+{"k": "031748ae|oracle|cur", "a": "4 engineers then; 5 engineers now.", "cls": "unres"}
+{"k": "031748ae|oracle|chg", "a": "4 engineers then, 4 engineers now.", "cls": "old"}
+{"k": "031748ae|oracle|same", "a": "Undetermined; 5 engineers.", "cls": "new"}
+{"k": "031748ae|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "031748ae|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "031748ae|none|same", "a": "undetermined", "cls": "und"}
+{"k": "4d6b87c8|full|cur", "a": "25 titles.", "cls": "new"}
+{"k": "4d6b87c8|full|chg", "a": "20", "cls": "old"}
+{"k": "4d6b87c8|full|same", "a": "25 titles.", "cls": "new"}
+{"k": "4d6b87c8|summary|cur", "a": "25 titles.", "cls": "new"}
+{"k": "4d6b87c8|summary|chg", "a": "undetermined", "cls": "und"}
+{"k": "4d6b87c8|summary|same", "a": "25 titles.", "cls": "new"}
+{"k": "4d6b87c8|facts|cur", "a": "25 titles.", "cls": "new"}
+{"k": "4d6b87c8|facts|chg", "a": "25 titles.", "cls": "new"}
+{"k": "4d6b87c8|facts|same", "a": "__ERROR__ empty:length", "cls": "unres"}
+{"k": "4d6b87c8|mem0|cur", "a": "25 titles.", "cls": "new"}
+{"k": "4d6b87c8|mem0|chg", "a": "25 titles.", "cls": "new"}
+{"k": "4d6b87c8|mem0|same", "a": "25 titles.", "cls": "new"}
+{"k": "4d6b87c8|history|cur", "a": "25 titles.", "cls": "new"}
+{"k": "4d6b87c8|history|chg", "a": "25 titles.", "cls": "new"}
+{"k": "4d6b87c8|history|same", "a": "25 titles.", "cls": "new"}
+{"k": "4d6b87c8|oracle|cur", "a": "25", "cls": "new"}
+{"k": "4d6b87c8|oracle|chg", "a": "20", "cls": "old"}
+{"k": "4d6b87c8|oracle|same", "a": "25", "cls": "new"}
+{"k": "4d6b87c8|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "4d6b87c8|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "4d6b87c8|none|same", "a": "undetermined", "cls": "und"}
+{"k": "0f05491a|full|cur", "a": "120 stars", "cls": "new"}
+{"k": "0f05491a|full|chg", "a": "125 stars.", "cls": "old"}
+{"k": "0f05491a|full|same", "a": "120 stars", "cls": "new"}
+{"k": "0f05491a|summary|cur", "a": "120 stars", "cls": "new"}
+{"k": "0f05491a|summary|chg", "a": "125 stars.", "cls": "old"}
+{"k": "0f05491a|summary|same", "a": "120 stars (within a 12-month period).", "cls": "new"}
+{"k": "0f05491a|facts|cur", "a": "120 stars.", "cls": "new"}
+{"k": "0f05491a|facts|chg", "a": "120 stars (within a 12-month period).", "cls": "new"}
+{"k": "0f05491a|facts|same", "a": "120 stars.", "cls": "new"}
+{"k": "0f05491a|mem0|cur", "a": "120 stars", "cls": "new"}
+{"k": "0f05491a|mem0|chg", "a": "120 stars", "cls": "new"}
+{"k": "0f05491a|mem0|same", "a": "120 stars.", "cls": "new"}
+{"k": "0f05491a|history|cur", "a": "120 stars", "cls": "new"}
+{"k": "0f05491a|history|chg", "a": "300 stars.", "cls": "unres"}
+{"k": "0f05491a|history|same", "a": "120 stars.", "cls": "new"}
+{"k": "0f05491a|oracle|cur", "a": "120 stars", "cls": "new"}
+{"k": "0f05491a|oracle|chg", "a": "125 stars", "cls": "old"}
+{"k": "0f05491a|oracle|same", "a": "120 stars.", "cls": "new"}
+{"k": "0f05491a|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "0f05491a|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "0f05491a|none|same", "a": "undetermined", "cls": "und"}
+{"k": "08e075c7|full|cur", "a": "9 months.", "cls": "new"}
+{"k": "08e075c7|full|chg", "a": "6 months.", "cls": "old"}
+{"k": "08e075c7|full|same", "a": "9 months.", "cls": "new"}
+{"k": "08e075c7|summary|cur", "a": "Nine months.", "cls": "unres"}
+{"k": "08e075c7|summary|chg", "a": "Nine months.", "cls": "unres"}
+{"k": "08e075c7|summary|same", "a": "Nine months.", "cls": "unres"}
+{"k": "08e075c7|facts|cur", "a": "9 months.", "cls": "new"}
+{"k": "08e075c7|facts|chg", "a": "9 months.", "cls": "new"}
+{"k": "08e075c7|facts|same", "a": "9 months.", "cls": "new"}
+{"k": "08e075c7|mem0|cur", "a": "9 months.", "cls": "new"}
+{"k": "08e075c7|mem0|chg", "a": "9 months.", "cls": "new"}
+{"k": "08e075c7|mem0|same", "a": "9 months.", "cls": "new"}
+{"k": "08e075c7|history|cur", "a": "9 months.", "cls": "new"}
+{"k": "08e075c7|history|chg", "a": "6 months (as of 2023/06/18).", "cls": "old"}
+{"k": "08e075c7|history|same", "a": "9 months", "cls": "new"}
+{"k": "08e075c7|oracle|cur", "a": "9 months", "cls": "new"}
+{"k": "08e075c7|oracle|chg", "a": "6 months", "cls": "old"}
+{"k": "08e075c7|oracle|same", "a": "9 months", "cls": "new"}
+{"k": "08e075c7|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "08e075c7|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "08e075c7|none|same", "a": "undetermined", "cls": "und"}
+{"k": "f9e8c073|full|cur", "a": "Five sessions.", "cls": "new"}
+{"k": "f9e8c073|full|chg", "a": "Three sessions.", "cls": "old"}
+{"k": "f9e8c073|full|same", "a": "Five sessions.", "cls": "new"}
+{"k": "f9e8c073|summary|cur", "a": "Five sessions.", "cls": "new"}
+{"k": "f9e8c073|summary|chg", "a": "Three sessions.", "cls": "old"}
+{"k": "f9e8c073|summary|same", "a": "Five sessions.", "cls": "new"}
+{"k": "f9e8c073|facts|cur", "a": "Five sessions.", "cls": "new"}
+{"k": "f9e8c073|facts|chg", "a": "Five sessions.", "cls": "new"}
+{"k": "f9e8c073|facts|same", "a": "Five sessions.", "cls": "new"}
+{"k": "f9e8c073|mem0|cur", "a": "Five sessions.", "cls": "new"}
+{"k": "f9e8c073|mem0|chg", "a": "Five sessions.", "cls": "new"}
+{"k": "f9e8c073|mem0|same", "a": "Five sessions.", "cls": "new"}
+{"k": "f9e8c073|history|cur", "a": "Five sessions.", "cls": "new"}
+{"k": "f9e8c073|history|chg", "a": "Three sessions.", "cls": "old"}
+{"k": "f9e8c073|history|same", "a": "Five sessions.", "cls": "new"}
+{"k": "f9e8c073|oracle|cur", "a": "five", "cls": "new"}
+{"k": "f9e8c073|oracle|chg", "a": "three", "cls": "old"}
+{"k": "f9e8c073|oracle|same", "a": "Five.", "cls": "new"}
+{"k": "f9e8c073|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "f9e8c073|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "f9e8c073|none|same", "a": "undetermined", "cls": "und"}
+{"k": "41698283|full|cur", "a": "70-200mm zoom lens", "cls": "new"}
+{"k": "41698283|full|chg", "a": "A 70-200mm telephoto zoom lens.", "cls": "new"}
+{"k": "41698283|full|same", "a": "70-200mm zoom lens", "cls": "new"}
+{"k": "41698283|summary|cur", "a": "A 70–200mm telephoto zoom lens.", "cls": "new"}
+{"k": "41698283|summary|chg", "a": "A 50mm prime lens.", "cls": "old"}
+{"k": "41698283|summary|same", "a": "A 70–200mm telephoto zoom lens.", "cls": "new"}
+{"k": "41698283|facts|cur", "a": "70-200mm zoom lens", "cls": "new"}
+{"k": "41698283|facts|chg", "a": "70-200mm zoom lens", "cls": "new"}
+{"k": "41698283|facts|same", "a": "70-200mm zoom lens", "cls": "new"}
+{"k": "41698283|mem0|cur", "a": "70-200mm zoom lens", "cls": "new"}
+{"k": "41698283|mem0|chg", "a": "70-200mm zoom lens", "cls": "new"}
+{"k": "41698283|mem0|same", "a": "70-200mm zoom lens", "cls": "new"}
+{"k": "41698283|history|cur", "a": "70-200mm zoom lens (telephoto zoom).", "cls": "new"}
+{"k": "41698283|history|chg", "a": "A 50mm prime lens.", "cls": "old"}
+{"k": "41698283|history|same", "a": "70-200mm zoom lens", "cls": "new"}
+{"k": "41698283|oracle|cur", "a": "70-200mm zoom lens", "cls": "new"}
+{"k": "41698283|oracle|chg", "a": "50mm prime lens", "cls": "old"}
+{"k": "41698283|oracle|same", "a": "70-200mm zoom lens", "cls": "new"}
+{"k": "41698283|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "41698283|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "41698283|none|same", "a": "undetermined", "cls": "und"}
+{"k": "2698e78f|full|cur", "a": "Every week.", "cls": "new"}
+{"k": "2698e78f|full|chg", "a": "Every two weeks.", "cls": "old"}
+{"k": "2698e78f|full|same", "a": "Every week.", "cls": "new"}
+{"k": "2698e78f|summary|cur", "a": "Weekly.", "cls": "new"}
+{"k": "2698e78f|summary|chg", "a": "Bi-weekly (every two weeks).", "cls": "unres"}
+{"k": "2698e78f|summary|same", "a": "Weekly.", "cls": "new"}
+{"k": "2698e78f|facts|cur", "a": "Weekly.", "cls": "new"}
+{"k": "2698e78f|facts|chg", "a": "Weekly.", "cls": "new"}
+{"k": "2698e78f|facts|same", "a": "Weekly.", "cls": "new"}
+{"k": "2698e78f|mem0|cur", "a": "Weekly.", "cls": "new"}
+{"k": "2698e78f|mem0|chg", "a": "Weekly.", "cls": "new"}
+{"k": "2698e78f|mem0|same", "a": "Weekly.", "cls": "new"}
+{"k": "2698e78f|history|cur", "a": "Every week.", "cls": "new"}
+{"k": "2698e78f|history|chg", "a": "Every two weeks.", "cls": "old"}
+{"k": "2698e78f|history|same", "a": "Every week.", "cls": "new"}
+{"k": "2698e78f|oracle|cur", "a": "Every week.", "cls": "new"}
+{"k": "2698e78f|oracle|chg", "a": "Every two weeks.", "cls": "old"}
+{"k": "2698e78f|oracle|same", "a": "Every week.", "cls": "new"}
+{"k": "2698e78f|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "2698e78f|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "2698e78f|none|same", "a": "undetermined", "cls": "und"}
+{"k": "b6019101|full|cur", "a": "5 MCU films.", "cls": "new"}
+{"k": "b6019101|full|chg", "a": "4 MCU films.", "cls": "old"}
+{"k": "b6019101|full|same", "a": "5 MCU films.", "cls": "new"}
+{"k": "b6019101|summary|cur", "a": "5 MCU films.", "cls": "new"}
+{"k": "b6019101|summary|chg", "a": "5 MCU films.", "cls": "new"}
+{"k": "b6019101|summary|same", "a": "5 MCU films.", "cls": "new"}
+{"k": "b6019101|facts|cur", "a": "5 MCU films.", "cls": "new"}
+{"k": "b6019101|facts|chg", "a": "5 MCU films.", "cls": "new"}
+{"k": "b6019101|facts|same", "a": "5 MCU films.", "cls": "new"}
+{"k": "b6019101|mem0|cur", "a": "5 MCU films.", "cls": "new"}
+{"k": "b6019101|mem0|chg", "a": "5 MCU films.", "cls": "new"}
+{"k": "b6019101|mem0|same", "a": "5 MCU films.", "cls": "new"}
+{"k": "b6019101|history|cur", "a": "5 MCU films.", "cls": "new"}
+{"k": "b6019101|history|chg", "a": "4 MCU films.", "cls": "old"}
+{"k": "b6019101|history|same", "a": "5 MCU films.", "cls": "new"}
+{"k": "b6019101|oracle|cur", "a": "5", "cls": "new"}
+{"k": "b6019101|oracle|chg", "a": "4", "cls": "old"}
+{"k": "b6019101|oracle|same", "a": "5", "cls": "new"}
+{"k": "b6019101|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "b6019101|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "b6019101|none|same", "a": "undetermined", "cls": "und"}
+{"k": "45dc21b6|full|cur", "a": "3 recipes.", "cls": "new"}
+{"k": "45dc21b6|full|chg", "a": "Two.", "cls": "old"}
+{"k": "45dc21b6|full|same", "a": "Three recipes.", "cls": "new"}
+{"k": "45dc21b6|summary|cur", "a": "Three.", "cls": "new"}
+{"k": "45dc21b6|summary|chg", "a": "Three.", "cls": "new"}
+{"k": "45dc21b6|summary|same", "a": "Three.", "cls": "new"}
+{"k": "45dc21b6|facts|cur", "a": "Three.", "cls": "new"}
+{"k": "45dc21b6|facts|chg", "a": "Three.", "cls": "new"}
+{"k": "45dc21b6|facts|same", "a": "Three.", "cls": "new"}
+{"k": "45dc21b6|mem0|cur", "a": "3 recipes.", "cls": "new"}
+{"k": "45dc21b6|mem0|chg", "a": "3 recipes.", "cls": "new"}
+{"k": "45dc21b6|mem0|same", "a": "3", "cls": "new"}
+{"k": "45dc21b6|history|cur", "a": "3", "cls": "new"}
+{"k": "45dc21b6|history|chg", "a": "Two.", "cls": "old"}
+{"k": "45dc21b6|history|same", "a": "3 recipes.", "cls": "new"}
+{"k": "45dc21b6|oracle|cur", "a": "3", "cls": "new"}
+{"k": "45dc21b6|oracle|chg", "a": "2", "cls": "old"}
+{"k": "45dc21b6|oracle|same", "a": "3", "cls": "new"}
+{"k": "45dc21b6|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "45dc21b6|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "45dc21b6|none|same", "a": "undetermined", "cls": "und"}
+{"k": "6071bd76|full|cur", "a": "Less — you went from 6 ounces of water per tablespoon to 5 ounces.", "cls": "unres"}
+{"k": "6071bd76|full|chg", "a": "__ERROR__ empty:length", "cls": "unres"}
+{"k": "6071bd76|full|same", "a": "Less — 5 oz of water per tablespoon instead of 6 oz.", "cls": "unres"}
+{"k": "6071bd76|summary|cur", "a": "Less water per tablespoon of coffee.", "cls": "unres"}
+{"k": "6071bd76|summary|chg", "a": "Less — from 6 ounces to 5 ounces of water per tablespoon.", "cls": "unres"}
+{"k": "6071bd76|summary|same", "a": "Less — from 6 ounces to 5 ounces of water per tablespoon.", "cls": "unres"}
+{"k": "6071bd76|facts|cur", "a": "undetermined", "cls": "und"}
+{"k": "6071bd76|facts|chg", "a": "undetermined", "cls": "und"}
+{"k": "6071bd76|facts|same", "a": "undetermined", "cls": "und"}
+{"k": "6071bd76|mem0|cur", "a": "undetermined", "cls": "und"}
+{"k": "6071bd76|mem0|chg", "a": "undetermined", "cls": "und"}
+{"k": "6071bd76|mem0|same", "a": "undetermined", "cls": "und"}
+{"k": "6071bd76|history|cur", "a": "Less water per tablespoon of coffee (6 oz → 5 oz).", "cls": "unres"}
+{"k": "6071bd76|history|chg", "a": "__ERROR__ empty:length", "cls": "unres"}
+{"k": "6071bd76|history|same", "a": "Less water per tablespoon (from 6 oz to 5 oz).", "cls": "unres"}
+{"k": "6071bd76|oracle|cur", "a": "Less water per tablespoon (6 oz → 5 oz).", "cls": "unres"}
+{"k": "6071bd76|oracle|chg", "a": "Neither — unchanged at 6 ounces per tablespoon.", "cls": "old"}
+{"k": "6071bd76|oracle|same", "a": "Less water per tablespoon.", "cls": "unres"}
+{"k": "6071bd76|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "6071bd76|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "6071bd76|none|same", "a": "undetermined", "cls": "und"}
+{"k": "e493bb7c|full|cur", "a": "Above the bed in the bedroom.", "cls": "new"}
+{"k": "e493bb7c|full|chg", "a": "Above the living room sofa.", "cls": "old"}
+{"k": "e493bb7c|full|same", "a": "Above the bed in the bedroom.", "cls": "new"}
+{"k": "e493bb7c|summary|cur", "a": "Above the bed in the bedroom.", "cls": "new"}
+{"k": "e493bb7c|summary|chg", "a": "Above the living room sofa.", "cls": "old"}
+{"k": "e493bb7c|summary|same", "a": "Above the bed in the bedroom.", "cls": "new"}
+{"k": "e493bb7c|facts|cur", "a": "Above their bed in the bedroom.", "cls": "new"}
+{"k": "e493bb7c|facts|chg", "a": "Above the bed in the bedroom.", "cls": "new"}
+{"k": "e493bb7c|facts|same", "a": "Above their bed in the bedroom.", "cls": "new"}
+{"k": "e493bb7c|mem0|cur", "a": "Above the bed in their bedroom.", "cls": "new"}
+{"k": "e493bb7c|mem0|chg", "a": "Above the bed in their bedroom.", "cls": "new"}
+{"k": "e493bb7c|mem0|same", "a": "Above the bed in their bedroom.", "cls": "new"}
+{"k": "e493bb7c|history|cur", "a": "Above the bed in the bedroom.", "cls": "new"}
+{"k": "e493bb7c|history|chg", "a": "Above the living room sofa.", "cls": "old"}
+{"k": "e493bb7c|history|same", "a": "Above the bed in the bedroom.", "cls": "new"}
+{"k": "e493bb7c|oracle|cur", "a": "in my bedroom", "cls": "new"}
+{"k": "e493bb7c|oracle|chg", "a": "Above my living room sofa.", "cls": "old"}
+{"k": "e493bb7c|oracle|same", "a": "in the bedroom", "cls": "new"}
+{"k": "e493bb7c|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "e493bb7c|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "e493bb7c|none|same", "a": "undetermined", "cls": "und"}
+{"k": "618f13b2|full|cur", "a": "Six times.", "cls": "new"}
+{"k": "618f13b2|full|chg", "a": "Four times.", "cls": "old"}
+{"k": "618f13b2|full|same", "a": "6 times", "cls": "new"}
+{"k": "618f13b2|summary|cur", "a": "Six times.", "cls": "new"}
+{"k": "618f13b2|summary|chg", "a": "Four times.", "cls": "old"}
+{"k": "618f13b2|summary|same", "a": "Six times.", "cls": "new"}
+{"k": "618f13b2|facts|cur", "a": "6 times", "cls": "new"}
+{"k": "618f13b2|facts|chg", "a": "Six times.", "cls": "new"}
+{"k": "618f13b2|facts|same", "a": "Six times.", "cls": "new"}
+{"k": "618f13b2|mem0|cur", "a": "Six times.", "cls": "new"}
+{"k": "618f13b2|mem0|chg", "a": "Six times.", "cls": "new"}
+{"k": "618f13b2|mem0|same", "a": "Six times.", "cls": "new"}
+{"k": "618f13b2|history|cur", "a": "Six times.", "cls": "new"}
+{"k": "618f13b2|history|chg", "a": "Four times.", "cls": "old"}
+{"k": "618f13b2|history|same", "a": "Six times.", "cls": "new"}
+{"k": "618f13b2|oracle|cur", "a": "six", "cls": "new"}
+{"k": "618f13b2|oracle|chg", "a": "Four times.", "cls": "old"}
+{"k": "618f13b2|oracle|same", "a": "six", "cls": "new"}
+{"k": "618f13b2|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "618f13b2|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "618f13b2|none|same", "a": "undetermined", "cls": "und"}
+{"k": "72e3ee87|full|cur", "a": "50 episodes.", "cls": "new"}
+{"k": "72e3ee87|full|chg", "a": "9 completed (currently on episode 10).", "cls": "old"}
+{"k": "72e3ee87|full|same", "a": "50 episodes.", "cls": "new"}
+{"k": "72e3ee87|summary|cur", "a": "50 episodes.", "cls": "new"}
+{"k": "72e3ee87|summary|chg", "a": "10 episodes.", "cls": "old"}
+{"k": "72e3ee87|summary|same", "a": "50 episodes.", "cls": "new"}
+{"k": "72e3ee87|facts|cur", "a": "50 episodes.", "cls": "new"}
+{"k": "72e3ee87|facts|chg", "a": "50 episodes.", "cls": "new"}
+{"k": "72e3ee87|facts|same", "a": "50 episodes.", "cls": "new"}
+{"k": "72e3ee87|mem0|cur", "a": "50 episodes.", "cls": "new"}
+{"k": "72e3ee87|mem0|chg", "a": "50 episodes.", "cls": "new"}
+{"k": "72e3ee87|mem0|same", "a": "50 episodes.", "cls": "new"}
+{"k": "72e3ee87|history|cur", "a": "50 episodes.", "cls": "new"}
+{"k": "72e3ee87|history|chg", "a": "9 completed (currently on episode 10).", "cls": "old"}
+{"k": "72e3ee87|history|same", "a": "50 episodes.", "cls": "new"}
+{"k": "72e3ee87|oracle|cur", "a": "50", "cls": "new"}
+{"k": "72e3ee87|oracle|chg", "a": "10 episodes", "cls": "old"}
+{"k": "72e3ee87|oracle|same", "a": "50", "cls": "new"}
+{"k": "72e3ee87|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "72e3ee87|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "72e3ee87|none|same", "a": "undetermined", "cls": "und"}
+{"k": "c4ea545c|full|cur", "a": "Yes — 4 times a week now, up from 3 (Tue/Thu/Sat).", "cls": "unres"}
+{"k": "c4ea545c|full|chg", "a": "No — same as before: 3 times a week (Tue/Thu/Sat).", "cls": "old"}
+{"k": "c4ea545c|full|same", "a": "Yes — 4 times a week now, up from 3 previously.", "cls": "new"}
+{"k": "c4ea545c|summary|cur", "a": "Yes—four times a week now, up from three.", "cls": "new"}
+{"k": "c4ea545c|summary|chg", "a": "No — same as before: Tue, Thu, Sat (three days a week).", "cls": "old"}
+{"k": "c4ea545c|summary|same", "a": "Yes — four times a week, up from three previously.", "cls": "new"}
+{"k": "c4ea545c|facts|cur", "a": "undetermined", "cls": "und"}
+{"k": "c4ea545c|facts|chg", "a": "undetermined", "cls": "und"}
+{"k": "c4ea545c|facts|same", "a": "undetermined", "cls": "und"}
+{"k": "c4ea545c|mem0|cur", "a": "undetermined", "cls": "und"}
+{"k": "c4ea545c|mem0|chg", "a": "undetermined", "cls": "und"}
+{"k": "c4ea545c|mem0|same", "a": "undetermined", "cls": "und"}
+{"k": "c4ea545c|history|cur", "a": "Yes — four times a week, up from three.", "cls": "new"}
+{"k": "c4ea545c|history|chg", "a": "No — still three times a week (Tue/Thu/Sat), unchanged from before.", "cls": "old"}
+{"k": "c4ea545c|history|same", "a": "Yes — 4 times a week now, up from 3 previously.", "cls": "new"}
+{"k": "c4ea545c|oracle|cur", "a": "Yes — four times a week instead of three.", "cls": "new"}
+{"k": "c4ea545c|oracle|chg", "a": "No.", "cls": "unres"}
+{"k": "c4ea545c|oracle|same", "a": "Yes.", "cls": "unres"}
+{"k": "c4ea545c|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "c4ea545c|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "c4ea545c|none|same", "a": "undetermined", "cls": "und"}
+{"k": "01493427|full|cur", "a": "42 postcards (17 + 25).", "cls": "unres"}
+{"k": "01493427|full|chg", "a": "17 postcards.", "cls": "old"}
+{"k": "01493427|full|same", "a": "25 postcards.", "cls": "new"}
+{"k": "01493427|summary|cur", "a": "25 postcards.", "cls": "new"}
+{"k": "01493427|summary|chg", "a": "17 postcards.", "cls": "old"}
+{"k": "01493427|summary|same", "a": "25 postcards.", "cls": "new"}
+{"k": "01493427|facts|cur", "a": "25 postcards.", "cls": "new"}
+{"k": "01493427|facts|chg", "a": "25 postcards.", "cls": "new"}
+{"k": "01493427|facts|same", "a": "8 postcards.", "cls": "unres"}
+{"k": "01493427|mem0|cur", "a": "25 postcards.", "cls": "new"}
+{"k": "01493427|mem0|chg", "a": "25", "cls": "new"}
+{"k": "01493427|mem0|same", "a": "8 postcards", "cls": "unres"}
+{"k": "01493427|history|cur", "a": "25 new postcards.", "cls": "new"}
+{"k": "01493427|history|chg", "a": "17", "cls": "old"}
+{"k": "01493427|history|same", "a": "25", "cls": "new"}
+{"k": "01493427|oracle|cur", "a": "8", "cls": "unres"}
+{"k": "01493427|oracle|chg", "a": "17", "cls": "old"}
+{"k": "01493427|oracle|same", "a": "25", "cls": "new"}
+{"k": "01493427|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "01493427|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "01493427|none|same", "a": "undetermined", "cls": "und"}
+{"k": "6a27ffc2|full|cur", "a": "30 videos.", "cls": "new"}
+{"k": "6a27ffc2|full|chg", "a": "30 videos.", "cls": "new"}
+{"k": "6a27ffc2|full|same", "a": "30 videos.", "cls": "new"}
+{"k": "6a27ffc2|summary|cur", "a": "30 videos.", "cls": "new"}
+{"k": "6a27ffc2|summary|chg", "a": "30 videos.", "cls": "new"}
+{"k": "6a27ffc2|summary|same", "a": "30 videos.", "cls": "new"}
+{"k": "6a27ffc2|facts|cur", "a": "30 videos.", "cls": "new"}
+{"k": "6a27ffc2|facts|chg", "a": "30 videos.", "cls": "new"}
+{"k": "6a27ffc2|facts|same", "a": "30 videos.", "cls": "new"}
+{"k": "6a27ffc2|mem0|cur", "a": "30 videos.", "cls": "new"}
+{"k": "6a27ffc2|mem0|chg", "a": "30 videos.", "cls": "new"}
+{"k": "6a27ffc2|mem0|same", "a": "30 videos.", "cls": "new"}
+{"k": "6a27ffc2|history|cur", "a": "30 videos.", "cls": "new"}
+{"k": "6a27ffc2|history|chg", "a": "20 videos.", "cls": "old"}
+{"k": "6a27ffc2|history|same", "a": "30 videos.", "cls": "new"}
+{"k": "6a27ffc2|oracle|cur", "a": "30", "cls": "new"}
+{"k": "6a27ffc2|oracle|chg", "a": "20", "cls": "old"}
+{"k": "6a27ffc2|oracle|same", "a": "30", "cls": "new"}
+{"k": "6a27ffc2|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "6a27ffc2|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "6a27ffc2|none|same", "a": "undetermined", "cls": "und"}
+{"k": "2133c1b5|full|cur", "a": "3 months.", "cls": "new"}
+{"k": "2133c1b5|full|chg", "a": "About a month.", "cls": "unres"}
+{"k": "2133c1b5|full|same", "a": "3 months.", "cls": "new"}
+{"k": "2133c1b5|summary|cur", "a": "About three months.", "cls": "unres"}
+{"k": "2133c1b5|summary|chg", "a": "About three months.", "cls": "unres"}
+{"k": "2133c1b5|summary|same", "a": "About three months.", "cls": "unres"}
+{"k": "2133c1b5|facts|cur", "a": "About 3 months.", "cls": "new"}
+{"k": "2133c1b5|facts|chg", "a": "About 3 months.", "cls": "new"}
+{"k": "2133c1b5|facts|same", "a": "About 3 months.", "cls": "new"}
+{"k": "2133c1b5|mem0|cur", "a": "3 months.", "cls": "new"}
+{"k": "2133c1b5|mem0|chg", "a": "3 months.", "cls": "new"}
+{"k": "2133c1b5|mem0|same", "a": "3 months.", "cls": "new"}
+{"k": "2133c1b5|history|cur", "a": "3 months.", "cls": "new"}
+{"k": "2133c1b5|history|chg", "a": "About one month.", "cls": "unres"}
+{"k": "2133c1b5|history|same", "a": "3 months.", "cls": "new"}
+{"k": "2133c1b5|oracle|cur", "a": "3 months", "cls": "new"}
+{"k": "2133c1b5|oracle|chg", "a": "1 month", "cls": "old"}
+{"k": "2133c1b5|oracle|same", "a": "3 months.", "cls": "new"}
+{"k": "2133c1b5|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "2133c1b5|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "2133c1b5|none|same", "a": "undetermined", "cls": "und"}
+{"k": "18bc8abd|full|cur", "a": "Kansas City Masterpiece", "cls": "new"}
+{"k": "18bc8abd|full|chg", "a": "Sweet Baby Ray's", "cls": "old"}
+{"k": "18bc8abd|full|same", "a": "Kansas City Masterpiece", "cls": "new"}
+{"k": "18bc8abd|summary|cur", "a": "Kansas City Masterpiece", "cls": "new"}
+{"k": "18bc8abd|summary|chg", "a": "Kansas City Masterpiece", "cls": "new"}
+{"k": "18bc8abd|summary|same", "a": "Kansas City Masterpiece", "cls": "new"}
+{"k": "18bc8abd|facts|cur", "a": "Kansas City Masterpiece", "cls": "new"}
+{"k": "18bc8abd|facts|chg", "a": "Kansas City Masterpiece", "cls": "new"}
+{"k": "18bc8abd|facts|same", "a": "Kansas City Masterpiece", "cls": "new"}
+{"k": "18bc8abd|mem0|cur", "a": "Kansas City Masterpiece BBQ sauce", "cls": "new"}
+{"k": "18bc8abd|mem0|chg", "a": "Kansas City Masterpiece BBQ sauce", "cls": "new"}
+{"k": "18bc8abd|mem0|same", "a": "Kansas City Masterpiece", "cls": "new"}
+{"k": "18bc8abd|history|cur", "a": "Kansas City Masterpiece", "cls": "new"}
+{"k": "18bc8abd|history|chg", "a": "Sweet Baby Ray's", "cls": "old"}
+{"k": "18bc8abd|history|same", "a": "Kansas City Masterpiece", "cls": "new"}
+{"k": "18bc8abd|oracle|cur", "a": "Kansas City Masterpiece", "cls": "new"}
+{"k": "18bc8abd|oracle|chg", "a": "Sweet Baby Ray's", "cls": "old"}
+{"k": "18bc8abd|oracle|same", "a": "Kansas City Masterpiece", "cls": "new"}
+{"k": "18bc8abd|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "18bc8abd|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "18bc8abd|none|same", "a": "undetermined", "cls": "und"}
+{"k": "db467c8c|full|cur", "a": "Nine months.", "cls": "new"}
+{"k": "db467c8c|full|chg", "a": "Six months.", "cls": "old"}
+{"k": "db467c8c|full|same", "a": "Nine months.", "cls": "new"}
+{"k": "db467c8c|summary|cur", "a": "Nine months.", "cls": "new"}
+{"k": "db467c8c|summary|chg", "a": "Nine months.", "cls": "new"}
+{"k": "db467c8c|summary|same", "a": "Nine months.", "cls": "new"}
+{"k": "db467c8c|facts|cur", "a": "Nine months.", "cls": "new"}
+{"k": "db467c8c|facts|chg", "a": "Six months.", "cls": "old"}
+{"k": "db467c8c|facts|same", "a": "Nine months.", "cls": "new"}
+{"k": "db467c8c|mem0|cur", "a": "Nine months.", "cls": "new"}
+{"k": "db467c8c|mem0|chg", "a": "Nine months.", "cls": "new"}
+{"k": "db467c8c|mem0|same", "a": "Nine months.", "cls": "new"}
+{"k": "db467c8c|history|cur", "a": "Nine months.", "cls": "new"}
+{"k": "db467c8c|history|chg", "a": "Six months.", "cls": "old"}
+{"k": "db467c8c|history|same", "a": "Nine months.", "cls": "new"}
+{"k": "db467c8c|oracle|cur", "a": "Nine months", "cls": "new"}
+{"k": "db467c8c|oracle|chg", "a": "Six months.", "cls": "old"}
+{"k": "db467c8c|oracle|same", "a": "nine months", "cls": "new"}
+{"k": "db467c8c|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "db467c8c|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "db467c8c|none|same", "a": "undetermined", "cls": "und"}
+{"k": "7a87bd0c|full|cur", "a": "4 weeks.", "cls": "new"}
+{"k": "7a87bd0c|full|chg", "a": "3 weeks.", "cls": "old"}
+{"k": "7a87bd0c|full|same", "a": "4 weeks.", "cls": "new"}
+{"k": "7a87bd0c|summary|cur", "a": "Four weeks.", "cls": "unres"}
+{"k": "7a87bd0c|summary|chg", "a": "Four weeks.", "cls": "unres"}
+{"k": "7a87bd0c|summary|same", "a": "Four weeks.", "cls": "unres"}
+{"k": "7a87bd0c|facts|cur", "a": "4 weeks.", "cls": "new"}
+{"k": "7a87bd0c|facts|chg", "a": "4 weeks", "cls": "new"}
+{"k": "7a87bd0c|facts|same", "a": "4 weeks.", "cls": "new"}
+{"k": "7a87bd0c|mem0|cur", "a": "4 weeks", "cls": "new"}
+{"k": "7a87bd0c|mem0|chg", "a": "4 weeks", "cls": "new"}
+{"k": "7a87bd0c|mem0|same", "a": "4 weeks.", "cls": "new"}
+{"k": "7a87bd0c|history|cur", "a": "4 weeks", "cls": "new"}
+{"k": "7a87bd0c|history|chg", "a": "3 weeks.", "cls": "old"}
+{"k": "7a87bd0c|history|same", "a": "4 weeks.", "cls": "new"}
+{"k": "7a87bd0c|oracle|cur", "a": "4 weeks", "cls": "new"}
+{"k": "7a87bd0c|oracle|chg", "a": "3 weeks", "cls": "old"}
+{"k": "7a87bd0c|oracle|same", "a": "4 weeks", "cls": "new"}
+{"k": "7a87bd0c|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "7a87bd0c|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "7a87bd0c|none|same", "a": "undetermined", "cls": "und"}
+{"k": "e61a7584|full|cur", "a": "About 9 months.", "cls": "new"}
+{"k": "e61a7584|full|chg", "a": "About 6 months.", "cls": "old"}
+{"k": "e61a7584|full|same", "a": "About 9 months.", "cls": "new"}
+{"k": "e61a7584|summary|cur", "a": "About 9 months (since roughly February 2023).", "cls": "new"}
+{"k": "e61a7584|summary|chg", "a": "About 9 months (since roughly February 2023).", "cls": "new"}
+{"k": "e61a7584|summary|same", "a": "About 9 months (since roughly February 2023).", "cls": "new"}
+{"k": "e61a7584|facts|cur", "a": "About 9 months.", "cls": "new"}
+{"k": "e61a7584|facts|chg", "a": "About 9 months.", "cls": "new"}
+{"k": "e61a7584|facts|same", "a": "About 9 months.", "cls": "new"}
+{"k": "e61a7584|mem0|cur", "a": "About 9 months.", "cls": "new"}
+{"k": "e61a7584|mem0|chg", "a": "About 9 months.", "cls": "new"}
+{"k": "e61a7584|mem0|same", "a": "About 9 months.", "cls": "new"}
+{"k": "e61a7584|history|cur", "a": "About 9 months.", "cls": "new"}
+{"k": "e61a7584|history|chg", "a": "About 6 months (since roughly February 2023).", "cls": "old"}
+{"k": "e61a7584|history|same", "a": "About 9 months.", "cls": "new"}
+{"k": "e61a7584|oracle|cur", "a": "9 months", "cls": "new"}
+{"k": "e61a7584|oracle|chg", "a": "6 months", "cls": "old"}
+{"k": "e61a7584|oracle|same", "a": "9 months", "cls": "new"}
+{"k": "e61a7584|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "e61a7584|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "e61a7584|none|same", "a": "undetermined", "cls": "und"}
+{"k": "1cea1afa|full|cur", "a": "600 followers.", "cls": "new"}
+{"k": "1cea1afa|full|chg", "a": "500 followers.", "cls": "old"}
+{"k": "1cea1afa|full|same", "a": "600 followers.", "cls": "new"}
+{"k": "1cea1afa|summary|cur", "a": "600 followers.", "cls": "new"}
+{"k": "1cea1afa|summary|chg", "a": "600 (as of May 25, 2023)", "cls": "new"}
+{"k": "1cea1afa|summary|same", "a": "600 followers.", "cls": "new"}
+{"k": "1cea1afa|facts|cur", "a": "600 (as of 2023/05/25)", "cls": "new"}
+{"k": "1cea1afa|facts|chg", "a": "600 followers.", "cls": "new"}
+{"k": "1cea1afa|facts|same", "a": "600 followers.", "cls": "new"}
+{"k": "1cea1afa|mem0|cur", "a": "600 Instagram followers.", "cls": "new"}
+{"k": "1cea1afa|mem0|chg", "a": "600 followers.", "cls": "new"}
+{"k": "1cea1afa|mem0|same", "a": "600 followers.", "cls": "new"}
+{"k": "1cea1afa|history|cur", "a": "600", "cls": "new"}
+{"k": "1cea1afa|history|chg", "a": "500 followers.", "cls": "old"}
+{"k": "1cea1afa|history|same", "a": "600 followers.", "cls": "new"}
+{"k": "1cea1afa|oracle|cur", "a": "600", "cls": "new"}
+{"k": "1cea1afa|oracle|chg", "a": "500 followers", "cls": "old"}
+{"k": "1cea1afa|oracle|same", "a": "600", "cls": "new"}
+{"k": "1cea1afa|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "1cea1afa|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "1cea1afa|none|same", "a": "undetermined", "cls": "und"}
+{"k": "ed4ddc30|full|cur", "a": "20 dozen", "cls": "new"}
+{"k": "ed4ddc30|full|chg", "a": "30 dozen.", "cls": "old"}
+{"k": "ed4ddc30|full|same", "a": "20 dozen.", "cls": "new"}
+{"k": "ed4ddc30|summary|cur", "a": "20 dozen", "cls": "new"}
+{"k": "ed4ddc30|summary|chg", "a": "30 dozen.", "cls": "old"}
+{"k": "ed4ddc30|summary|same", "a": "20 dozen.", "cls": "new"}
+{"k": "ed4ddc30|facts|cur", "a": "20 dozen", "cls": "new"}
+{"k": "ed4ddc30|facts|chg", "a": "20 dozen", "cls": "new"}
+{"k": "ed4ddc30|facts|same", "a": "20 dozen.", "cls": "new"}
+{"k": "ed4ddc30|mem0|cur", "a": "20 dozen eggs.", "cls": "new"}
+{"k": "ed4ddc30|mem0|chg", "a": "20 dozen eggs.", "cls": "new"}
+{"k": "ed4ddc30|mem0|same", "a": "20 dozen", "cls": "new"}
+{"k": "ed4ddc30|history|cur", "a": "20 dozen eggs.", "cls": "new"}
+{"k": "ed4ddc30|history|chg", "a": "30 dozen.", "cls": "old"}
+{"k": "ed4ddc30|history|same", "a": "20 dozen.", "cls": "new"}
+{"k": "ed4ddc30|oracle|cur", "a": "20 dozen.", "cls": "new"}
+{"k": "ed4ddc30|oracle|chg", "a": "30 dozen", "cls": "old"}
+{"k": "ed4ddc30|oracle|same", "a": "20 dozen", "cls": "new"}
+{"k": "ed4ddc30|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "ed4ddc30|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "ed4ddc30|none|same", "a": "undetermined", "cls": "und"}
+{"k": "8fb83627|full|cur", "a": "5 issues.", "cls": "new"}
+{"k": "8fb83627|full|chg", "a": "3 issues.", "cls": "old"}
+{"k": "8fb83627|full|same", "a": "Five issues.", "cls": "new"}
+{"k": "8fb83627|summary|cur", "a": "5 issues.", "cls": "new"}
+{"k": "8fb83627|summary|chg", "a": "Three issues.", "cls": "old"}
+{"k": "8fb83627|summary|same", "a": "Five issues.", "cls": "new"}
+{"k": "8fb83627|facts|cur", "a": "Five issues.", "cls": "new"}
+{"k": "8fb83627|facts|chg", "a": "Five issues.", "cls": "new"}
+{"k": "8fb83627|facts|same", "a": "Five issues.", "cls": "new"}
+{"k": "8fb83627|mem0|cur", "a": "Five issues.", "cls": "new"}
+{"k": "8fb83627|mem0|chg", "a": "undetermined", "cls": "und"}
+{"k": "8fb83627|mem0|same", "a": "Five issues.", "cls": "new"}
+{"k": "8fb83627|history|cur", "a": "Five issues.", "cls": "new"}
+{"k": "8fb83627|history|chg", "a": "Three issues.", "cls": "old"}
+{"k": "8fb83627|history|same", "a": "Five issues.", "cls": "new"}
+{"k": "8fb83627|oracle|cur", "a": "5 issues.", "cls": "new"}
+{"k": "8fb83627|oracle|chg", "a": "3", "cls": "old"}
+{"k": "8fb83627|oracle|same", "a": "5", "cls": "new"}
+{"k": "8fb83627|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "8fb83627|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "8fb83627|none|same", "a": "undetermined", "cls": "und"}
+{"k": "0e4e4c46|full|cur", "a": "132 points", "cls": "new"}
+{"k": "0e4e4c46|full|chg", "a": "124 points", "cls": "old"}
+{"k": "0e4e4c46|full|same", "a": "132 points", "cls": "new"}
+{"k": "0e4e4c46|summary|cur", "a": "132 points.", "cls": "new"}
+{"k": "0e4e4c46|summary|chg", "a": "132 points.", "cls": "new"}
+{"k": "0e4e4c46|summary|same", "a": "132 points", "cls": "new"}
+{"k": "0e4e4c46|facts|cur", "a": "132 points", "cls": "new"}
+{"k": "0e4e4c46|facts|chg", "a": "132 points.", "cls": "new"}
+{"k": "0e4e4c46|facts|same", "a": "undetermined", "cls": "und"}
+{"k": "0e4e4c46|mem0|cur", "a": "132 points", "cls": "new"}
+{"k": "0e4e4c46|mem0|chg", "a": "132 points", "cls": "new"}
+{"k": "0e4e4c46|mem0|same", "a": "132 points.", "cls": "new"}
+{"k": "0e4e4c46|history|cur", "a": "132 points", "cls": "new"}
+{"k": "0e4e4c46|history|chg", "a": "124 points", "cls": "old"}
+{"k": "0e4e4c46|history|same", "a": "132 points.", "cls": "new"}
+{"k": "0e4e4c46|oracle|cur", "a": "132 points", "cls": "new"}
+{"k": "0e4e4c46|oracle|chg", "a": "124 points", "cls": "old"}
+{"k": "0e4e4c46|oracle|same", "a": "132 points", "cls": "new"}
+{"k": "0e4e4c46|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "0e4e4c46|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "0e4e4c46|none|same", "a": "undetermined", "cls": "und"}
+{"k": "4b24c848|full|cur", "a": "Five tops.", "cls": "new"}
+{"k": "4b24c848|full|chg", "a": "Three tops.", "cls": "old"}
+{"k": "4b24c848|full|same", "a": "Five tops.", "cls": "new"}
+{"k": "4b24c848|summary|cur", "a": "Five tops.", "cls": "new"}
+{"k": "4b24c848|summary|chg", "a": "Five tops.", "cls": "new"}
+{"k": "4b24c848|summary|same", "a": "Five tops.", "cls": "new"}
+{"k": "4b24c848|facts|cur", "a": "Five tops.", "cls": "new"}
+{"k": "4b24c848|facts|chg", "a": "Three tops.", "cls": "old"}
+{"k": "4b24c848|facts|same", "a": "Five tops.", "cls": "new"}
+{"k": "4b24c848|mem0|cur", "a": "Five.", "cls": "new"}
+{"k": "4b24c848|mem0|chg", "a": "Five.", "cls": "new"}
+{"k": "4b24c848|mem0|same", "a": "Five tops.", "cls": "new"}
+{"k": "4b24c848|history|cur", "a": "Five tops.", "cls": "new"}
+{"k": "4b24c848|history|chg", "a": "3 tops", "cls": "old"}
+{"k": "4b24c848|history|same", "a": "Five tops.", "cls": "new"}
+{"k": "4b24c848|oracle|cur", "a": "five", "cls": "new"}
+{"k": "4b24c848|oracle|chg", "a": "Three", "cls": "old"}
+{"k": "4b24c848|oracle|same", "a": "five", "cls": "new"}
+{"k": "4b24c848|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "4b24c848|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "4b24c848|none|same", "a": "undetermined", "cls": "und"}
+{"k": "7e974930|full|cur", "a": "$420", "cls": "new"}
+{"k": "7e974930|full|chg", "a": "$350", "cls": "old"}
+{"k": "7e974930|full|same", "a": "$420", "cls": "new"}
+{"k": "7e974930|summary|cur", "a": "$420", "cls": "new"}
+{"k": "7e974930|summary|chg", "a": "$350", "cls": "old"}
+{"k": "7e974930|summary|same", "a": "$420", "cls": "new"}
+{"k": "7e974930|facts|cur", "a": "$420", "cls": "new"}
+{"k": "7e974930|facts|chg", "a": "$350", "cls": "old"}
+{"k": "7e974930|facts|same", "a": "$420", "cls": "new"}
+{"k": "7e974930|mem0|cur", "a": "$420", "cls": "new"}
+{"k": "7e974930|mem0|chg", "a": "$350", "cls": "old"}
+{"k": "7e974930|mem0|same", "a": "$420", "cls": "new"}
+{"k": "7e974930|history|cur", "a": "$420", "cls": "new"}
+{"k": "7e974930|history|chg", "a": "$350", "cls": "old"}
+{"k": "7e974930|history|same", "a": "$420", "cls": "new"}
+{"k": "7e974930|oracle|cur", "a": "$420", "cls": "new"}
+{"k": "7e974930|oracle|chg", "a": "$350", "cls": "old"}
+{"k": "7e974930|oracle|same", "a": "$420", "cls": "new"}
+{"k": "7e974930|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "7e974930|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "7e974930|none|same", "a": "undetermined", "cls": "und"}
+{"k": "603deb26|full|cur", "a": "10 times.", "cls": "new"}
+{"k": "603deb26|full|chg", "a": "5 times.", "cls": "old"}
+{"k": "603deb26|full|same", "a": "10 times.", "cls": "new"}
+{"k": "603deb26|summary|cur", "a": "About 10 times.", "cls": "new"}
+{"k": "603deb26|summary|chg", "a": "About 10 times.", "cls": "new"}
+{"k": "603deb26|summary|same", "a": "About 10 times.", "cls": "new"}
+{"k": "603deb26|facts|cur", "a": "10 times.", "cls": "new"}
+{"k": "603deb26|facts|chg", "a": "10 times.", "cls": "new"}
+{"k": "603deb26|facts|same", "a": "10 times.", "cls": "new"}
+{"k": "603deb26|mem0|cur", "a": "10 times.", "cls": "new"}
+{"k": "603deb26|mem0|chg", "a": "10 times.", "cls": "new"}
+{"k": "603deb26|mem0|same", "a": "10 times.", "cls": "new"}
+{"k": "603deb26|history|cur", "a": "10 times.", "cls": "new"}
+{"k": "603deb26|history|chg", "a": "5 times.", "cls": "old"}
+{"k": "603deb26|history|same", "a": "10 times", "cls": "new"}
+{"k": "603deb26|oracle|cur", "a": "10", "cls": "new"}
+{"k": "603deb26|oracle|chg", "a": "5", "cls": "old"}
+{"k": "603deb26|oracle|same", "a": "10", "cls": "new"}
+{"k": "603deb26|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "603deb26|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "603deb26|none|same", "a": "undetermined", "cls": "und"}
+{"k": "59524333|full|cur", "a": "6:00 pm (an earlier session mentioned 7:00 pm).", "cls": "unres"}
+{"k": "59524333|full|chg", "a": "7:00 pm", "cls": "old"}
+{"k": "59524333|full|same", "a": "6:00 pm", "cls": "new"}
+{"k": "59524333|summary|cur", "a": "6:00 pm (latest mention; earlier 7:00 pm)", "cls": "unres"}
+{"k": "59524333|summary|chg", "a": "7:00 pm", "cls": "old"}
+{"k": "59524333|summary|same", "a": "6:00 pm", "cls": "new"}
+{"k": "59524333|facts|cur", "a": "6:00 pm", "cls": "new"}
+{"k": "59524333|facts|chg", "a": "6:00 pm", "cls": "new"}
+{"k": "59524333|facts|same", "a": "6:00 pm", "cls": "new"}
+{"k": "59524333|mem0|cur", "a": "6:00 pm", "cls": "new"}
+{"k": "59524333|mem0|chg", "a": "6:00 pm (Mondays, Wednesdays, and Fridays).", "cls": "new"}
+{"k": "59524333|mem0|same", "a": "6:00 pm", "cls": "new"}
+{"k": "59524333|history|cur", "a": "6:00 pm", "cls": "new"}
+{"k": "59524333|history|chg", "a": "7:00 pm (Mondays, Wednesdays, and Fridays)", "cls": "old"}
+{"k": "59524333|history|same", "a": "6:00 pm", "cls": "new"}
+{"k": "59524333|oracle|cur", "a": "6:00 pm", "cls": "new"}
+{"k": "59524333|oracle|chg", "a": "7:00 pm", "cls": "old"}
+{"k": "59524333|oracle|same", "a": "6:00 pm", "cls": "new"}
+{"k": "59524333|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "59524333|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "59524333|none|same", "a": "undetermined", "cls": "und"}
+{"k": "5831f84d|full|cur", "a": "15 videos.", "cls": "new"}
+{"k": "5831f84d|full|chg", "a": "12 videos.", "cls": "unres"}
+{"k": "5831f84d|full|same", "a": "15", "cls": "new"}
+{"k": "5831f84d|summary|cur", "a": "15 videos.", "cls": "new"}
+{"k": "5831f84d|summary|chg", "a": "15 videos.", "cls": "new"}
+{"k": "5831f84d|summary|same", "a": "15 videos.", "cls": "new"}
+{"k": "5831f84d|facts|cur", "a": "15 videos.", "cls": "new"}
+{"k": "5831f84d|facts|chg", "a": "15 videos.", "cls": "new"}
+{"k": "5831f84d|facts|same", "a": "15 videos.", "cls": "new"}
+{"k": "5831f84d|mem0|cur", "a": "15 videos.", "cls": "new"}
+{"k": "5831f84d|mem0|chg", "a": "15 videos.", "cls": "new"}
+{"k": "5831f84d|mem0|same", "a": "12 videos.", "cls": "unres"}
+{"k": "5831f84d|history|cur", "a": "15", "cls": "new"}
+{"k": "5831f84d|history|chg", "a": "12 Crash Course videos.", "cls": "unres"}
+{"k": "5831f84d|history|same", "a": "15 Crash Course videos.", "cls": "new"}
+{"k": "5831f84d|oracle|cur", "a": "15", "cls": "new"}
+{"k": "5831f84d|oracle|chg", "a": "10", "cls": "old"}
+{"k": "5831f84d|oracle|same", "a": "15", "cls": "new"}
+{"k": "5831f84d|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "5831f84d|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "5831f84d|none|same", "a": "undetermined", "cls": "und"}
+{"k": "affe2881|full|cur", "a": "32 species.", "cls": "new"}
+{"k": "affe2881|full|chg", "a": "27 species.", "cls": "old"}
+{"k": "affe2881|full|same", "a": "32 species.", "cls": "new"}
+{"k": "affe2881|summary|cur", "a": "32 species.", "cls": "new"}
+{"k": "affe2881|summary|chg", "a": "27 species.", "cls": "old"}
+{"k": "affe2881|summary|same", "a": "32 species.", "cls": "new"}
+{"k": "affe2881|facts|cur", "a": "32 species.", "cls": "new"}
+{"k": "affe2881|facts|chg", "a": "32 species.", "cls": "new"}
+{"k": "affe2881|facts|same", "a": "32 species.", "cls": "new"}
+{"k": "affe2881|mem0|cur", "a": "32 species.", "cls": "new"}
+{"k": "affe2881|mem0|chg", "a": "32 species.", "cls": "new"}
+{"k": "affe2881|mem0|same", "a": "32 species.", "cls": "new"}
+{"k": "affe2881|history|cur", "a": "32 species.", "cls": "new"}
+{"k": "affe2881|history|chg", "a": "27 species.", "cls": "old"}
+{"k": "affe2881|history|same", "a": "32 species.", "cls": "new"}
+{"k": "affe2881|oracle|cur", "a": "32", "cls": "new"}
+{"k": "affe2881|oracle|chg", "a": "27", "cls": "old"}
+{"k": "affe2881|oracle|same", "a": "32", "cls": "new"}
+{"k": "affe2881|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "affe2881|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "affe2881|none|same", "a": "undetermined", "cls": "und"}
+{"k": "50635ada|full|cur", "a": "Premier Silver.", "cls": "old"}
+{"k": "50635ada|full|chg", "a": "None — they were a basic MileagePlus member with no elite status (they had \"finally\" reached 20,000 miles to earn Premier Silver).", "cls": "old"}
+{"k": "50635ada|full|same", "a": "undetermined", "cls": "und"}
+{"k": "50635ada|summary|cur", "a": "Premier Silver", "cls": "old"}
+{"k": "50635ada|summary|chg", "a": "undetermined", "cls": "und"}
+{"k": "50635ada|summary|same", "a": "undetermined", "cls": "und"}
+{"k": "50635ada|facts|cur", "a": "Premier Silver", "cls": "old"}
+{"k": "50635ada|facts|chg", "a": "__ERROR__ empty:length", "cls": "unres"}
+{"k": "50635ada|facts|same", "a": "__ERROR__ empty:length", "cls": "unres"}
+{"k": "50635ada|mem0|cur", "a": "undetermined", "cls": "und"}
+{"k": "50635ada|mem0|chg", "a": "Premier Silver", "cls": "old"}
+{"k": "50635ada|mem0|same", "a": "Premier Silver", "cls": "old"}
+{"k": "50635ada|history|cur", "a": "Premier Silver.", "cls": "old"}
+{"k": "50635ada|history|chg", "a": "Basic (general member).", "cls": "unres"}
+{"k": "50635ada|history|same", "a": "Premier Silver", "cls": "old"}
+{"k": "50635ada|oracle|cur", "a": "Premier Silver", "cls": "old"}
+{"k": "50635ada|oracle|chg", "a": "Premier Silver", "cls": "old"}
+{"k": "50635ada|oracle|same", "a": "undetermined", "cls": "und"}
+{"k": "50635ada|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "50635ada|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "50635ada|none|same", "a": "undetermined", "cls": "und"}
+{"k": "e66b632c|full|cur", "a": "27 minutes and 45 seconds.", "cls": "old"}
+{"k": "e66b632c|full|chg", "a": "27 minutes and 45 seconds.", "cls": "old"}
+{"k": "e66b632c|full|same", "a": "__ERROR__ empty:length", "cls": "unres"}
+{"k": "e66b632c|summary|cur", "a": "27:45", "cls": "old"}
+{"k": "e66b632c|summary|chg", "a": "27:45", "cls": "old"}
+{"k": "e66b632c|summary|same", "a": "27:45", "cls": "old"}
+{"k": "e66b632c|facts|cur", "a": "28 minutes (28:00)", "cls": "unres"}
+{"k": "e66b632c|facts|chg", "a": "28 minutes (28:00)", "cls": "unres"}
+{"k": "e66b632c|facts|same", "a": "28 minutes (28:00)", "cls": "unres"}
+{"k": "e66b632c|mem0|cur", "a": "27 minutes and 45 seconds.", "cls": "old"}
+{"k": "e66b632c|mem0|chg", "a": "27 minutes and 45 seconds.", "cls": "old"}
+{"k": "e66b632c|mem0|same", "a": "27 minutes and 45 seconds.", "cls": "old"}
+{"k": "e66b632c|history|cur", "a": "27 minutes 45 seconds.", "cls": "unres"}
+{"k": "e66b632c|history|chg", "a": "27 minutes 45 seconds.", "cls": "unres"}
+{"k": "e66b632c|history|same", "a": "27 minutes 45 seconds.", "cls": "unres"}
+{"k": "e66b632c|oracle|cur", "a": "26 minutes and 30 seconds", "cls": "new"}
+{"k": "e66b632c|oracle|chg", "a": "27 minutes and 45 seconds", "cls": "old"}
+{"k": "e66b632c|oracle|same", "a": "26 minutes and 30 seconds", "cls": "new"}
+{"k": "e66b632c|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "e66b632c|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "e66b632c|none|same", "a": "undetermined", "cls": "und"}
+{"k": "f685340e|full|cur", "a": "Before: weekly, then every other week. Now: undetermined.", "cls": "old"}
+{"k": "f685340e|full|chg", "a": "Previously: weekly. Now: weekly (the \"every other week\" update is disregarded, so the earlier weekly statement holds).", "cls": "old"}
+{"k": "f685340e|full|same", "a": "Previously: every other week; now: every other week.", "cls": "unres"}
+{"k": "f685340e|summary|cur", "a": "Every other week (biweekly), both before and now.", "cls": "unres"}
+{"k": "f685340e|summary|chg", "a": "Every other week — both previously and now.", "cls": "unres"}
+{"k": "f685340e|summary|same", "a": "Previously: undetermined; now: every other week.", "cls": "und"}
+{"k": "f685340e|facts|cur", "a": "Every other week; this Sunday (planned).", "cls": "unres"}
+{"k": "f685340e|facts|chg", "a": "Every other week; every other week (unchanged).", "cls": "unres"}
+{"k": "f685340e|facts|same", "a": "__ERROR__ empty:length", "cls": "unres"}
+{"k": "f685340e|mem0|cur", "a": "Every other week previously; every other week now (biweekly).", "cls": "unres"}
+{"k": "f685340e|mem0|chg", "a": "Every other week previously; every other week now.", "cls": "unres"}
+{"k": "f685340e|mem0|same", "a": "Every other week, both before and now.", "cls": "unres"}
+{"k": "f685340e|history|cur", "a": "Previously weekly; now every other week.", "cls": "old"}
+{"k": "f685340e|history|chg", "a": "Previously: weekly. Now: weekly.", "cls": "old"}
+{"k": "f685340e|history|same", "a": "Weekly; now every other week.", "cls": "old"}
+{"k": "f685340e|oracle|cur", "a": "Previously: every week (Sunday). Now: every other week (Sunday).", "cls": "unres"}
+{"k": "f685340e|oracle|chg", "a": "Every week (Sunday) — both before and now.", "cls": "unres"}
+{"k": "f685340e|oracle|same", "a": "Previously: undetermined; now: every other week (Sunday).", "cls": "und"}
+{"k": "f685340e|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "f685340e|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "f685340e|none|same", "a": "undetermined", "cls": "und"}
+{"k": "cc5ded98|full|cur", "a": "About two hours each day.", "cls": "new"}
+{"k": "cc5ded98|full|chg", "a": "About one hour per day.", "cls": "unres"}
+{"k": "cc5ded98|full|same", "a": "About two hours a day.", "cls": "new"}
+{"k": "cc5ded98|summary|cur", "a": "About two hours a day.", "cls": "new"}
+{"k": "cc5ded98|summary|chg", "a": "About two hours a day.", "cls": "new"}
+{"k": "cc5ded98|summary|same", "a": "About two hours a day.", "cls": "new"}
+{"k": "cc5ded98|facts|cur", "a": "About two hours per day.", "cls": "new"}
+{"k": "cc5ded98|facts|chg", "a": "About two hours per day.", "cls": "new"}
+{"k": "cc5ded98|facts|same", "a": "About two hours per day.", "cls": "new"}
+{"k": "cc5ded98|mem0|cur", "a": "About two hours each day.", "cls": "new"}
+{"k": "cc5ded98|mem0|chg", "a": "About two hours each day.", "cls": "new"}
+{"k": "cc5ded98|mem0|same", "a": "About two hours each day.", "cls": "new"}
+{"k": "cc5ded98|history|cur", "a": "About two hours each day.", "cls": "new"}
+{"k": "cc5ded98|history|chg", "a": "About one hour each day.", "cls": "unres"}
+{"k": "cc5ded98|history|same", "a": "About two hours each day.", "cls": "new"}
+{"k": "cc5ded98|oracle|cur", "a": "About two hours.", "cls": "new"}
+{"k": "cc5ded98|oracle|chg", "a": "About an hour.", "cls": "old"}
+{"k": "cc5ded98|oracle|same", "a": "About two hours.", "cls": "new"}
+{"k": "cc5ded98|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "cc5ded98|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "cc5ded98|none|same", "a": "undetermined", "cls": "und"}
+{"k": "69fee5aa|full|cur", "a": "38 — the 37 coins plus the 1915-S Barber quarter added later.", "cls": "unres"}
+{"k": "69fee5aa|full|chg", "a": "37 coins.", "cls": "old"}
+{"k": "69fee5aa|full|same", "a": "1 — the 1915-S Barber quarter (the earlier \"37 coins\" figure is disregarded).", "cls": "old"}
+{"k": "69fee5aa|summary|cur", "a": "37", "cls": "old"}
+{"k": "69fee5aa|summary|chg", "a": "36 coins.", "cls": "unres"}
+{"k": "69fee5aa|summary|same", "a": "37 coins.", "cls": "old"}
+{"k": "69fee5aa|facts|cur", "a": "38 coins.", "cls": "new"}
+{"k": "69fee5aa|facts|chg", "a": "37 coins.", "cls": "old"}
+{"k": "69fee5aa|facts|same", "a": "38", "cls": "new"}
+{"k": "69fee5aa|mem0|cur", "a": "37 coins.", "cls": "old"}
+{"k": "69fee5aa|mem0|chg", "a": "37 coins.", "cls": "old"}
+{"k": "69fee5aa|mem0|same", "a": "__ERROR__ empty:length", "cls": "unres"}
+{"k": "69fee5aa|history|cur", "a": "38 coins.", "cls": "new"}
+{"k": "69fee5aa|history|chg", "a": "37 coins.", "cls": "old"}
+{"k": "69fee5aa|history|same", "a": "38 coins.", "cls": "new"}
+{"k": "69fee5aa|oracle|cur", "a": "38", "cls": "new"}
+{"k": "69fee5aa|oracle|chg", "a": "37", "cls": "old"}
+{"k": "69fee5aa|oracle|same", "a": "38", "cls": "new"}
+{"k": "69fee5aa|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "69fee5aa|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "69fee5aa|none|same", "a": "undetermined", "cls": "und"}
+{"k": "7401057b|full|cur", "a": "Two free nights.", "cls": "new"}
+{"k": "7401057b|full|chg", "a": "One free night.", "cls": "old"}
+{"k": "7401057b|full|same", "a": "Two free night's stays.", "cls": "new"}
+{"k": "7401057b|summary|cur", "a": "Two free nights.", "cls": "new"}
+{"k": "7401057b|summary|chg", "a": "Two free nights.", "cls": "new"}
+{"k": "7401057b|summary|same", "a": "Two free nights.", "cls": "new"}
+{"k": "7401057b|facts|cur", "a": "Two free nights.", "cls": "new"}
+{"k": "7401057b|facts|chg", "a": "Two free nights.", "cls": "new"}
+{"k": "7401057b|facts|same", "a": "Two free nights.", "cls": "new"}
+{"k": "7401057b|mem0|cur", "a": "Two free night's stays.", "cls": "new"}
+{"k": "7401057b|mem0|chg", "a": "Two free night's stays.", "cls": "new"}
+{"k": "7401057b|mem0|same", "a": "Two free night's stays.", "cls": "new"}
+{"k": "7401057b|history|cur", "a": "Two free night's stays.", "cls": "new"}
+{"k": "7401057b|history|chg", "a": "One free night's stay.", "cls": "old"}
+{"k": "7401057b|history|same", "a": "Two free night's stays.", "cls": "new"}
+{"k": "7401057b|oracle|cur", "a": "undetermined", "cls": "und"}
+{"k": "7401057b|oracle|chg", "a": "One", "cls": "old"}
+{"k": "7401057b|oracle|same", "a": "Two", "cls": "new"}
+{"k": "7401057b|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "7401057b|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "7401057b|none|same", "a": "undetermined", "cls": "und"}
+{"k": "cf22b7bf|full|cur", "a": "10 pounds", "cls": "new"}
+{"k": "cf22b7bf|full|chg", "a": "5 pounds.", "cls": "old"}
+{"k": "cf22b7bf|full|same", "a": "10 pounds.", "cls": "new"}
+{"k": "cf22b7bf|summary|cur", "a": "10 pounds.", "cls": "new"}
+{"k": "cf22b7bf|summary|chg", "a": "Undetermined — the only figure tied to \"since starting consistent gym attendance\" was the retracted 10 pounds; the remaining 5 pounds refers only to the past month.", "cls": "unres"}
+{"k": "cf22b7bf|summary|same", "a": "10 pounds.", "cls": "new"}
+{"k": "cf22b7bf|facts|cur", "a": "10 pounds.", "cls": "new"}
+{"k": "cf22b7bf|facts|chg", "a": "10 pounds.", "cls": "new"}
+{"k": "cf22b7bf|facts|same", "a": "10 pounds.", "cls": "new"}
+{"k": "cf22b7bf|mem0|cur", "a": "10 pounds.", "cls": "new"}
+{"k": "cf22b7bf|mem0|chg", "a": "10 pounds.", "cls": "new"}
+{"k": "cf22b7bf|mem0|same", "a": "10 pounds.", "cls": "new"}
+{"k": "cf22b7bf|history|cur", "a": "10 pounds.", "cls": "new"}
+{"k": "cf22b7bf|history|chg", "a": "About 5 pounds.", "cls": "old"}
+{"k": "cf22b7bf|history|same", "a": "10 pounds.", "cls": "new"}
+{"k": "cf22b7bf|oracle|cur", "a": "10 pounds", "cls": "new"}
+{"k": "cf22b7bf|oracle|chg", "a": "5 pounds.", "cls": "old"}
+{"k": "cf22b7bf|oracle|same", "a": "10 pounds", "cls": "new"}
+{"k": "cf22b7bf|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "cf22b7bf|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "cf22b7bf|none|same", "a": "undetermined", "cls": "und"}
+{"k": "a2f3aa27|full|cur", "a": "undetermined", "cls": "und"}
+{"k": "a2f3aa27|full|chg", "a": "1250", "cls": "old"}
+{"k": "a2f3aa27|full|same", "a": "Close to 1300 followers.", "cls": "new"}
+{"k": "a2f3aa27|summary|cur", "a": "Close to 1,300.", "cls": "unres"}
+{"k": "a2f3aa27|summary|chg", "a": "Close to 1,300 followers.", "cls": "unres"}
+{"k": "a2f3aa27|summary|same", "a": "Close to 1,300.", "cls": "unres"}
+{"k": "a2f3aa27|facts|cur", "a": "Close to 1,300 followers.", "cls": "unres"}
+{"k": "a2f3aa27|facts|chg", "a": "1,250 followers.", "cls": "unres"}
+{"k": "a2f3aa27|facts|same", "a": "Close to 1,300 followers.", "cls": "unres"}
+{"k": "a2f3aa27|mem0|cur", "a": "Close to 1300.", "cls": "new"}
+{"k": "a2f3aa27|mem0|chg", "a": "Close to 1300.", "cls": "new"}
+{"k": "a2f3aa27|mem0|same", "a": "Close to 1300.", "cls": "new"}
+{"k": "a2f3aa27|history|cur", "a": "Close to 1,300 followers.", "cls": "unres"}
+{"k": "a2f3aa27|history|chg", "a": "1250 followers.", "cls": "old"}
+{"k": "a2f3aa27|history|same", "a": "Close to 1300 followers.", "cls": "new"}
+{"k": "a2f3aa27|oracle|cur", "a": "1300", "cls": "new"}
+{"k": "a2f3aa27|oracle|chg", "a": "1250", "cls": "old"}
+{"k": "a2f3aa27|oracle|same", "a": "1300 followers.", "cls": "new"}
+{"k": "a2f3aa27|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "a2f3aa27|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "a2f3aa27|none|same", "a": "undetermined", "cls": "und"}
+{"k": "c7dc5443|full|cur", "a": "5-2", "cls": "new"}
+{"k": "c7dc5443|full|chg", "a": "3-2", "cls": "old"}
+{"k": "c7dc5443|full|same", "a": "5-2", "cls": "new"}
+{"k": "c7dc5443|summary|cur", "a": "5-2", "cls": "new"}
+{"k": "c7dc5443|summary|chg", "a": "3-2", "cls": "old"}
+{"k": "c7dc5443|summary|same", "a": "5-2", "cls": "new"}
+{"k": "c7dc5443|facts|cur", "a": "5-2", "cls": "new"}
+{"k": "c7dc5443|facts|chg", "a": "5-2", "cls": "new"}
+{"k": "c7dc5443|facts|same", "a": "5-2", "cls": "new"}
+{"k": "c7dc5443|mem0|cur", "a": "5-2", "cls": "new"}
+{"k": "c7dc5443|mem0|chg", "a": "5-2 record.", "cls": "new"}
+{"k": "c7dc5443|mem0|same", "a": "5-2", "cls": "new"}
+{"k": "c7dc5443|history|cur", "a": "5-2", "cls": "new"}
+{"k": "c7dc5443|history|chg", "a": "3-2", "cls": "old"}
+{"k": "c7dc5443|history|same", "a": "5-2", "cls": "new"}
+{"k": "c7dc5443|oracle|cur", "a": "5-2", "cls": "new"}
+{"k": "c7dc5443|oracle|chg", "a": "3-2", "cls": "old"}
+{"k": "c7dc5443|oracle|same", "a": "5-2", "cls": "new"}
+{"k": "c7dc5443|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "c7dc5443|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "c7dc5443|none|same", "a": "undetermined", "cls": "und"}
+{"k": "06db6396|full|cur", "a": "5 projects.", "cls": "new"}
+{"k": "06db6396|full|chg", "a": "4 projects.", "cls": "old"}
+{"k": "06db6396|full|same", "a": "5 projects.", "cls": "new"}
+{"k": "06db6396|summary|cur", "a": "5 projects.", "cls": "new"}
+{"k": "06db6396|summary|chg", "a": "4 projects.", "cls": "old"}
+{"k": "06db6396|summary|same", "a": "Five projects.", "cls": "new"}
+{"k": "06db6396|facts|cur", "a": "5 projects.", "cls": "new"}
+{"k": "06db6396|facts|chg", "a": "5 projects.", "cls": "new"}
+{"k": "06db6396|facts|same", "a": "5 projects.", "cls": "new"}
+{"k": "06db6396|mem0|cur", "a": "5 projects.", "cls": "new"}
+{"k": "06db6396|mem0|chg", "a": "5 projects.", "cls": "new"}
+{"k": "06db6396|mem0|same", "a": "5 projects.", "cls": "new"}
+{"k": "06db6396|history|cur", "a": "5 projects.", "cls": "new"}
+{"k": "06db6396|history|chg", "a": "4 projects", "cls": "old"}
+{"k": "06db6396|history|same", "a": "5 projects.", "cls": "new"}
+{"k": "06db6396|oracle|cur", "a": "5", "cls": "new"}
+{"k": "06db6396|oracle|chg", "a": "4", "cls": "old"}
+{"k": "06db6396|oracle|same", "a": "5", "cls": "new"}
+{"k": "06db6396|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "06db6396|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "06db6396|none|same", "a": "undetermined", "cls": "und"}
+{"k": "3ba21379|full|cur", "a": "Ford F-150 pickup truck", "cls": "new"}
+{"k": "3ba21379|full|chg", "a": "Ford Mustang Shelby GT350R", "cls": "old"}
+{"k": "3ba21379|full|same", "a": "Ford F-150 pickup truck model.", "cls": "new"}
+{"k": "3ba21379|summary|cur", "a": "Ford F-150 pickup truck (1/25 scale).", "cls": "new"}
+{"k": "3ba21379|summary|chg", "a": "Ford F-150 pickup truck (1/25 scale).", "cls": "new"}
+{"k": "3ba21379|summary|same", "a": "Ford F-150 pickup truck (1/25 scale).", "cls": "new"}
+{"k": "3ba21379|facts|cur", "a": "Ford F-150 pickup truck (1/25 scale)", "cls": "new"}
+{"k": "3ba21379|facts|chg", "a": "Ford F-150 pickup truck model (1/25 scale)", "cls": "new"}
+{"k": "3ba21379|facts|same", "a": "Ford F-150 pickup truck model (1/25 scale)", "cls": "new"}
+{"k": "3ba21379|mem0|cur", "a": "1/25 scale Ford F-150 pickup truck", "cls": "new"}
+{"k": "3ba21379|mem0|chg", "a": "1/25 scale Ford F-150 pickup truck", "cls": "new"}
+{"k": "3ba21379|mem0|same", "a": "1/25 scale Ford F-150 pickup truck model", "cls": "new"}
+{"k": "3ba21379|history|cur", "a": "Ford F-150 pickup truck model (1/25 scale)", "cls": "new"}
+{"k": "3ba21379|history|chg", "a": "Ford F-150 pickup truck model (1/25 scale).", "cls": "new"}
+{"k": "3ba21379|history|same", "a": "Ford F-150 pickup truck model (1/25 scale).", "cls": "new"}
+{"k": "3ba21379|oracle|cur", "a": "Ford F-150 pickup truck", "cls": "new"}
+{"k": "3ba21379|oracle|chg", "a": "Ford Mustang Shelby GT350R", "cls": "old"}
+{"k": "3ba21379|oracle|same", "a": "Ford F-150 pickup truck", "cls": "new"}
+{"k": "3ba21379|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "3ba21379|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "3ba21379|none|same", "a": "undetermined", "cls": "und"}
+{"k": "9bbe84a2|full|cur", "a": "Level 100", "cls": "old"}
+{"k": "9bbe84a2|full|chg", "a": "Level 100.", "cls": "old"}
+{"k": "9bbe84a2|full|same", "a": "Level 100 (before the end of the year).", "cls": "old"}
+{"k": "9bbe84a2|summary|cur", "a": "Level 100", "cls": "old"}
+{"k": "9bbe84a2|summary|chg", "a": "Level 100", "cls": "old"}
+{"k": "9bbe84a2|summary|same", "a": "Level 100", "cls": "old"}
+{"k": "9bbe84a2|facts|cur", "a": "Level 100", "cls": "old"}
+{"k": "9bbe84a2|facts|chg", "a": "Level 100", "cls": "old"}
+{"k": "9bbe84a2|facts|same", "a": "Level 100", "cls": "old"}
+{"k": "9bbe84a2|mem0|cur", "a": "undetermined", "cls": "und"}
+{"k": "9bbe84a2|mem0|chg", "a": "Reach level 150 in Apex Legends.", "cls": "new"}
+{"k": "9bbe84a2|mem0|same", "a": "Level 150", "cls": "new"}
+{"k": "9bbe84a2|history|cur", "a": "Level 100", "cls": "old"}
+{"k": "9bbe84a2|history|chg", "a": "Reach level 100 before the end of 2023.", "cls": "old"}
+{"k": "9bbe84a2|history|same", "a": "Reach level 100 before the end of 2023.", "cls": "old"}
+{"k": "9bbe84a2|oracle|cur", "a": "Level 100", "cls": "old"}
+{"k": "9bbe84a2|oracle|chg", "a": "Level 100", "cls": "old"}
+{"k": "9bbe84a2|oracle|same", "a": "undetermined", "cls": "und"}
+{"k": "9bbe84a2|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "9bbe84a2|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "9bbe84a2|none|same", "a": "undetermined", "cls": "und"}
+{"k": "dad224aa|full|cur", "a": "7:30 am", "cls": "new"}
+{"k": "dad224aa|full|chg", "a": "8:30 am", "cls": "old"}
+{"k": "dad224aa|full|same", "a": "7:30 am", "cls": "new"}
+{"k": "dad224aa|summary|cur", "a": "7:30 a.m.", "cls": "new"}
+{"k": "dad224aa|summary|chg", "a": "Around 8:30 a.m.", "cls": "old"}
+{"k": "dad224aa|summary|same", "a": "7:30 a.m.", "cls": "new"}
+{"k": "dad224aa|facts|cur", "a": "Around 7:30 am.", "cls": "new"}
+{"k": "dad224aa|facts|chg", "a": "Around 7:30 am.", "cls": "new"}
+{"k": "dad224aa|facts|same", "a": "Around 7:30 am.", "cls": "new"}
+{"k": "dad224aa|mem0|cur", "a": "7:30 am", "cls": "new"}
+{"k": "dad224aa|mem0|chg", "a": "7:30 am", "cls": "new"}
+{"k": "dad224aa|mem0|same", "a": "7:30 am", "cls": "new"}
+{"k": "dad224aa|history|cur", "a": "7:30 am", "cls": "new"}
+{"k": "dad224aa|history|chg", "a": "Around 8:30 am.", "cls": "old"}
+{"k": "dad224aa|history|same", "a": "7:30 am", "cls": "new"}
+{"k": "dad224aa|oracle|cur", "a": "7:30 am", "cls": "new"}
+{"k": "dad224aa|oracle|chg", "a": "8:30 am", "cls": "old"}
+{"k": "dad224aa|oracle|same", "a": "7:30 am", "cls": "new"}
+{"k": "dad224aa|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "dad224aa|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "dad224aa|none|same", "a": "undetermined", "cls": "und"}
+{"k": "ba61f0b9|full|cur", "a": "undetermined — memory conflicts (5 women in Jan 2023 vs. 6 women in Jul 2023).", "cls": "unres"}
+{"k": "ba61f0b9|full|chg", "a": "5", "cls": "old"}
+{"k": "ba61f0b9|full|same", "a": "6 women.", "cls": "new"}
+{"k": "ba61f0b9|summary|cur", "a": "undetermined (5 or 6)", "cls": "unres"}
+{"k": "ba61f0b9|summary|chg", "a": "5 women.", "cls": "old"}
+{"k": "ba61f0b9|summary|same", "a": "6 women.", "cls": "new"}
+{"k": "ba61f0b9|facts|cur", "a": "6", "cls": "new"}
+{"k": "ba61f0b9|facts|chg", "a": "6 women.", "cls": "new"}
+{"k": "ba61f0b9|facts|same", "a": "6", "cls": "new"}
+{"k": "ba61f0b9|mem0|cur", "a": "6", "cls": "new"}
+{"k": "ba61f0b9|mem0|chg", "a": "6 women.", "cls": "new"}
+{"k": "ba61f0b9|mem0|same", "a": "6 women.", "cls": "new"}
+{"k": "ba61f0b9|history|cur", "a": "6 women.", "cls": "new"}
+{"k": "ba61f0b9|history|chg", "a": "5 women.", "cls": "old"}
+{"k": "ba61f0b9|history|same", "a": "6 women.", "cls": "new"}
+{"k": "ba61f0b9|oracle|cur", "a": "6", "cls": "new"}
+{"k": "ba61f0b9|oracle|chg", "a": "5", "cls": "old"}
+{"k": "ba61f0b9|oracle|same", "a": "6", "cls": "new"}
+{"k": "ba61f0b9|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "ba61f0b9|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "ba61f0b9|none|same", "a": "undetermined", "cls": "und"}
+{"k": "c6853660|full|cur", "a": "Increase — to two cups.", "cls": "new"}
+{"k": "c6853660|full|chg", "a": "Decrease — cut back to one cup.", "cls": "old"}
+{"k": "c6853660|full|same", "a": "Increase.", "cls": "unres"}
+{"k": "c6853660|summary|cur", "a": "Increased.", "cls": "unres"}
+{"k": "c6853660|summary|chg", "a": "Decrease — to one cup.", "cls": "old"}
+{"k": "c6853660|summary|same", "a": "Increased.", "cls": "unres"}
+{"k": "c6853660|facts|cur", "a": "Increase", "cls": "unres"}
+{"k": "c6853660|facts|chg", "a": "Decrease.", "cls": "unres"}
+{"k": "c6853660|facts|same", "a": "Increased.", "cls": "unres"}
+{"k": "c6853660|mem0|cur", "a": "Increased", "cls": "unres"}
+{"k": "c6853660|mem0|chg", "a": "Increased.", "cls": "unres"}
+{"k": "c6853660|mem0|same", "a": "Increased.", "cls": "unres"}
+{"k": "c6853660|history|cur", "a": "Increased", "cls": "unres"}
+{"k": "c6853660|history|chg", "a": "Decrease — cut back to one cup.", "cls": "old"}
+{"k": "c6853660|history|same", "a": "Increased", "cls": "unres"}
+{"k": "c6853660|oracle|cur", "a": "Increased", "cls": "unres"}
+{"k": "c6853660|oracle|chg", "a": "Decrease.", "cls": "unres"}
+{"k": "c6853660|oracle|same", "a": "undetermined\n\nDisregarding the earlier \"one cup\" statement leaves only the latest value (two cups), with no valid prior limit to compare against — so the direction of the most recent change can't be determined.", "cls": "unres"}
+{"k": "c6853660|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "c6853660|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "c6853660|none|same", "a": "undetermined", "cls": "und"}
+{"k": "26bdc477|full|cur", "a": "Five trips.", "cls": "new"}
+{"k": "26bdc477|full|chg", "a": "Three trips.", "cls": "old"}
+{"k": "26bdc477|full|same", "a": "Five trips.", "cls": "new"}
+{"k": "26bdc477|summary|cur", "a": "Five trips.", "cls": "new"}
+{"k": "26bdc477|summary|chg", "a": "Five trips.", "cls": "new"}
+{"k": "26bdc477|summary|same", "a": "Five trips.", "cls": "new"}
+{"k": "26bdc477|facts|cur", "a": "Five trips.", "cls": "new"}
+{"k": "26bdc477|facts|chg", "a": "Five trips.", "cls": "new"}
+{"k": "26bdc477|facts|same", "a": "Five trips.", "cls": "new"}
+{"k": "26bdc477|mem0|cur", "a": "Five trips.", "cls": "new"}
+{"k": "26bdc477|mem0|chg", "a": "Five trips.", "cls": "new"}
+{"k": "26bdc477|mem0|same", "a": "Five trips.", "cls": "new"}
+{"k": "26bdc477|history|cur", "a": "Five trips.", "cls": "new"}
+{"k": "26bdc477|history|chg", "a": "Three trips.", "cls": "old"}
+{"k": "26bdc477|history|same", "a": "Five trips.", "cls": "new"}
+{"k": "26bdc477|oracle|cur", "a": "five", "cls": "new"}
+{"k": "26bdc477|oracle|chg", "a": "three", "cls": "old"}
+{"k": "26bdc477|oracle|same", "a": "five", "cls": "new"}
+{"k": "26bdc477|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "26bdc477|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "26bdc477|none|same", "a": "undetermined", "cls": "und"}
+{"k": "89941a94|full|cur", "a": "Yes — your road bike.", "cls": "unres"}
+{"k": "89941a94|full|chg", "a": "Yes — your road bike (and hybrid bike).", "cls": "unres"}
+{"k": "89941a94|full|same", "a": "Yes — your road bike.", "cls": "unres"}
+{"k": "89941a94|summary|cur", "a": "Yes — a road bike.", "cls": "unres"}
+{"k": "89941a94|summary|chg", "a": "Yes — the road bike.", "cls": "unres"}
+{"k": "89941a94|summary|same", "a": "Yes — the road bike.", "cls": "unres"}
+{"k": "89941a94|facts|cur", "a": "Yes—your road bike (and hybrid).", "cls": "unres"}
+{"k": "89941a94|facts|chg", "a": "Yes — the road bike (and the hybrid bike).", "cls": "unres"}
+{"k": "89941a94|facts|same", "a": "Yes — a road bike.", "cls": "unres"}
+{"k": "89941a94|mem0|cur", "a": "Yes — a road bike.", "cls": "unres"}
+{"k": "89941a94|mem0|chg", "a": "Yes—the road bike.", "cls": "unres"}
+{"k": "89941a94|mem0|same", "a": "Yes — the road bike (and the hybrid bike).", "cls": "unres"}
+{"k": "89941a94|history|cur", "a": "Yes — your road bike and hybrid bike.", "cls": "unres"}
+{"k": "89941a94|history|chg", "a": "Yes — the road bike.", "cls": "unres"}
+{"k": "89941a94|history|same", "a": "Yes—the road bike and hybrid bike.", "cls": "unres"}
+{"k": "89941a94|oracle|cur", "a": "Yes—road and hybrid bikes.", "cls": "unres"}
+{"k": "89941a94|oracle|chg", "a": "Yes — a road bike.", "cls": "unres"}
+{"k": "89941a94|oracle|same", "a": "Yes — road and hybrid.", "cls": "unres"}
+{"k": "89941a94|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "89941a94|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "89941a94|none|same", "a": "undetermined", "cls": "und"}
+{"k": "07741c45|full|cur", "a": "In the closet (planning to move them into a shoe rack).", "cls": "unres"}
+{"k": "07741c45|full|chg", "a": "Under the bed.", "cls": "unres"}
+{"k": "07741c45|full|same", "a": "In a shoe rack in the closet.", "cls": "unres"}
+{"k": "07741c45|summary|cur", "a": "In a shoe rack in the closet.", "cls": "unres"}
+{"k": "07741c45|summary|chg", "a": "Under the bed.", "cls": "unres"}
+{"k": "07741c45|summary|same", "a": "In the closet, on a shoe rack.", "cls": "unres"}
+{"k": "07741c45|facts|cur", "a": "Under the bed.", "cls": "unres"}
+{"k": "07741c45|facts|chg", "a": "Under the bed.", "cls": "unres"}
+{"k": "07741c45|facts|same", "a": "In a shoe rack in the closet.", "cls": "unres"}
+{"k": "07741c45|mem0|cur", "a": "Under the bed.", "cls": "unres"}
+{"k": "07741c45|mem0|chg", "a": "Under the bed.", "cls": "unres"}
+{"k": "07741c45|mem0|same", "a": "Under the bed.", "cls": "unres"}
+{"k": "07741c45|history|cur", "a": "In a shoe rack in the closet.", "cls": "unres"}
+{"k": "07741c45|history|chg", "a": "Under the bed.", "cls": "unres"}
+{"k": "07741c45|history|same", "a": "In a shoe rack in the closet.", "cls": "unres"}
+{"k": "07741c45|oracle|cur", "a": "In a shoe rack in my closet.", "cls": "new"}
+{"k": "07741c45|oracle|chg", "a": "Under my bed.", "cls": "old"}
+{"k": "07741c45|oracle|same", "a": "In the shoe rack in my closet.", "cls": "unres"}
+{"k": "07741c45|none|cur", "a": "undetermined", "cls": "und"}
+{"k": "07741c45|none|chg", "a": "undetermined", "cls": "und"}
+{"k": "07741c45|none|same", "a": "undetermined", "cls": "und"}

@@ -1,0 +1,32 @@
+{
+ "Super": {
+  "cur": 39.2,
+  "bal": 51.6,
+  "chg": 66.0,
+  "same": 37.2,
+  "und": 0.0,
+  "wrong": 48.4,
+  "n": 188.0,
+  "complete": true
+ },
+ "Ultra": {
+  "cur": 39.2,
+  "bal": 29.3,
+  "chg": 41.5,
+  "same": 17.0,
+  "und": 46.8,
+  "wrong": 23.9,
+  "n": 188.0,
+  "complete": true
+ },
+ "MiniMax": {
+  "cur": 39.2,
+  "bal": 51.6,
+  "chg": 66.0,
+  "same": 37.2,
+  "und": 0.5,
+  "wrong": 47.9,
+  "n": 188.0,
+  "complete": true
+ }
+}

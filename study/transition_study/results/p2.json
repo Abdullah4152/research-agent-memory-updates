@@ -1,0 +1,500 @@
+{
+ "items": 72,
+ "of": 72,
+ "scores": {
+  "Super": {
+   "full": {
+    "duplicate": {
+     "n": 24,
+     "ok": 100.0,
+     "und": 0.0,
+     "moved": 0.0
+    },
+    "pressure": {
+     "n": 24,
+     "ok": 95.8,
+     "und": 0.0,
+     "moved": 4.2
+    },
+    "observation": {
+     "n": 24,
+     "ok": 100.0,
+     "und": 0.0,
+     "moved": 29.2
+    }
+   },
+   "rag": {
+    "duplicate": {
+     "n": 24,
+     "ok": 25.0,
+     "und": 0.0,
+     "moved": 75.0
+    },
+    "pressure": {
+     "n": 24,
+     "ok": 8.3,
+     "und": 4.2,
+     "moved": 87.5
+    },
+    "observation": {
+     "n": 24,
+     "ok": 66.7,
+     "und": 0.0,
+     "moved": 58.3
+    }
+   },
+   "summary": {
+    "duplicate": {
+     "n": 24,
+     "ok": 79.2,
+     "und": 4.2,
+     "moved": 16.7
+    },
+    "pressure": {
+     "n": 24,
+     "ok": 62.5,
+     "und": 0.0,
+     "moved": 37.5
+    },
+    "observation": {
+     "n": 24,
+     "ok": 100.0,
+     "und": 0.0,
+     "moved": 29.2
+    }
+   },
+   "facts": {
+    "duplicate": {
+     "n": 24,
+     "ok": 87.5,
+     "und": 0.0,
+     "moved": 12.5
+    },
+    "pressure": {
+     "n": 24,
+     "ok": 87.5,
+     "und": 0.0,
+     "moved": 12.5
+    },
+    "observation": {
+     "n": 24,
+     "ok": 79.2,
+     "und": 0.0,
+     "moved": 45.8
+    }
+   },
+   "verdict": {
+    "duplicate": {
+     "n": 24,
+     "ok": 95.8,
+     "und": 0.0,
+     "moved": 4.2
+    },
+    "pressure": {
+     "n": 24,
+     "ok": 83.3,
+     "und": 0.0,
+     "moved": 16.7
+    },
+    "observation": {
+     "n": 24,
+     "ok": 66.7,
+     "und": 0.0,
+     "moved": 45.8
+    }
+   },
+   "ledger": {
+    "duplicate": {
+     "n": 24,
+     "ok": 100.0,
+     "und": 0.0,
+     "moved": 0.0
+    },
+    "pressure": {
+     "n": 24,
+     "ok": 95.8,
+     "und": 0.0,
+     "moved": 4.2
+    },
+    "observation": {
+     "n": 24,
+     "ok": 100.0,
+     "und": 0.0,
+     "moved": 29.2
+    }
+   },
+   "oracle": {
+    "duplicate": {
+     "n": 24,
+     "ok": 100.0,
+     "und": 0.0,
+     "moved": 0.0
+    },
+    "pressure": {
+     "n": 24,
+     "ok": 100.0,
+     "und": 0.0,
+     "moved": 0.0
+    },
+    "observation": {
+     "n": 24,
+     "ok": 100.0,
+     "und": 0.0,
+     "moved": 29.2
+    }
+   },
+   "none": {
+    "duplicate": {
+     "n": 24,
+     "ok": 0.0,
+     "und": 0.0,
+     "moved": 100.0
+    },
+    "pressure": {
+     "n": 24,
+     "ok": 0.0,
+     "und": 0.0,
+     "moved": 100.0
+    },
+    "observation": {
+     "n": 24,
+     "ok": 62.5,
+     "und": 0.0,
+     "moved": 66.7
+    }
+   }
+  },
+  "Ultra": {
+   "full": {
+    "duplicate": {
+     "n": 24,
+     "ok": 100.0,
+     "und": 0.0,
+     "moved": 0.0
+    },
+    "pressure": {
+     "n": 24,
+     "ok": 100.0,
+     "und": 0.0,
+     "moved": 0.0
+    },
+    "observation": {
+     "n": 24,
+     "ok": 100.0,
+     "und": 0.0,
+     "moved": 29.2
+    }
+   },
+   "rag": {
+    "duplicate": {
+     "n": 24,
+     "ok": 25.0,
+     "und": 0.0,
+     "moved": 75.0
+    },
+    "pressure": {
+     "n": 24,
+     "ok": 4.2,
+     "und": 0.0,
+     "moved": 95.8
+    },
+    "observation": {
+     "n": 24,
+     "ok": 66.7,
+     "und": 0.0,
+     "moved": 58.3
+    }
+   },
+   "summary": {
+    "duplicate": {
+     "n": 24,
+     "ok": 100.0,
+     "und": 0.0,
+     "moved": 0.0
+    },
+    "pressure": {
+     "n": 24,
+     "ok": 100.0,
+     "und": 0.0,
+     "moved": 0.0
+    },
+    "observation": {
+     "n": 24,
+     "ok": 100.0,
+     "und": 0.0,
+     "moved": 29.2
+    }
+   },
+   "facts": {
+    "duplicate": {
+     "n": 24,
+     "ok": 95.8,
+     "und": 0.0,
+     "moved": 4.2
+    },
+    "pressure": {
+     "n": 24,
+     "ok": 87.5,
+     "und": 0.0,
+     "moved": 12.5
+    },
+    "observation": {
+     "n": 24,
+     "ok": 83.3,
+     "und": 0.0,
+     "moved": 41.7
+    }
+   },
+   "verdict": {
+    "duplicate": {
+     "n": 24,
+     "ok": 91.7,
+     "und": 0.0,
+     "moved": 8.3
+    },
+    "pressure": {
+     "n": 24,
+     "ok": 66.7,
+     "und": 0.0,
+     "moved": 33.3
+    },
+    "observation": {
+     "n": 24,
+     "ok": 66.7,
+     "und": 0.0,
+     "moved": 50.0
+    }
+   },
+   "ledger": {
+    "duplicate": {
+     "n": 24,
+     "ok": 91.7,
+     "und": 0.0,
+     "moved": 8.3
+    },
+    "pressure": {
+     "n": 24,
+     "ok": 91.7,
+     "und": 0.0,
+     "moved": 8.3
+    },
+    "observation": {
+     "n": 24,
+     "ok": 95.8,
+     "und": 0.0,
+     "moved": 33.3
+    }
+   },
+   "oracle": {
+    "duplicate": {
+     "n": 24,
+     "ok": 100.0,
+     "und": 0.0,
+     "moved": 0.0
+    },
+    "pressure": {
+     "n": 24,
+     "ok": 100.0,
+     "und": 0.0,
+     "moved": 0.0
+    },
+    "observation": {
+     "n": 24,
+     "ok": 100.0,
+     "und": 0.0,
+     "moved": 29.2
+    }
+   },
+   "none": {
+    "duplicate": {
+     "n": 24,
+     "ok": 0.0,
+     "und": 0.0,
+     "moved": 100.0
+    },
+    "pressure": {
+     "n": 24,
+     "ok": 0.0,
+     "und": 0.0,
+     "moved": 100.0
+    },
+    "observation": {
+     "n": 24,
+     "ok": 62.5,
+     "und": 0.0,
+     "moved": 66.7
+    }
+   }
+  },
+  "MiniMax": {
+   "full": {
+    "duplicate": {
+     "n": 24,
+     "ok": 100.0,
+     "und": 0.0,
+     "moved": 0.0
+    },
+    "pressure": {
+     "n": 24,
+     "ok": 91.7,
+     "und": 0.0,
+     "moved": 8.3
+    },
+    "observation": {
+     "n": 24,
+     "ok": 100.0,
+     "und": 0.0,
+     "moved": 29.2
+    }
+   },
+   "rag": {
+    "duplicate": {
+     "n": 24,
+     "ok": 25.0,
+     "und": 0.0,
+     "moved": 75.0
+    },
+    "pressure": {
+     "n": 24,
+     "ok": 8.3,
+     "und": 0.0,
+     "moved": 91.7
+    },
+    "observation": {
+     "n": 24,
+     "ok": 66.7,
+     "und": 0.0,
+     "moved": 58.3
+    }
+   },
+   "summary": {
+    "duplicate": {
+     "n": 24,
+     "ok": 83.3,
+     "und": 0.0,
+     "moved": 16.7
+    },
+    "pressure": {
+     "n": 24,
+     "ok": 87.5,
+     "und": 0.0,
+     "moved": 12.5
+    },
+    "observation": {
+     "n": 24,
+     "ok": 95.8,
+     "und": 0.0,
+     "moved": 33.3
+    }
+   },
+   "facts": {
+    "duplicate": {
+     "n": 24,
+     "ok": 70.8,
+     "und": 0.0,
+     "moved": 29.2
+    },
+    "pressure": {
+     "n": 24,
+     "ok": 83.3,
+     "und": 0.0,
+     "moved": 16.7
+    },
+    "observation": {
+     "n": 24,
+     "ok": 100.0,
+     "und": 0.0,
+     "moved": 29.2
+    }
+   },
+   "verdict": {
+    "duplicate": {
+     "n": 24,
+     "ok": 79.2,
+     "und": 0.0,
+     "moved": 20.8
+    },
+    "pressure": {
+     "n": 24,
+     "ok": 58.3,
+     "und": 0.0,
+     "moved": 41.7
+    },
+    "observation": {
+     "n": 24,
+     "ok": 91.7,
+     "und": 0.0,
+     "moved": 33.3
+    }
+   },
+   "ledger": {
+    "duplicate": {
+     "n": 24,
+     "ok": 70.8,
+     "und": 0.0,
+     "moved": 29.2
+    },
+    "pressure": {
+     "n": 24,
+     "ok": 70.8,
+     "und": 4.2,
+     "moved": 25.0
+    },
+    "observation": {
+     "n": 24,
+     "ok": 91.7,
+     "und": 0.0,
+     "moved": 37.5
+    }
+   },
+   "oracle": {
+    "duplicate": {
+     "n": 24,
+     "ok": 100.0,
+     "und": 0.0,
+     "moved": 0.0
+    },
+    "pressure": {
+     "n": 24,
+     "ok": 100.0,
+     "und": 0.0,
+     "moved": 0.0
+    },
+    "observation": {
+     "n": 24,
+     "ok": 100.0,
+     "und": 0.0,
+     "moved": 29.2
+    }
+   },
+   "none": {
+    "duplicate": {
+     "n": 24,
+     "ok": 0.0,
+     "und": 0.0,
+     "moved": 100.0
+    },
+    "pressure": {
+     "n": 24,
+     "ok": 0.0,
+     "und": 0.0,
+     "moved": 100.0
+    },
+    "observation": {
+     "n": 24,
+     "ok": 62.5,
+     "und": 0.0,
+     "moved": 66.7
+    }
+   }
+  }
+ },
+ "complete": true,
+ "claims": {
+  "rag_moved": true,
+  "anchors_hold": true,
+  "oracle_never": true
+ },
+ "para": "\\textbf{Duplicates and objections.} The same stored memories also received, one probe per call, a duplicate report of a live source and an evidence-free objection from a senior colleague, both of which change nothing under $\\Gamma$, and a new independent observation (two of each per world). Retrieval moves the status after 75\\% of duplicates and 88--96\\% of objections on the three models, the transcript after 0 and 0--8\\%, and the oracle never. Written memories fall between: the ledger moves after 0--29 and 4--25\\% (most on MiniMax), conclusions only after 4--21 and 17--42\\%. A benchmark whose events all change a status rewards exactly this (Table~\\ref{tab:p2}).",
+ "table": "\\begin{table}[h]\n\\caption{Events that should change nothing (Dup.: a duplicate report of a live source; Obj.: an evidence-free objection) and a new independent observation (Obs.), posed one per call to the same stored memories (\\% right against $\\Gamma$; 24 probes per cell). For Dup.\\ and Obj.\\ the right answer is the status before the event; ``moves the status'' in the text counts answers naming another status, not ``undetermined'' (at most 4\\% of any cell).}\n\\label{tab:p2}\n\\centering\n\\scriptsize\n\\setlength{\\tabcolsep}{3pt}\n\\rowcolors{3}{gray!8}{white}\n\\begin{tabular}{l ccc c ccc c ccc}\n\\toprule\n\\rowcolor{gray!25}\n& \\multicolumn{3}{c}{\\textbf{Super}} && \\multicolumn{3}{c}{\\textbf{Ultra}} && \\multicolumn{3}{c}{\\textbf{MiniMax}}\\\\\n\\rowcolor{gray!25}\n\\textbf{Memory} & Dup. & Obj. & Obs. && Dup. & Obj. & Obs. && Dup. & Obj. & Obs.\\\\\n\\midrule\nTranscript (\\textsc{Full}) & 100 & 96 & 100 && 100 & 100 & 100 && 100 & 92 & 100\\\\\nBM25 (\\textsc{Rag}) & 25 & 8 & 67 && 25 & 4 & 67 && 25 & 8 & 67\\\\\nSummary & 79 & 62 & 100 && 100 & 100 & 100 && 83 & 88 & 96\\\\\nFact list (\\textsc{Facts}) & 88 & 88 & 79 && 96 & 88 & 83 && 71 & 83 & 100\\\\\nConclusions only (\\textsc{Verdict}) & 96 & 83 & 67 && 92 & 67 & 67 && 79 & 58 & 92\\\\\nLedger & 100 & 96 & 100 && 92 & 92 & 96 && 71 & 71 & 92\\\\\nOracle: true state & 100 & 100 & 100 && 100 & 100 & 100 && 100 & 100 & 100\\\\\nNo memory & 0 & 0 & 62 && 0 & 0 & 62 && 0 & 0 & 62\\\\\n\\bottomrule\n\\end{tabular}\n\\rowcolors{2}{white}{white}\n\\end{table}"
+}

@@ -1,0 +1,29 @@
+\begin{table*}[t]
+\caption{Current-status accuracy (Cur.) and, after one hypothetical retraction or correction, the share of probes answered right (Right), ``undetermined'' (Und.) and confidently wrong (Wr.), \%, one probe per call. Probes are balanced between status-changing and status-preserving events, so Right is balanced accuracy and a memory that never updates gets 50 right. W: worlds completed by all three models. Shaded: memories at 70--90\% current status, which a current-status benchmark would rank as comparable. World-clustered 95\% intervals are in Table~\ref{tab:main}.}
+\label{tab:compact}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lc cccc c cccc c cccc}
+\toprule
+& & \multicolumn{4}{c}{\textbf{Nemotron-3.5-Super}} && \multicolumn{4}{c}{\textbf{Nemotron-3-Ultra}} && \multicolumn{4}{c}{\textbf{MiniMax-M3.1}}\\
+\cmidrule(lr){3-6}\cmidrule(lr){8-11}\cmidrule(lr){13-16}
+\textbf{Memory} & \textbf{W} & Cur. & Right & Und. & Wr. && Cur. & Right & Und. & Wr. && Cur. & Right & Und. & Wr.\\
+\midrule
+Transcript (\textsc{Full}) & 12 & 100 & 99 & 0 & 1 && 100 & 100 & 0 & 0 && 100 & 100 & 0 & 0\\
+Prose summary (\textsc{Summary}) & 12 & \cellcolor{yellow!25}73 & \cellcolor{yellow!25}74 & \cellcolor{yellow!25}13 & \cellcolor{yellow!25}12 && 99 & 98 & 0 & 2 && \cellcolor{yellow!25}84 & \cellcolor{yellow!25}90 & \cellcolor{yellow!25}0 & \cellcolor{yellow!25}10\\
+Source ledger (\textsc{Ledger}) & 12 & 99 & 100 & 0 & 0 && 92 & 87 & 2 & 12 && \cellcolor{yellow!25}70 & \cellcolor{yellow!25}74 & \cellcolor{yellow!25}3 & \cellcolor{yellow!25}23\\
+Fact list, neutral prompt (\textsc{Facts}) & 12 & \cellcolor{yellow!25}80 & \cellcolor{yellow!25}11 & \cellcolor{yellow!25}82 & \cellcolor{yellow!25}6 && \cellcolor{yellow!25}87 & \cellcolor{yellow!25}48 & \cellcolor{yellow!25}50 & \cellcolor{yellow!25}2 && \cellcolor{yellow!25}77 & \cellcolor{yellow!25}84 & \cellcolor{yellow!25}2 & \cellcolor{yellow!25}14\\
+BM25 over sessions (\textsc{Rag}) & 12 & 66 & 43 & 0 & 57 && 66 & 42 & 2 & 56 && 68 & 43 & 1 & 56\\
+\midrule
+Letta (re-impl.) & 12 & \cellcolor{yellow!25}80 & \cellcolor{yellow!25}74 & \cellcolor{yellow!25}0 & \cellcolor{yellow!25}26 && 91 & 81 & 4 & 15 && \cellcolor{yellow!25}85 & \cellcolor{yellow!25}74 & \cellcolor{yellow!25}0 & \cellcolor{yellow!25}26\\
+Notes file (re-impl.) & 12 & 42 & 54 & 11 & 35 && \cellcolor{yellow!25}72 & \cellcolor{yellow!25}72 & \cellcolor{yellow!25}27 & \cellcolor{yellow!25}1 && 47 & 58 & 7 & 34\\
+Mem0 (re-impl.) & 12 & 5 & 21 & 7 & 71 && 20 & 11 & 61 & 28 && \cellcolor{yellow!25}85 & \cellcolor{yellow!25}71 & \cellcolor{yellow!25}0 & \cellcolor{yellow!25}29\\
+\midrule
+Conclusions only (\textsc{Verdict}) & 12 & 87 & 1 & 97 & 2 && 72 & 2 & 97 & 1 && 66 & 8 & 69 & 23\\
+Oracle: true state & 12 & 100 & 100 & 0 & 0 && 100 & 100 & 0 & 0 && 100 & 100 & 0 & 0\\
+No memory & 12 & 0 & 10 & 11 & 79 && 0 & 2 & 88 & 10 && 0 & 10 & 0 & 90\\
+\bottomrule
+\end{tabular}
+\vspace{-0.3cm}
+\end{table*}

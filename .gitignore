@@ -1,0 +1,23 @@
+# credentials never belong in the repository
+*keys*.txt
+*.env
+access_token
+
+# local environments and caches
+.venv/
+__pycache__/
+*.pyc
+
+# run logs and LaTeX build output
+*.log
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.out
+paper/*.pdf
+
+# external data that is not redistributed
+external/
+
+# reserved file name on Windows; the same results are in aux_panel.json
+study/transition_study/results/aux.json

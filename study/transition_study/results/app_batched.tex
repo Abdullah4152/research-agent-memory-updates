@@ -1,0 +1,25 @@
+\begin{addblock}
+\begin{center}
+\captionof{table}{Batched protocol on the same three models and 12 worlds: all probes of a world in one call, with no ``undetermined'' option and unresolved calls scored as wrong. CF is plain accuracy, in which never changing scores up to 50. Supp.: exact live support sets at the end of the history. Edit and Stab.: warranted changes made exactly, and unchanged cells left alone, between consecutive state reports.}
+\label{tab:batched}
+\scriptsize
+\rowcolors{3}{gray!8}{white}
+\begin{tabular}{l rrrr c rrrr c rrrr}
+\toprule
+\rowcolor{gray!25}
+& \multicolumn{4}{c}{\textbf{Nemotron-3.5-Super-120B}} && \multicolumn{4}{c}{\textbf{Nemotron-3-Ultra-550B}} && \multicolumn{4}{c}{\textbf{MiniMax-M3.1}}\\
+\rowcolor{gray!25}
+& Supp. & CF & Edit & Stab. && Supp. & CF & Edit & Stab. && Supp. & CF & Edit & Stab.\\
+\midrule
+Full & 52.8 & 48.9 & 70.5 & 70.3 && 13.9 & 0.0 & 38.1 & 40.3 && 99.3 & 100.0 & 99.1 & 99.5\\
+Rag & 16.7 & 32.4 & 19.9 & 89.0 && 17.4 & 13.3 & 19.9 & 88.4 && 17.4 & 20.2 & 19.9 & 74.0\\
+Summary & 75.7 & 77.7 & 93.3 & 95.6 && 95.1 & 98.4 & 98.5 & 99.5 && 84.0 & 88.8 & 92.9 & 98.8\\
+Facts & 20.8 & 16.0 & 17.9 & 96.8 && 49.3 & 42.6 & 49.2 & 91.3 && 72.9 & 83.5 & 89.1 & 95.3\\
+Verdict & 13.9 & 3.7 & 0.4 & 99.3 && 13.9 & 0.0 & 0.5 & 98.9 && 13.9 & 0.0 & 0.7 & 96.9\\
+Ledger & 88.2 & 100.0 & 95.1 & 98.0 && 61.8 & 81.9 & 63.0 & 63.6 && 61.8 & 76.1 & 70.9 & 93.4\\
+\bottomrule
+\end{tabular}
+\rowcolors{2}{white}{white}
+\end{center}
+\textbf{Batched falsifier statistics.} Ledger minus verdict on CF is 84.8 points [76.5, 91.4] over the three models. F3: among correct current statuses, CF accuracy is 99.3\% with a correct support set and 15.9\% without one (difference 83.3 [78.9, 87.7]; 1338 and 809 cells). Kendall's $\tau$ between support accuracy and CF across designs is 0.87 for Nemotron-3.5-Super-120B, 1.00 for Nemotron-3-Ultra-550B, 1.00 for MiniMax-M3.1. Unresolved calls are mostly empty replies after the 6,000-token output limit was spent on reasoning; they are scored as wrong and concentrate in the full transcript (36 for Nemotron-3.5-Super-120B, 77 for Nemotron-3-Ultra-550B, 0 for MiniMax-M3.1 calls), which is why the batched \textsc{Full} column is low while the same memory reaches 99--100\% one probe per call (Table~\ref{tab:main}). This is the reason the main study asks one probe per call.
+\end{addblock}

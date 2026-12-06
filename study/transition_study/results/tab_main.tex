@@ -1,0 +1,32 @@
+\begin{table*}[t]
+\vspace{-0.2cm}
+\caption{Counterfactual probes, one per call, on stored memories (\%). Every arm runs on the same three models; the number after each memory is how many worlds every model completed for it, and only those worlds are scored. Cur.: current status of the probed cell. Bal.: balanced accuracy over status-changing and status-preserving events, abstention scored wrong, with 95\% world-clustered intervals; never changing scores 50. NC: the same with abstention scored as no change. Abst.: share answered ``undetermined''.}
+\label{tab:main}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.6pt}
+\rowcolors{3}{gray!8}{white}
+\begin{tabular}{l rrrr c rrrr c rrrr}
+\toprule
+\rowcolor{gray!25}
+& \multicolumn{4}{c}{\textbf{Nemotron-3.5-Super-120B}} && \multicolumn{4}{c}{\textbf{Nemotron-3-Ultra-550B}} && \multicolumn{4}{c}{\textbf{MiniMax-M3.1}}\\
+\rowcolor{gray!25}
+\textbf{Memory (worlds)} & \textbf{Cur.} & \textbf{Bal.} & \textbf{NC} & \textbf{Abst.} && \textbf{Cur.} & \textbf{Bal.} & \textbf{NC} & \textbf{Abst.} && \textbf{Cur.} & \textbf{Bal.} & \textbf{NC} & \textbf{Abst.}\\
+\midrule
+Full transcript (12) & 100 & 99 [97, 100] & 99 & 0 && 100 & 100 [98, 100] & 100 & 0 && 100 & 100 [100, 100] & 100 & 0\\
+Rag (BM25, top 3) (12) & 66 & 43 [32, 53] & 43 & 0 && 66 & 42 [30, 52] & 43 & 2 && 68 & 43 [32, 54] & 44 & 1\\
+Summary (12) & 73 & 74 [56, 90] & 82 & 13 && 99 & 98 [96, 100] & 98 & 0 && 84 & 90 [77, 99] & 90 & 0\\
+Fact list (12) & 80 & 11 [0, 29] & 53 & 82 && 87 & 48 [22, 73] & 74 & 50 && 77 & 84 [71, 95] & 85 & 2\\
+Verdict (12) & 87 & 1 [0, 3] & 50 & 97 && 72 & 2 [0, 4] & 51 & 97 && 66 & 8 [3, 14] & 47 & 69\\
+Ledger (12) & 99 & 100 [100, 100] & 100 & 0 && 92 & 87 [79, 93] & 87 & 2 && 70 & 74 [58, 89] & 77 & 3\\
+\midrule
+Mem0 (12) & 5 & 21 [15, 29] & 26 & 7 && 20 & 11 [6, 16] & 39 & 61 && 85 & 71 [64, 77] & 71 & 0\\
+Letta (12) & 80 & 74 [65, 84] & 74 & 0 && 91 & 81 [74, 88] & 84 & 4 && 85 & 74 [60, 87] & 74 & 0\\
+Notes file (12) & 42 & 54 [42, 64] & 59 & 11 && 72 & 72 [62, 84] & 85 & 27 && 47 & 58 [42, 74] & 62 & 7\\
+\midrule
+Oracle state (12) & 100 & 100 [100, 100] & 100 & 0 && 100 & 100 [100, 100] & 100 & 0 && 100 & 100 [100, 100] & 100 & 0\\
+No memory (12) & 0 & 10 [4, 17] & 16 & 11 && 0 & 2 [0, 4] & 45 & 88 && 0 & 10 [4, 16] & 10 & 0\\
+\bottomrule
+\end{tabular}
+\rowcolors{2}{white}{white}
+\end{table*}

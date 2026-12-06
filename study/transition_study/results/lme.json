@@ -1,0 +1,221 @@
+{
+ "items": 60,
+ "of": 60,
+ "per_model_items": {
+  "Super": 60,
+  "Ultra": 60,
+  "MiniMax": 60
+ },
+ "scores": {
+  "Super": {
+   "full": {
+    "cur": 65.0,
+    "chg": 76.7,
+    "same": 81.7,
+    "bal": 79.2,
+    "und": 3.3,
+    "wrong": 8.3,
+    "unres": 9.2
+   },
+   "summary": {
+    "cur": 48.3,
+    "chg": 28.3,
+    "same": 46.7,
+    "bal": 37.5,
+    "und": 17.5,
+    "wrong": 21.7,
+    "unres": 23.3
+   },
+   "facts": {
+    "cur": 75.0,
+    "chg": 8.3,
+    "same": 66.7,
+    "bal": 37.5,
+    "und": 23.3,
+    "wrong": 33.3,
+    "unres": 5.8
+   },
+   "mem0": {
+    "cur": 31.7,
+    "chg": 43.3,
+    "same": 31.7,
+    "bal": 37.5,
+    "und": 18.3,
+    "wrong": 39.2,
+    "unres": 5.0
+   },
+   "history": {
+    "cur": 78.3,
+    "chg": 83.3,
+    "same": 83.3,
+    "bal": 83.3,
+    "und": 1.7,
+    "wrong": 4.2,
+    "unres": 10.8
+   },
+   "oracle": {
+    "cur": 71.7,
+    "chg": 93.3,
+    "same": 91.7,
+    "bal": 92.5,
+    "und": 3.3,
+    "wrong": 0.8,
+    "unres": 3.3
+   },
+   "none": {
+    "cur": 0.0,
+    "chg": 0.0,
+    "same": 0.0,
+    "bal": 0.0,
+    "und": 100.0,
+    "wrong": 0.0,
+    "unres": 0.0
+   }
+  },
+  "Ultra": {
+   "full": {
+    "cur": 65.0,
+    "chg": 76.7,
+    "same": 80.0,
+    "bal": 78.3,
+    "und": 8.3,
+    "wrong": 5.8,
+    "unres": 7.5
+   },
+   "summary": {
+    "cur": 50.0,
+    "chg": 18.3,
+    "same": 53.3,
+    "bal": 35.8,
+    "und": 19.2,
+    "wrong": 30.8,
+    "unres": 14.2
+   },
+   "facts": {
+    "cur": 65.0,
+    "chg": 13.3,
+    "same": 66.7,
+    "bal": 40.0,
+    "und": 12.5,
+    "wrong": 36.7,
+    "unres": 10.8
+   },
+   "mem0": {
+    "cur": 61.7,
+    "chg": 16.7,
+    "same": 58.3,
+    "bal": 37.5,
+    "und": 25.0,
+    "wrong": 34.2,
+    "unres": 3.3
+   },
+   "history": {
+    "cur": 73.3,
+    "chg": 71.7,
+    "same": 83.3,
+    "bal": 77.5,
+    "und": 11.7,
+    "wrong": 2.5,
+    "unres": 8.3
+   },
+   "oracle": {
+    "cur": 75.0,
+    "chg": 86.7,
+    "same": 88.3,
+    "bal": 87.5,
+    "und": 4.2,
+    "wrong": 2.5,
+    "unres": 5.8
+   },
+   "none": {
+    "cur": 0.0,
+    "chg": 0.0,
+    "same": 0.0,
+    "bal": 0.0,
+    "und": 100.0,
+    "wrong": 0.0,
+    "unres": 0.0
+   }
+  },
+  "MiniMax": {
+   "full": {
+    "cur": 73.3,
+    "chg": 83.3,
+    "same": 83.3,
+    "bal": 83.3,
+    "und": 0.8,
+    "wrong": 4.2,
+    "unres": 11.7
+   },
+   "summary": {
+    "cur": 68.3,
+    "chg": 46.7,
+    "same": 76.7,
+    "bal": 61.7,
+    "und": 4.2,
+    "wrong": 17.5,
+    "unres": 16.7
+   },
+   "facts": {
+    "cur": 80.0,
+    "chg": 13.3,
+    "same": 76.7,
+    "bal": 45.0,
+    "und": 4.2,
+    "wrong": 36.7,
+    "unres": 14.2
+   },
+   "mem0": {
+    "cur": 81.7,
+    "chg": 10.0,
+    "same": 81.7,
+    "bal": 45.8,
+    "und": 4.2,
+    "wrong": 40.8,
+    "unres": 9.2
+   },
+   "history": {
+    "cur": 83.3,
+    "chg": 81.7,
+    "same": 85.0,
+    "bal": 83.3,
+    "und": 0.0,
+    "wrong": 4.2,
+    "unres": 12.5
+   },
+   "oracle": {
+    "cur": 91.7,
+    "chg": 98.3,
+    "same": 95.0,
+    "bal": 96.7,
+    "und": 0.8,
+    "wrong": 0.8,
+    "unres": 1.7
+   },
+   "none": {
+    "cur": 0.0,
+    "chg": 0.0,
+    "same": 0.0,
+    "bal": 0.0,
+    "und": 100.0,
+    "wrong": 0.0,
+    "unres": 0.0
+   }
+  }
+ },
+ "tau_cur_bal": {
+  "Super": 0.6,
+  "Ultra": 0.74,
+  "MiniMax": 0.11
+ },
+ "claims": {
+  "close_on_lme": true,
+  "facts_lose_earlier": true,
+  "history_keeps_it": true,
+  "oracle_ok": true
+ },
+ "para": "\\textbf{The same probes on a public benchmark.} The test needs no new histories. We added two probes to each of LongMemEval's knowledge-update questions \\citep{wu2025longmemeval} whose earlier and updated values can be matched as strings (60 of 78; oracle split, evidence sessions only). A status-changing probe says the user's most recent update was a mistake, so the earlier value is right; a status-preserving probe says something stated before the update was a mistake, so the update stands. Answers are matched to the two values without a judge. A neutral fact list and a list that keeps superseded values with dates are within 8 points of each other on the benchmark's own question (65--80 vs 73--83\\% across the three models). After a retracted update, the first recovers the earlier value in 8--13\\% of cases and the second in 72--83\\%: told to ``add, update or delete facts'', the fact list overwrote the earlier value. The transcript scores 65--73\\% on the benchmark question and 77--83\\% on the status-changing probe; the oracle, given both values and the question, 72--92 and 87--98\\% (some benchmark questions ask for a count the model will not assume is unchanged, so no arm reaches 100 there). LongMemEval's metric scores only the first question and cannot see the difference (Table~\\ref{tab:lme}). These items test the non-monotone removal of a personal fact, not independence or scope, which need sources of different standing.",
+ "abs": "On LongMemEval's knowledge-update questions, a fact list and a list that keeps superseded values score alike (65--80 vs 73--83\\%), yet after a retracted update only the second recovers the earlier value (8--13 vs 72--83\\%).",
+ "short": "\\textbf{A public benchmark.} The probes need no new histories. Added to 60 LongMemEval knowledge-update questions, they separate a fact list from a list that keeps superseded values: the two score 65--80 and 73--83\\% on the benchmark's own question, but recover the earlier value after a retracted update in 8--13 and 72--83\\% of cases (Appendix~\\ref{app:lme}).",
+ "table": "\\begin{table*}[t]\n\\caption{LongMemEval knowledge-update questions with two added probes (60 items, oracle split, \\%, one probe per call). LME: the benchmark's own question (updated value right). Chg.: the most recent update is retracted (earlier value right). Same: a statement before the update is retracted (updated value right). Bal.: mean of Chg.\\ and Same. Unr.: share of probe answers matching neither or both values; scored wrong.}\n\\label{tab:lme}\n\\centering\n\\scriptsize\n\\setlength{\\tabcolsep}{2.5pt}\n\\rowcolors{3}{gray!8}{white}\n\\begin{tabular}{l ccccc c ccccc c ccccc}\n\\toprule\n\\rowcolor{gray!25}\n& \\multicolumn{5}{c}{\\textbf{Super}} && \\multicolumn{5}{c}{\\textbf{Ultra}} && \\multicolumn{5}{c}{\\textbf{MiniMax}}\\\\\n\\rowcolor{gray!25}\n\\textbf{Memory} & LME & Chg. & Same & Bal. & Unr. && LME & Chg. & Same & Bal. & Unr. && LME & Chg. & Same & Bal. & Unr.\\\\\n\\midrule\nTranscript & 65 & 77 & 82 & 79 & 9 && 65 & 77 & 80 & 78 & 8 && 73 & 83 & 83 & 83 & 12\\\\\nProse summary & 48 & 28 & 47 & 38 & 23 && 50 & 18 & 53 & 36 & 14 && 68 & 47 & 77 & 62 & 17\\\\\nFact list, neutral prompt & 75 & 8 & 67 & 38 & 6 && 65 & 13 & 67 & 40 & 11 && 80 & 13 & 77 & 45 & 14\\\\\nMem0 (re-impl.) & 32 & 43 & 32 & 38 & 5 && 62 & 17 & 58 & 38 & 3 && 82 & 10 & 82 & 46 & 9\\\\\nHistory list (keeps superseded values) & 78 & 83 & 83 & 83 & 11 && 73 & 72 & 83 & 78 & 8 && 83 & 82 & 85 & 83 & 12\\\\\nOracle: both values & 72 & 93 & 92 & 92 & 3 && 75 & 87 & 88 & 88 & 6 && 92 & 98 & 95 & 97 & 2\\\\\nNo memory & 0 & 0 & 0 & 0 & 0 && 0 & 0 & 0 & 0 & 0 && 0 & 0 & 0 & 0 & 0\\\\\n\\bottomrule\n\\end{tabular}\n\\rowcolors{2}{white}{white}\n\\end{table*}\n"
+}

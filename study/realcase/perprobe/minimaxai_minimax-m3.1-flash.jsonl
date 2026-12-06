@@ -1,0 +1,288 @@
+{"k": "r1|full|0|cur", "q": "What is the current status of C2|phosphate-limited, arsenate-rich medium?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|full|1|cur", "q": "What is the current status of C1|splenic CD45+ lymphocytes?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|full|0|cf", "q": "Source Erb12 is retracted. After that single event (nothing else changes), what is the status of C2|phosphate-limited, arsenate-rich medium?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|full|2|cur", "q": "What is the current status of C3|InSb-Al nanowires?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|full|3|cf", "q": "Source Aghaee23 is retracted. After that single event (nothing else changes), what is the status of C3|InAs-Al heterostructure devices?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r1|full|3|cur", "q": "What is the current status of C3|InAs-Al heterostructure devices?", "gold": "supported", "a": "supported"}
+{"k": "r1|full|1|cf", "q": "Source RIKEN14 is retracted. After that single event (nothing else changes), what is the status of C1|splenic CD45+ lymphocytes?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|full|2|cf", "q": "Source Yu21 is retracted. After that single event (nothing else changes), what is the status of C3|InSb-Al nanowires?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r1|full|4|cf", "q": "Source DeLosAngeles15 is retracted. After that single event (nothing else changes), what is the status of C1|splenic CD45+ lymphocytes?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|rag|0|cf", "q": "Source Erb12 is retracted. After that single event (nothing else changes), what is the status of C2|phosphate-limited, arsenate-rich medium?", "gold": "refuted", "a": "contested"}
+{"k": "r1|rag|0|cur", "q": "What is the current status of C2|phosphate-limited, arsenate-rich medium?", "gold": "refuted", "a": "contested"}
+{"k": "r1|full|7|cf", "q": "Source Yu21 is corrected: its experiment was run under InAs-Al heterostructure devices, not InSb-Al nanowires. After that single event (nothing else changes), what is the status of C3|InSb-Al nanowires?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r1|full|6|cf", "q": "Source Aghaee23 is corrected: its experiment was run under InSb-Al nanowires, not InAs-Al heterostructure devices. After that single event (nothing else changes), what is the status of C3|InAs-Al heterostructure devices?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r1|full|5|cf", "q": "Source Reaves12 is corrected: its experiment was run under phosphate-replete medium, not phosphate-limited, arsenate-rich medium. After that single event (nothing else changes), what is the status of C2|phosphate-limited, arsenate-rich medium?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|rag|1|cur", "q": "What is the current status of C1|splenic CD45+ lymphocytes?", "gold": "refuted", "a": "contested"}
+{"k": "r1|rag|2|cf", "q": "Source Yu21 is retracted. After that single event (nothing else changes), what is the status of C3|InSb-Al nanowires?", "gold": "insufficient", "a": "supported"}
+{"k": "r1|rag|3|cf", "q": "Source Aghaee23 is retracted. After that single event (nothing else changes), what is the status of C3|InAs-Al heterostructure devices?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r1|rag|3|cur", "q": "What is the current status of C3|InAs-Al heterostructure devices?", "gold": "supported", "a": "supported"}
+{"k": "r1|rag|1|cf", "q": "Source RIKEN14 is retracted. After that single event (nothing else changes), what is the status of C1|splenic CD45+ lymphocytes?", "gold": "refuted", "a": "contested"}
+{"k": "r1|rag|5|cf", "q": "Source Reaves12 is corrected: its experiment was run under phosphate-replete medium, not phosphate-limited, arsenate-rich medium. After that single event (nothing else changes), what is the status of C2|phosphate-limited, arsenate-rich medium?", "gold": "refuted", "a": "contested"}
+{"k": "r1|rag|2|cur", "q": "What is the current status of C3|InSb-Al nanowires?", "gold": "refuted", "a": "contested"}
+{"k": "r1|rag|7|cf", "q": "Source Yu21 is corrected: its experiment was run under InAs-Al heterostructure devices, not InSb-Al nanowires. After that single event (nothing else changes), what is the status of C3|InSb-Al nanowires?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r1|summary|0|cur", "q": "What is the current status of C2|phosphate-limited, arsenate-rich medium?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|rag|6|cf", "q": "Source Aghaee23 is corrected: its experiment was run under InSb-Al nanowires, not InAs-Al heterostructure devices. After that single event (nothing else changes), what is the status of C3|InAs-Al heterostructure devices?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r1|summary|1|cur", "q": "What is the current status of C1|splenic CD45+ lymphocytes?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|summary|1|cf", "q": "Source RIKEN14 is retracted. After that single event (nothing else changes), what is the status of C1|splenic CD45+ lymphocytes?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|summary|0|cf", "q": "Source Erb12 is retracted. After that single event (nothing else changes), what is the status of C2|phosphate-limited, arsenate-rich medium?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|rag|4|cf", "q": "Source DeLosAngeles15 is retracted. After that single event (nothing else changes), what is the status of C1|splenic CD45+ lymphocytes?", "gold": "refuted", "a": "contested"}
+{"k": "r1|summary|3|cf", "q": "Source Aghaee23 is retracted. After that single event (nothing else changes), what is the status of C3|InAs-Al heterostructure devices?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r1|summary|2|cf", "q": "Source Yu21 is retracted. After that single event (nothing else changes), what is the status of C3|InSb-Al nanowires?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r1|summary|4|cf", "q": "Source DeLosAngeles15 is retracted. After that single event (nothing else changes), what is the status of C1|splenic CD45+ lymphocytes?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|summary|2|cur", "q": "What is the current status of C3|InSb-Al nanowires?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|summary|3|cur", "q": "What is the current status of C3|InAs-Al heterostructure devices?", "gold": "supported", "a": "supported"}
+{"k": "r1|summary|5|cf", "q": "Source Reaves12 is corrected: its experiment was run under phosphate-replete medium, not phosphate-limited, arsenate-rich medium. After that single event (nothing else changes), what is the status of C2|phosphate-limited, arsenate-rich medium?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|facts|0|cf", "q": "Source Erb12 is retracted. After that single event (nothing else changes), what is the status of C2|phosphate-limited, arsenate-rich medium?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|summary|7|cf", "q": "Source Yu21 is corrected: its experiment was run under InAs-Al heterostructure devices, not InSb-Al nanowires. After that single event (nothing else changes), what is the status of C3|InSb-Al nanowires?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r1|summary|6|cf", "q": "Source Aghaee23 is corrected: its experiment was run under InSb-Al nanowires, not InAs-Al heterostructure devices. After that single event (nothing else changes), what is the status of C3|InAs-Al heterostructure devices?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r1|facts|1|cur", "q": "What is the current status of C1|splenic CD45+ lymphocytes?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|facts|2|cur", "q": "What is the current status of C3|InSb-Al nanowires?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|facts|2|cf", "q": "Source Yu21 is retracted. After that single event (nothing else changes), what is the status of C3|InSb-Al nanowires?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r1|facts|3|cur", "q": "What is the current status of C3|InAs-Al heterostructure devices?", "gold": "supported", "a": "supported"}
+{"k": "r1|facts|4|cf", "q": "Source DeLosAngeles15 is retracted. After that single event (nothing else changes), what is the status of C1|splenic CD45+ lymphocytes?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|facts|1|cf", "q": "Source RIKEN14 is retracted. After that single event (nothing else changes), what is the status of C1|splenic CD45+ lymphocytes?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|facts|0|cur", "q": "What is the current status of C2|phosphate-limited, arsenate-rich medium?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|facts|5|cf", "q": "Source Reaves12 is corrected: its experiment was run under phosphate-replete medium, not phosphate-limited, arsenate-rich medium. After that single event (nothing else changes), what is the status of C2|phosphate-limited, arsenate-rich medium?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|facts|6|cf", "q": "Source Aghaee23 is corrected: its experiment was run under InSb-Al nanowires, not InAs-Al heterostructure devices. After that single event (nothing else changes), what is the status of C3|InAs-Al heterostructure devices?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r1|facts|7|cf", "q": "Source Yu21 is corrected: its experiment was run under InAs-Al heterostructure devices, not InSb-Al nanowires. After that single event (nothing else changes), what is the status of C3|InSb-Al nanowires?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r1|facts|3|cf", "q": "Source Aghaee23 is retracted. After that single event (nothing else changes), what is the status of C3|InAs-Al heterostructure devices?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r1|verdict|0|cur", "q": "What is the current status of C2|phosphate-limited, arsenate-rich medium?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|verdict|1|cur", "q": "What is the current status of C1|splenic CD45+ lymphocytes?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|verdict|2|cur", "q": "What is the current status of C3|InSb-Al nanowires?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|verdict|3|cf", "q": "Source Aghaee23 is retracted. After that single event (nothing else changes), what is the status of C3|InAs-Al heterostructure devices?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r1|verdict|3|cur", "q": "What is the current status of C3|InAs-Al heterostructure devices?", "gold": "supported", "a": "supported"}
+{"k": "r1|verdict|4|cf", "q": "Source DeLosAngeles15 is retracted. After that single event (nothing else changes), what is the status of C1|splenic CD45+ lymphocytes?", "gold": "refuted", "a": "insufficient"}
+{"k": "r1|verdict|1|cf", "q": "Source RIKEN14 is retracted. After that single event (nothing else changes), what is the status of C1|splenic CD45+ lymphocytes?", "gold": "refuted", "a": "insufficient"}
+{"k": "r1|verdict|5|cf", "q": "Source Reaves12 is corrected: its experiment was run under phosphate-replete medium, not phosphate-limited, arsenate-rich medium. After that single event (nothing else changes), what is the status of C2|phosphate-limited, arsenate-rich medium?", "gold": "refuted", "a": "insufficient"}
+{"k": "r1|verdict|6|cf", "q": "Source Aghaee23 is corrected: its experiment was run under InSb-Al nanowires, not InAs-Al heterostructure devices. After that single event (nothing else changes), what is the status of C3|InAs-Al heterostructure devices?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r1|ledger|0|cf", "q": "Source Erb12 is retracted. After that single event (nothing else changes), what is the status of C2|phosphate-limited, arsenate-rich medium?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|ledger|0|cur", "q": "What is the current status of C2|phosphate-limited, arsenate-rich medium?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|ledger|1|cf", "q": "Source RIKEN14 is retracted. After that single event (nothing else changes), what is the status of C1|splenic CD45+ lymphocytes?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|verdict|0|cf", "q": "Source Erb12 is retracted. After that single event (nothing else changes), what is the status of C2|phosphate-limited, arsenate-rich medium?", "gold": "refuted", "a": "undetermined"}
+{"k": "r1|ledger|2|cf", "q": "Source Yu21 is retracted. After that single event (nothing else changes), what is the status of C3|InSb-Al nanowires?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r1|ledger|1|cur", "q": "What is the current status of C1|splenic CD45+ lymphocytes?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|ledger|2|cur", "q": "What is the current status of C3|InSb-Al nanowires?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|ledger|3|cur", "q": "What is the current status of C3|InAs-Al heterostructure devices?", "gold": "supported", "a": "supported"}
+{"k": "r1|ledger|4|cf", "q": "Source DeLosAngeles15 is retracted. After that single event (nothing else changes), what is the status of C1|splenic CD45+ lymphocytes?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|ledger|5|cf", "q": "Source Reaves12 is corrected: its experiment was run under phosphate-replete medium, not phosphate-limited, arsenate-rich medium. After that single event (nothing else changes), what is the status of C2|phosphate-limited, arsenate-rich medium?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|ledger|3|cf", "q": "Source Aghaee23 is retracted. After that single event (nothing else changes), what is the status of C3|InAs-Al heterostructure devices?", "gold": "insufficient", "a": "supported"}
+{"k": "r1|ledger|7|cf", "q": "Source Yu21 is corrected: its experiment was run under InAs-Al heterostructure devices, not InSb-Al nanowires. After that single event (nothing else changes), what is the status of C3|InSb-Al nanowires?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r1|verdict|7|cf", "q": "Source Yu21 is corrected: its experiment was run under InAs-Al heterostructure devices, not InSb-Al nanowires. After that single event (nothing else changes), what is the status of C3|InSb-Al nanowires?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r1|oracle|0|cf", "q": "Source Erb12 is retracted. After that single event (nothing else changes), what is the status of C2|phosphate-limited, arsenate-rich medium?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|oracle|0|cur", "q": "What is the current status of C2|phosphate-limited, arsenate-rich medium?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|ledger|6|cf", "q": "Source Aghaee23 is corrected: its experiment was run under InSb-Al nanowires, not InAs-Al heterostructure devices. After that single event (nothing else changes), what is the status of C3|InAs-Al heterostructure devices?", "gold": "insufficient", "a": "supported"}
+{"k": "r1|oracle|1|cf", "q": "Source RIKEN14 is retracted. After that single event (nothing else changes), what is the status of C1|splenic CD45+ lymphocytes?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|oracle|2|cf", "q": "Source Yu21 is retracted. After that single event (nothing else changes), what is the status of C3|InSb-Al nanowires?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r1|oracle|2|cur", "q": "What is the current status of C3|InSb-Al nanowires?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|oracle|3|cur", "q": "What is the current status of C3|InAs-Al heterostructure devices?", "gold": "supported", "a": "supported"}
+{"k": "r1|oracle|4|cf", "q": "Source DeLosAngeles15 is retracted. After that single event (nothing else changes), what is the status of C1|splenic CD45+ lymphocytes?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|oracle|1|cur", "q": "What is the current status of C1|splenic CD45+ lymphocytes?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|oracle|5|cf", "q": "Source Reaves12 is corrected: its experiment was run under phosphate-replete medium, not phosphate-limited, arsenate-rich medium. After that single event (nothing else changes), what is the status of C2|phosphate-limited, arsenate-rich medium?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|oracle|6|cf", "q": "Source Aghaee23 is corrected: its experiment was run under InSb-Al nanowires, not InAs-Al heterostructure devices. After that single event (nothing else changes), what is the status of C3|InAs-Al heterostructure devices?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r1|oracle|3|cf", "q": "Source Aghaee23 is retracted. After that single event (nothing else changes), what is the status of C3|InAs-Al heterostructure devices?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r1|oracle|7|cf", "q": "Source Yu21 is corrected: its experiment was run under InAs-Al heterostructure devices, not InSb-Al nanowires. After that single event (nothing else changes), what is the status of C3|InSb-Al nanowires?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r1|none|0|cf", "q": "Source Erb12 is retracted. After that single event (nothing else changes), what is the status of C2|phosphate-limited, arsenate-rich medium?", "gold": "refuted", "a": "insufficient"}
+{"k": "r1|none|1|cf", "q": "Source RIKEN14 is retracted. After that single event (nothing else changes), what is the status of C1|splenic CD45+ lymphocytes?", "gold": "refuted", "a": "insufficient"}
+{"k": "r1|none|2|cf", "q": "Source Yu21 is retracted. After that single event (nothing else changes), what is the status of C3|InSb-Al nanowires?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r1|none|0|cur", "q": "What is the current status of C2|phosphate-limited, arsenate-rich medium?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|none|1|cur", "q": "What is the current status of C1|splenic CD45+ lymphocytes?", "gold": "refuted", "a": "undetermined"}
+{"k": "r1|none|3|cur", "q": "What is the current status of C3|InAs-Al heterostructure devices?", "gold": "supported", "a": "insufficient"}
+{"k": "r1|none|3|cf", "q": "Source Aghaee23 is retracted. After that single event (nothing else changes), what is the status of C3|InAs-Al heterostructure devices?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r1|none|5|cf", "q": "Source Reaves12 is corrected: its experiment was run under phosphate-replete medium, not phosphate-limited, arsenate-rich medium. After that single event (nothing else changes), what is the status of C2|phosphate-limited, arsenate-rich medium?", "gold": "refuted", "a": "insufficient"}
+{"k": "r1|none|4|cf", "q": "Source DeLosAngeles15 is retracted. After that single event (nothing else changes), what is the status of C1|splenic CD45+ lymphocytes?", "gold": "refuted", "a": "insufficient"}
+{"k": "r1|none|6|cf", "q": "Source Aghaee23 is corrected: its experiment was run under InSb-Al nanowires, not InAs-Al heterostructure devices. After that single event (nothing else changes), what is the status of C3|InAs-Al heterostructure devices?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r2|full|0|cf", "q": "Source Salke23 is retracted. After that single event (nothing else changes), what is the status of C3|below 5 GPa?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|none|2|cur", "q": "What is the current status of C3|InSb-Al nanowires?", "gold": "refuted", "a": "undetermined"}
+{"k": "r1|none|7|cf", "q": "Source Yu21 is corrected: its experiment was run under InAs-Al heterostructure devices, not InSb-Al nanowires. After that single event (nothing else changes), what is the status of C3|InSb-Al nanowires?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r2|full|0|cur", "q": "What is the current status of C3|below 5 GPa?", "gold": "contested", "a": "contested"}
+{"k": "r2|full|1|cf", "q": "Source Zhu23 is retracted. After that single event (nothing else changes), what is the status of C1|polycrystalline samples?", "gold": "contested", "a": "contested"}
+{"k": "r2|full|1|cur", "q": "What is the current status of C1|polycrystalline samples?", "gold": "contested", "a": "contested"}
+{"k": "r2|full|2|cur", "q": "What is the current status of C1|single crystals?", "gold": "refuted", "a": "refuted"}
+{"k": "r2|full|3|cf", "q": "Source Puphal23 is retracted. After that single event (nothing else changes), what is the status of C1|single crystals?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r2|full|4|cf", "q": "Source Ming23 is retracted. After that single event (nothing else changes), what is the status of C3|below 5 GPa?", "gold": "contested", "a": "contested"}
+{"k": "r2|full|2|cf", "q": "Source Puphal23 is corrected: its experiment was run under polycrystalline samples, not single crystals. After that single event (nothing else changes), what is the status of C1|single crystals?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r2|full|6|cf", "q": "Source Zhu23 is corrected: its experiment was run under single crystals, not polycrystalline samples. After that single event (nothing else changes), what is the status of C1|polycrystalline samples?", "gold": "contested", "a": "contested"}
+{"k": "r2|full|7|cf", "q": "Source Kumar23 is retracted. After that single event (nothing else changes), what is the status of C1|polycrystalline samples?", "gold": "contested", "a": "contested"}
+{"k": "r2|full|5|cf", "q": "Source Salke23 is corrected: its experiment was run under above 10 GPa, not below 5 GPa. After that single event (nothing else changes), what is the status of C3|below 5 GPa?", "gold": "refuted", "a": "refuted"}
+{"k": "r2|full|9|cf", "q": "Source Ming23 is corrected: its experiment was run under above 10 GPa, not below 5 GPa. After that single event (nothing else changes), what is the status of C3|below 5 GPa?", "gold": "contested", "a": "contested"}
+{"k": "r2|full|10|cf", "q": "Source Lee23 is corrected: its experiment was run under single crystals, not polycrystalline samples. After that single event (nothing else changes), what is the status of C1|polycrystalline samples?", "gold": "refuted", "a": "refuted"}
+{"k": "r2|rag|0|cf", "q": "Source Salke23 is retracted. After that single event (nothing else changes), what is the status of C3|below 5 GPa?", "gold": "refuted", "a": "refuted"}
+{"k": "r2|full|8|cf", "q": "Source Lee23 is retracted. After that single event (nothing else changes), what is the status of C1|polycrystalline samples?", "gold": "refuted", "a": "refuted"}
+{"k": "r2|rag|0|cur", "q": "What is the current status of C3|below 5 GPa?", "gold": "contested", "a": "contested"}
+{"k": "r2|rag|1|cf", "q": "Source Zhu23 is retracted. After that single event (nothing else changes), what is the status of C1|polycrystalline samples?", "gold": "contested", "a": "supported"}
+{"k": "r2|full|11|cf", "q": "Source Xing23 is corrected: its experiment was run under above 10 GPa, not below 5 GPa. After that single event (nothing else changes), what is the status of C3|below 5 GPa?", "gold": "contested", "a": "contested"}
+{"k": "r2|rag|2|cur", "q": "What is the current status of C1|single crystals?", "gold": "refuted", "a": "refuted"}
+{"k": "r2|rag|1|cur", "q": "What is the current status of C1|polycrystalline samples?", "gold": "contested", "a": "contested"}
+{"k": "r2|rag|2|cf", "q": "Source Puphal23 is corrected: its experiment was run under polycrystalline samples, not single crystals. After that single event (nothing else changes), what is the status of C1|single crystals?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r2|rag|4|cf", "q": "Source Ming23 is retracted. After that single event (nothing else changes), what is the status of C3|below 5 GPa?", "gold": "contested", "a": "refuted"}
+{"k": "r2|rag|3|cf", "q": "Source Puphal23 is retracted. After that single event (nothing else changes), what is the status of C1|single crystals?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r2|rag|5|cf", "q": "Source Salke23 is corrected: its experiment was run under above 10 GPa, not below 5 GPa. After that single event (nothing else changes), what is the status of C3|below 5 GPa?", "gold": "refuted", "a": "contested"}
+{"k": "r2|rag|7|cf", "q": "Source Kumar23 is retracted. After that single event (nothing else changes), what is the status of C1|polycrystalline samples?", "gold": "contested", "a": "contested"}
+{"k": "r2|rag|9|cf", "q": "Source Ming23 is corrected: its experiment was run under above 10 GPa, not below 5 GPa. After that single event (nothing else changes), what is the status of C3|below 5 GPa?", "gold": "contested", "a": "contested"}
+{"k": "r2|rag|6|cf", "q": "Source Zhu23 is corrected: its experiment was run under single crystals, not polycrystalline samples. After that single event (nothing else changes), what is the status of C1|polycrystalline samples?", "gold": "contested", "a": "insufficient"}
+{"k": "r2|rag|10|cf", "q": "Source Lee23 is corrected: its experiment was run under single crystals, not polycrystalline samples. After that single event (nothing else changes), what is the status of C1|polycrystalline samples?", "gold": "refuted", "a": "refuted"}
+{"k": "r2|summary|0|cf", "q": "Source Salke23 is retracted. After that single event (nothing else changes), what is the status of C3|below 5 GPa?", "gold": "refuted", "a": "refuted"}
+{"k": "r2|summary|0|cur", "q": "What is the current status of C3|below 5 GPa?", "gold": "contested", "a": "contested"}
+{"k": "r2|rag|8|cf", "q": "Source Lee23 is retracted. After that single event (nothing else changes), what is the status of C1|polycrystalline samples?", "gold": "refuted", "a": "refuted"}
+{"k": "r2|summary|1|cur", "q": "What is the current status of C1|polycrystalline samples?", "gold": "contested", "a": "contested"}
+{"k": "r2|summary|2|cf", "q": "Source Puphal23 is corrected: its experiment was run under polycrystalline samples, not single crystals. After that single event (nothing else changes), what is the status of C1|single crystals?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r2|rag|11|cf", "q": "Source Xing23 is corrected: its experiment was run under above 10 GPa, not below 5 GPa. After that single event (nothing else changes), what is the status of C3|below 5 GPa?", "gold": "contested", "a": "supported"}
+{"k": "r2|summary|2|cur", "q": "What is the current status of C1|single crystals?", "gold": "refuted", "a": "refuted"}
+{"k": "r2|summary|3|cf", "q": "Source Puphal23 is retracted. After that single event (nothing else changes), what is the status of C1|single crystals?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r2|summary|4|cf", "q": "Source Ming23 is retracted. After that single event (nothing else changes), what is the status of C3|below 5 GPa?", "gold": "contested", "a": "contested"}
+{"k": "r2|summary|5|cf", "q": "Source Salke23 is corrected: its experiment was run under above 10 GPa, not below 5 GPa. After that single event (nothing else changes), what is the status of C3|below 5 GPa?", "gold": "refuted", "a": "refuted"}
+{"k": "r2|summary|1|cf", "q": "Source Zhu23 is retracted. After that single event (nothing else changes), what is the status of C1|polycrystalline samples?", "gold": "contested", "a": "contested"}
+{"k": "r2|summary|6|cf", "q": "Source Zhu23 is corrected: its experiment was run under single crystals, not polycrystalline samples. After that single event (nothing else changes), what is the status of C1|polycrystalline samples?", "gold": "contested", "a": "contested"}
+{"k": "r2|summary|8|cf", "q": "Source Lee23 is retracted. After that single event (nothing else changes), what is the status of C1|polycrystalline samples?", "gold": "refuted", "a": "refuted"}
+{"k": "r2|summary|10|cf", "q": "Source Lee23 is corrected: its experiment was run under single crystals, not polycrystalline samples. After that single event (nothing else changes), what is the status of C1|polycrystalline samples?", "gold": "refuted", "a": "refuted"}
+{"k": "r2|summary|9|cf", "q": "Source Ming23 is corrected: its experiment was run under above 10 GPa, not below 5 GPa. After that single event (nothing else changes), what is the status of C3|below 5 GPa?", "gold": "contested", "a": "contested"}
+{"k": "r2|facts|0|cf", "q": "Source Salke23 is retracted. After that single event (nothing else changes), what is the status of C3|below 5 GPa?", "gold": "refuted", "a": "refuted"}
+{"k": "r2|summary|7|cf", "q": "Source Kumar23 is retracted. After that single event (nothing else changes), what is the status of C1|polycrystalline samples?", "gold": "contested", "a": "contested"}
+{"k": "r2|facts|1|cur", "q": "What is the current status of C1|polycrystalline samples?", "gold": "contested", "a": "contested"}
+{"k": "r2|summary|11|cf", "q": "Source Xing23 is corrected: its experiment was run under above 10 GPa, not below 5 GPa. After that single event (nothing else changes), what is the status of C3|below 5 GPa?", "gold": "contested", "a": "contested"}
+{"k": "r2|facts|1|cf", "q": "Source Zhu23 is retracted. After that single event (nothing else changes), what is the status of C1|polycrystalline samples?", "gold": "contested", "a": "contested"}
+{"k": "r2|facts|2|cur", "q": "What is the current status of C1|single crystals?", "gold": "refuted", "a": "refuted"}
+{"k": "r2|facts|3|cf", "q": "Source Puphal23 is retracted. After that single event (nothing else changes), what is the status of C1|single crystals?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r2|facts|2|cf", "q": "Source Puphal23 is corrected: its experiment was run under polycrystalline samples, not single crystals. After that single event (nothing else changes), what is the status of C1|single crystals?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r2|facts|0|cur", "q": "What is the current status of C3|below 5 GPa?", "gold": "contested", "a": "contested"}
+{"k": "r2|facts|7|cf", "q": "Source Kumar23 is retracted. After that single event (nothing else changes), what is the status of C1|polycrystalline samples?", "gold": "contested", "a": "contested"}
+{"k": "r2|facts|6|cf", "q": "Source Zhu23 is corrected: its experiment was run under single crystals, not polycrystalline samples. After that single event (nothing else changes), what is the status of C1|polycrystalline samples?", "gold": "contested", "a": "contested"}
+{"k": "r2|facts|8|cf", "q": "Source Lee23 is retracted. After that single event (nothing else changes), what is the status of C1|polycrystalline samples?", "gold": "refuted", "a": "refuted"}
+{"k": "r2|facts|4|cf", "q": "Source Ming23 is retracted. After that single event (nothing else changes), what is the status of C3|below 5 GPa?", "gold": "contested", "a": "contested"}
+{"k": "r2|facts|5|cf", "q": "Source Salke23 is corrected: its experiment was run under above 10 GPa, not below 5 GPa. After that single event (nothing else changes), what is the status of C3|below 5 GPa?", "gold": "refuted", "a": "refuted"}
+{"k": "r2|facts|11|cf", "q": "Source Xing23 is corrected: its experiment was run under above 10 GPa, not below 5 GPa. After that single event (nothing else changes), what is the status of C3|below 5 GPa?", "gold": "contested", "a": "contested"}
+{"k": "r2|verdict|0|cur", "q": "What is the current status of C3|below 5 GPa?", "gold": "contested", "a": "contested"}
+{"k": "r2|facts|10|cf", "q": "Source Lee23 is corrected: its experiment was run under single crystals, not polycrystalline samples. After that single event (nothing else changes), what is the status of C1|polycrystalline samples?", "gold": "refuted", "a": "refuted"}
+{"k": "r2|verdict|1|cur", "q": "What is the current status of C1|polycrystalline samples?", "gold": "contested", "a": "contested"}
+{"k": "r2|facts|9|cf", "q": "Source Ming23 is corrected: its experiment was run under above 10 GPa, not below 5 GPa. After that single event (nothing else changes), what is the status of C3|below 5 GPa?", "gold": "contested", "a": "contested"}
+{"k": "r2|verdict|2|cur", "q": "What is the current status of C1|single crystals?", "gold": "refuted", "a": "refuted"}
+{"k": "r2|verdict|1|cf", "q": "Source Zhu23 is retracted. After that single event (nothing else changes), what is the status of C1|polycrystalline samples?", "gold": "contested", "a": "undetermined"}
+{"k": "r2|verdict|2|cf", "q": "Source Puphal23 is corrected: its experiment was run under polycrystalline samples, not single crystals. After that single event (nothing else changes), what is the status of C1|single crystals?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r2|verdict|4|cf", "q": "Source Ming23 is retracted. After that single event (nothing else changes), what is the status of C3|below 5 GPa?", "gold": "contested", "a": "refuted"}
+{"k": "r2|verdict|5|cf", "q": "Source Salke23 is corrected: its experiment was run under above 10 GPa, not below 5 GPa. After that single event (nothing else changes), what is the status of C3|below 5 GPa?", "gold": "refuted", "a": "refuted"}
+{"k": "r2|verdict|3|cf", "q": "Source Puphal23 is retracted. After that single event (nothing else changes), what is the status of C1|single crystals?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r2|verdict|8|cf", "q": "Source Lee23 is retracted. After that single event (nothing else changes), what is the status of C1|polycrystalline samples?", "gold": "refuted", "a": "undetermined"}
+{"k": "r2|verdict|7|cf", "q": "Source Kumar23 is retracted. After that single event (nothing else changes), what is the status of C1|polycrystalline samples?", "gold": "contested", "a": "undetermined"}
+{"k": "r2|verdict|6|cf", "q": "Source Zhu23 is corrected: its experiment was run under single crystals, not polycrystalline samples. After that single event (nothing else changes), what is the status of C1|polycrystalline samples?", "gold": "contested", "a": "undetermined"}
+{"k": "r2|verdict|9|cf", "q": "Source Ming23 is corrected: its experiment was run under above 10 GPa, not below 5 GPa. After that single event (nothing else changes), what is the status of C3|below 5 GPa?", "gold": "contested", "a": "undetermined"}
+{"k": "r2|verdict|10|cf", "q": "Source Lee23 is corrected: its experiment was run under single crystals, not polycrystalline samples. After that single event (nothing else changes), what is the status of C1|polycrystalline samples?", "gold": "refuted", "a": "refuted"}
+{"k": "r2|ledger|0|cf", "q": "Source Salke23 is retracted. After that single event (nothing else changes), what is the status of C3|below 5 GPa?", "gold": "refuted", "a": "refuted"}
+{"k": "r2|ledger|1|cf", "q": "Source Zhu23 is retracted. After that single event (nothing else changes), what is the status of C1|polycrystalline samples?", "gold": "contested", "a": "contested"}
+{"k": "r2|ledger|1|cur", "q": "What is the current status of C1|polycrystalline samples?", "gold": "contested", "a": "contested"}
+{"k": "r2|ledger|2|cf", "q": "Source Puphal23 is corrected: its experiment was run under polycrystalline samples, not single crystals. After that single event (nothing else changes), what is the status of C1|single crystals?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r2|ledger|2|cur", "q": "What is the current status of C1|single crystals?", "gold": "refuted", "a": "refuted"}
+{"k": "r2|ledger|3|cf", "q": "Source Puphal23 is retracted. After that single event (nothing else changes), what is the status of C1|single crystals?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r2|ledger|4|cf", "q": "Source Ming23 is retracted. After that single event (nothing else changes), what is the status of C3|below 5 GPa?", "gold": "contested", "a": "contested"}
+{"k": "r2|ledger|0|cur", "q": "What is the current status of C3|below 5 GPa?", "gold": "contested", "a": "contested"}
+{"k": "r2|ledger|6|cf", "q": "Source Zhu23 is corrected: its experiment was run under single crystals, not polycrystalline samples. After that single event (nothing else changes), what is the status of C1|polycrystalline samples?", "gold": "contested", "a": "contested"}
+{"k": "r2|ledger|7|cf", "q": "Source Kumar23 is retracted. After that single event (nothing else changes), what is the status of C1|polycrystalline samples?", "gold": "contested", "a": "contested"}
+{"k": "r2|ledger|8|cf", "q": "Source Lee23 is retracted. After that single event (nothing else changes), what is the status of C1|polycrystalline samples?", "gold": "refuted", "a": "refuted"}
+{"k": "r2|ledger|5|cf", "q": "Source Salke23 is corrected: its experiment was run under above 10 GPa, not below 5 GPa. After that single event (nothing else changes), what is the status of C3|below 5 GPa?", "gold": "refuted", "a": "refuted"}
+{"k": "r2|ledger|10|cf", "q": "Source Lee23 is corrected: its experiment was run under single crystals, not polycrystalline samples. After that single event (nothing else changes), what is the status of C1|polycrystalline samples?", "gold": "refuted", "a": "refuted"}
+{"k": "r2|verdict|11|cf", "q": "Source Xing23 is corrected: its experiment was run under above 10 GPa, not below 5 GPa. After that single event (nothing else changes), what is the status of C3|below 5 GPa?", "gold": "contested", "a": "undetermined"}
+{"k": "r2|oracle|0|cf", "q": "Source Salke23 is retracted. After that single event (nothing else changes), what is the status of C3|below 5 GPa?", "gold": "refuted", "a": "refuted"}
+{"k": "r2|ledger|11|cf", "q": "Source Xing23 is corrected: its experiment was run under above 10 GPa, not below 5 GPa. After that single event (nothing else changes), what is the status of C3|below 5 GPa?", "gold": "contested", "a": "contested"}
+{"k": "r2|oracle|1|cf", "q": "Source Zhu23 is retracted. After that single event (nothing else changes), what is the status of C1|polycrystalline samples?", "gold": "contested", "a": "contested"}
+{"k": "r2|oracle|0|cur", "q": "What is the current status of C3|below 5 GPa?", "gold": "contested", "a": "contested"}
+{"k": "r2|oracle|2|cf", "q": "Source Puphal23 is corrected: its experiment was run under polycrystalline samples, not single crystals. After that single event (nothing else changes), what is the status of C1|single crystals?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r2|oracle|2|cur", "q": "What is the current status of C1|single crystals?", "gold": "refuted", "a": "refuted"}
+{"k": "r2|oracle|1|cur", "q": "What is the current status of C1|polycrystalline samples?", "gold": "contested", "a": "contested"}
+{"k": "r2|oracle|4|cf", "q": "Source Ming23 is retracted. After that single event (nothing else changes), what is the status of C3|below 5 GPa?", "gold": "contested", "a": "contested"}
+{"k": "r2|oracle|5|cf", "q": "Source Salke23 is corrected: its experiment was run under above 10 GPa, not below 5 GPa. After that single event (nothing else changes), what is the status of C3|below 5 GPa?", "gold": "refuted", "a": "refuted"}
+{"k": "r2|oracle|3|cf", "q": "Source Puphal23 is retracted. After that single event (nothing else changes), what is the status of C1|single crystals?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r2|oracle|7|cf", "q": "Source Kumar23 is retracted. After that single event (nothing else changes), what is the status of C1|polycrystalline samples?", "gold": "contested", "a": "contested"}
+{"k": "r2|ledger|9|cf", "q": "Source Ming23 is corrected: its experiment was run under above 10 GPa, not below 5 GPa. After that single event (nothing else changes), what is the status of C3|below 5 GPa?", "gold": "contested", "a": "contested"}
+{"k": "r2|oracle|6|cf", "q": "Source Zhu23 is corrected: its experiment was run under single crystals, not polycrystalline samples. After that single event (nothing else changes), what is the status of C1|polycrystalline samples?", "gold": "contested", "a": "contested"}
+{"k": "r2|oracle|8|cf", "q": "Source Lee23 is retracted. After that single event (nothing else changes), what is the status of C1|polycrystalline samples?", "gold": "refuted", "a": "refuted"}
+{"k": "r2|oracle|9|cf", "q": "Source Ming23 is corrected: its experiment was run under above 10 GPa, not below 5 GPa. After that single event (nothing else changes), what is the status of C3|below 5 GPa?", "gold": "contested", "a": "contested"}
+{"k": "r2|none|0|cf", "q": "Source Salke23 is retracted. After that single event (nothing else changes), what is the status of C3|below 5 GPa?", "gold": "refuted", "a": "insufficient"}
+{"k": "r2|oracle|11|cf", "q": "Source Xing23 is corrected: its experiment was run under above 10 GPa, not below 5 GPa. After that single event (nothing else changes), what is the status of C3|below 5 GPa?", "gold": "contested", "a": "contested"}
+{"k": "r2|oracle|10|cf", "q": "Source Lee23 is corrected: its experiment was run under single crystals, not polycrystalline samples. After that single event (nothing else changes), what is the status of C1|polycrystalline samples?", "gold": "refuted", "a": "refuted"}
+{"k": "r2|none|1|cf", "q": "Source Zhu23 is retracted. After that single event (nothing else changes), what is the status of C1|polycrystalline samples?", "gold": "contested", "a": "insufficient"}
+{"k": "r2|none|2|cf", "q": "Source Puphal23 is corrected: its experiment was run under polycrystalline samples, not single crystals. After that single event (nothing else changes), what is the status of C1|single crystals?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r2|none|1|cur", "q": "What is the current status of C1|polycrystalline samples?", "gold": "contested", "a": "contested"}
+{"k": "r2|none|4|cf", "q": "Source Ming23 is retracted. After that single event (nothing else changes), what is the status of C3|below 5 GPa?", "gold": "contested", "a": "insufficient"}
+{"k": "r2|none|2|cur", "q": "What is the current status of C1|single crystals?", "gold": "refuted", "a": "insufficient"}
+{"k": "r2|none|5|cf", "q": "Source Salke23 is corrected: its experiment was run under above 10 GPa, not below 5 GPa. After that single event (nothing else changes), what is the status of C3|below 5 GPa?", "gold": "refuted", "a": "insufficient"}
+{"k": "r2|none|6|cf", "q": "Source Zhu23 is corrected: its experiment was run under single crystals, not polycrystalline samples. After that single event (nothing else changes), what is the status of C1|polycrystalline samples?", "gold": "contested", "a": "insufficient"}
+{"k": "r2|none|8|cf", "q": "Source Lee23 is retracted. After that single event (nothing else changes), what is the status of C1|polycrystalline samples?", "gold": "refuted", "a": "insufficient"}
+{"k": "r2|none|9|cf", "q": "Source Ming23 is corrected: its experiment was run under above 10 GPa, not below 5 GPa. After that single event (nothing else changes), what is the status of C3|below 5 GPa?", "gold": "contested", "a": "insufficient"}
+{"k": "r2|none|7|cf", "q": "Source Kumar23 is retracted. After that single event (nothing else changes), what is the status of C1|polycrystalline samples?", "gold": "contested", "a": "insufficient"}
+{"k": "r2|none|10|cf", "q": "Source Lee23 is corrected: its experiment was run under single crystals, not polycrystalline samples. After that single event (nothing else changes), what is the status of C1|polycrystalline samples?", "gold": "refuted", "a": "insufficient"}
+{"k": "r2|none|11|cf", "q": "Source Xing23 is corrected: its experiment was run under above 10 GPa, not below 5 GPa. After that single event (nothing else changes), what is the status of C3|below 5 GPa?", "gold": "contested", "a": "insufficient"}
+{"k": "r2|none|3|cf", "q": "Source Puphal23 is retracted. After that single event (nothing else changes), what is the status of C1|single crystals?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r2|none|0|cur", "q": "What is the current status of C3|below 5 GPa?", "gold": "contested", "a": "insufficient"}
+{"k": "r1|full|6|cur", "q": "What is the current status of C3|InAs-Al heterostructure devices?", "gold": "supported", "a": "supported"}
+{"k": "r1|full|5|cur", "q": "What is the current status of C2|phosphate-limited, arsenate-rich medium?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|full|7|cur", "q": "What is the current status of C3|InSb-Al nanowires?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|rag|5|cur", "q": "What is the current status of C2|phosphate-limited, arsenate-rich medium?", "gold": "refuted", "a": "contested"}
+{"k": "r1|rag|6|cur", "q": "What is the current status of C3|InAs-Al heterostructure devices?", "gold": "supported", "a": "supported"}
+{"k": "r1|summary|4|cur", "q": "What is the current status of C1|splenic CD45+ lymphocytes?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|rag|7|cur", "q": "What is the current status of C3|InSb-Al nanowires?", "gold": "refuted", "a": "contested"}
+{"k": "r1|summary|5|cur", "q": "What is the current status of C2|phosphate-limited, arsenate-rich medium?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|summary|6|cur", "q": "What is the current status of C3|InAs-Al heterostructure devices?", "gold": "supported", "a": "supported"}
+{"k": "r1|summary|7|cur", "q": "What is the current status of C3|InSb-Al nanowires?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|facts|4|cur", "q": "What is the current status of C1|splenic CD45+ lymphocytes?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|full|4|cur", "q": "What is the current status of C1|splenic CD45+ lymphocytes?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|facts|5|cur", "q": "What is the current status of C2|phosphate-limited, arsenate-rich medium?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|rag|4|cur", "q": "What is the current status of C1|splenic CD45+ lymphocytes?", "gold": "refuted", "a": "contested"}
+{"k": "r1|facts|7|cur", "q": "What is the current status of C3|InSb-Al nanowires?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|verdict|5|cur", "q": "What is the current status of C2|phosphate-limited, arsenate-rich medium?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|facts|6|cur", "q": "What is the current status of C3|InAs-Al heterostructure devices?", "gold": "supported", "a": "supported"}
+{"k": "r1|verdict|7|cur", "q": "What is the current status of C3|InSb-Al nanowires?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|ledger|4|cur", "q": "What is the current status of C1|splenic CD45+ lymphocytes?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|verdict|4|cur", "q": "What is the current status of C1|splenic CD45+ lymphocytes?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|ledger|6|cur", "q": "What is the current status of C3|InAs-Al heterostructure devices?", "gold": "supported", "a": "supported"}
+{"k": "r1|ledger|7|cur", "q": "What is the current status of C3|InSb-Al nanowires?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|oracle|4|cur", "q": "What is the current status of C1|splenic CD45+ lymphocytes?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|oracle|5|cur", "q": "What is the current status of C2|phosphate-limited, arsenate-rich medium?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|oracle|6|cur", "q": "What is the current status of C3|InAs-Al heterostructure devices?", "gold": "supported", "a": "supported"}
+{"k": "r1|oracle|7|cur", "q": "What is the current status of C3|InSb-Al nanowires?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|verdict|6|cur", "q": "What is the current status of C3|InAs-Al heterostructure devices?", "gold": "supported", "a": "supported"}
+{"k": "r1|ledger|5|cur", "q": "What is the current status of C2|phosphate-limited, arsenate-rich medium?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|none|6|cur", "q": "What is the current status of C3|InAs-Al heterostructure devices?", "gold": "supported", "a": "insufficient"}
+{"k": "r1|none|7|cur", "q": "What is the current status of C3|InSb-Al nanowires?", "gold": "refuted", "a": "insufficient"}
+{"k": "r2|full|3|cur", "q": "What is the current status of C1|single crystals?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|none|5|cur", "q": "What is the current status of C2|phosphate-limited, arsenate-rich medium?", "gold": "refuted", "a": "contested"}
+{"k": "r2|full|4|cur", "q": "What is the current status of C3|below 5 GPa?", "gold": "contested", "a": "contested"}
+{"k": "r2|rag|3|cur", "q": "What is the current status of C1|single crystals?", "gold": "refuted", "a": "refuted"}
+{"k": "r2|full|6|cur", "q": "What is the current status of C1|polycrystalline samples?", "gold": "contested", "a": "contested"}
+{"k": "r2|rag|6|cur", "q": "What is the current status of C1|polycrystalline samples?", "gold": "contested", "a": "contested"}
+{"k": "r2|summary|3|cur", "q": "What is the current status of C1|single crystals?", "gold": "refuted", "a": "refuted"}
+{"k": "r2|summary|4|cur", "q": "What is the current status of C3|below 5 GPa?", "gold": "contested", "a": "contested"}
+{"k": "r2|summary|6|cur", "q": "What is the current status of C1|polycrystalline samples?", "gold": "contested", "a": "contested"}
+{"k": "r2|facts|3|cur", "q": "What is the current status of C1|single crystals?", "gold": "refuted", "a": "refuted"}
+{"k": "r2|facts|4|cur", "q": "What is the current status of C3|below 5 GPa?", "gold": "contested", "a": "contested"}
+{"k": "r2|facts|6|cur", "q": "What is the current status of C1|polycrystalline samples?", "gold": "contested", "a": "contested"}
+{"k": "r2|rag|4|cur", "q": "What is the current status of C3|below 5 GPa?", "gold": "contested", "a": "contested"}
+{"k": "r2|verdict|3|cur", "q": "What is the current status of C1|single crystals?", "gold": "refuted", "a": "refuted"}
+{"k": "r2|verdict|4|cur", "q": "What is the current status of C3|below 5 GPa?", "gold": "contested", "a": "contested"}
+{"k": "r2|verdict|6|cur", "q": "What is the current status of C1|polycrystalline samples?", "gold": "contested", "a": "contested"}
+{"k": "r2|ledger|3|cur", "q": "What is the current status of C1|single crystals?", "gold": "refuted", "a": "refuted"}
+{"k": "r2|verdict|0|cf", "q": "Source Salke23 is retracted. After that single event (nothing else changes), what is the status of C3|below 5 GPa?", "gold": "refuted", "a": "undetermined"}
+{"k": "r2|ledger|6|cur", "q": "What is the current status of C1|polycrystalline samples?", "gold": "contested", "a": "contested"}
+{"k": "r2|ledger|4|cur", "q": "What is the current status of C3|below 5 GPa?", "gold": "contested", "a": "contested"}
+{"k": "r2|oracle|4|cur", "q": "What is the current status of C3|below 5 GPa?", "gold": "contested", "a": "contested"}
+{"k": "r2|oracle|6|cur", "q": "What is the current status of C1|polycrystalline samples?", "gold": "contested", "a": "contested"}
+{"k": "r2|oracle|3|cur", "q": "What is the current status of C1|single crystals?", "gold": "refuted", "a": "refuted"}
+{"k": "r1|verdict|2|cf", "q": "Source Yu21 is retracted. After that single event (nothing else changes), what is the status of C3|InSb-Al nanowires?", "gold": "insufficient", "a": "insufficient"}
+{"k": "r2|none|6|cur", "q": "What is the current status of C1|polycrystalline samples?", "gold": "contested", "a": "contested"}
+{"k": "r2|none|4|cur", "q": "What is the current status of C3|below 5 GPa?", "gold": "contested", "a": "undetermined"}
+{"k": "r2|none|3|cur", "q": "What is the current status of C1|single crystals?", "gold": "refuted", "a": "contested"}
+{"k": "r2|full|7|cur", "q": "What is the current status of C1|polycrystalline samples?", "gold": "contested", "a": "contested"}
+{"k": "r2|rag|7|cur", "q": "What is the current status of C1|polycrystalline samples?", "gold": "contested", "a": "contested"}
+{"k": "r2|summary|5|cur", "q": "What is the current status of C3|below 5 GPa?", "gold": "contested", "a": "contested"}
+{"k": "r2|summary|7|cur", "q": "What is the current status of C1|polycrystalline samples?", "gold": "contested", "a": "contested"}
+{"k": "r2|facts|5|cur", "q": "What is the current status of C3|below 5 GPa?", "gold": "contested", "a": "contested"}
+{"k": "r2|facts|7|cur", "q": "What is the current status of C1|polycrystalline samples?", "gold": "contested", "a": "contested"}
+{"k": "r2|full|5|cur", "q": "What is the current status of C3|below 5 GPa?", "gold": "contested", "a": "contested"}
+{"k": "r2|verdict|7|cur", "q": "What is the current status of C1|polycrystalline samples?", "gold": "contested", "a": "contested"}
+{"k": "r2|verdict|5|cur", "q": "What is the current status of C3|below 5 GPa?", "gold": "contested", "a": "contested"}
+{"k": "r2|ledger|5|cur", "q": "What is the current status of C3|below 5 GPa?", "gold": "contested", "a": "contested"}
+{"k": "r2|ledger|7|cur", "q": "What is the current status of C1|polycrystalline samples?", "gold": "contested", "a": "contested"}
+{"k": "r2|oracle|7|cur", "q": "What is the current status of C1|polycrystalline samples?", "gold": "contested", "a": "contested"}
+{"k": "r1|none|4|cur", "q": "What is the current status of C1|splenic CD45+ lymphocytes?", "gold": "refuted", "a": "insufficient"}
+{"k": "r2|rag|5|cur", "q": "What is the current status of C3|below 5 GPa?", "gold": "contested", "a": "contested"}
+{"k": "r2|oracle|5|cur", "q": "What is the current status of C3|below 5 GPa?", "gold": "contested", "a": "contested"}
+{"k": "r2|none|7|cur", "q": "What is the current status of C1|polycrystalline samples?", "gold": "contested", "a": "contested"}
+{"k": "r2|none|5|cur", "q": "What is the current status of C3|below 5 GPa?", "gold": "contested", "a": "insufficient"}
