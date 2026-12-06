@@ -17,7 +17,7 @@ study/
     perprobe.py                 one hypothetical event per call on the stored memories (headline protocol)
     oracle.py, probes2.py ...   oracle arm, duplicates/objections/observations, other arms (one script per arm)
     *_score.py, pairs.py        judge-free scoring and world-clustered bootstrap
-    fig_appendix.py             appendix Figures 1 and 2
+    fig_paper.py                Figure 1 (main text) and Figure 2 (appendix)
     reproduce.sh                re-score everything from saved outputs and redraw the figures
     later_arms.sh               write prompts, oracle formats, real chains at two budgets, mem0ai, long histories
     raw/, perprobe/, ...        saved model outputs, one JSONL file per model
@@ -58,7 +58,7 @@ export LONGMEMEVAL_ORACLE=/path/to/longmemeval_oracle.json
 bash study/transition_study/reproduce.sh
 ```
 
-This re-scores every arm from the saved outputs into `study/transition_study/results/*.json` and redraws `paper/figures/fig_memory.pdf` (appendix Figure 1) and `fig_claim1.pdf` (appendix Figure 2). Then build the paper:
+This re-scores every arm from the saved outputs into `study/transition_study/results/*.json` and redraws `paper/figures/fig_main.pdf` (Figure 1) and `fig_dots.pdf` (Figure 2). Then build the paper:
 
 ```bash
 cd paper && pdflatex main && bibtex main && pdflatex main && pdflatex main
@@ -68,17 +68,17 @@ Where each part of the paper comes from:
 
 | Paper item | Script | Result file |
 |---|---|---|
-| Table 2, Table 3, Figure 2a (main study, three models) | `panel_score.py` | `results/panel.json` |
-| 63 same-model pairs, Figure 2c–d | `pairs.py` | `results/pairs.json` |
+| Tables 2–3, Figure 1a (main study, three models) | `panel_score.py` | `results/panel.json` |
+| 63 same-model pairs, Table 7a, Figure 2d | `pairs.py` | `results/pairs.json` |
 | Half credit and equivalence (Appendix E) | `r25.py` | `results/r25.json` |
-| Duplicates, objections, observations (Figure 1a) | `gen_p2.py` | `results/p2.json` |
-| Support question (Figure 1b) | `supq.py` | `results/supq.json` |
-| Eight write prompts, real chains, mem0ai, oracle formats (Figure 1c–d, Table 7) | `newexp_score.py` | `results/newexp.json` |
-| Crossed writer and reader (Figure 1e) | `crossscore.py` | `results/cross_facts.json` |
-| Histories past the reading window (Figure 2b) | `lastexp_score.py` | `results/lastexp.json` |
+| Duplicates, objections, observations (Figure 2a) | `gen_p2.py` | `results/p2.json` |
+| Support question (Figure 2b) | `supq.py` | `results/supq.json` |
+| Eight write prompts, real chains, mem0ai, oracle formats (Figures 1c–d and 2c) | `newexp_score.py` | `results/newexp.json` |
+| Crossed writer and reader (Appendix D) | `crossscore.py` | `results/cross_facts.json` |
+| Histories past the reading window (Figure 1b, Table 7b) | `lastexp_score.py` | `results/lastexp.json` |
 | Controlled-loss ledgers, second policy, late arms (Tables 4–6) | `aux_score.py`, `late_score.py` | `results/degrade.json`, `results/late.json` |
 | Larger retrieval budget | `ragk_score.py` | `results/ragk.json` |
-| LongMemEval probes (Table 8) | `lme.py`, `lme_score.py` | `results/lme.json` |
+| LongMemEval probes (Table 9) | `lme.py`, `lme_score.py` | `results/lme.json` |
 
 Scoring definitions, used everywhere:
 

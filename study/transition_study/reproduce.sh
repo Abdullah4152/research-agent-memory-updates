@@ -15,5 +15,5 @@ python lme_score.py > /dev/null || echo "LongMemEval: place longmemeval_oracle.j
 python newexp_score.py > /dev/null                 # eight write prompts, real chains, mem0ai library, oracle formats
 python lastexp_score.py > /dev/null                # histories longer than the reading window
 (cd ../realcase && python panel_score.py > results/panel.txt)
-python fig_appendix.py                             # appendix Figures 1 and 2 -> paper/figures
+python fig_paper.py                             # appendix Figures 1 and 2 -> paper/figures
 echo "done: results/*.json and paper/figures"
